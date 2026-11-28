@@ -1,0 +1,34 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-03",
+ "gerado": "2026-11-28T17:34:13",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.97,
+   "revisao": "aprovado",
+   "titulo": "Qual é a melhor arma para o apocalipse zumbi?",
+   "legenda": "Qual é a melhor arma num apocalipse zumbi? 🧟 Não é nenhuma das que você pensou. E a sua, qual seria? Comenta 👇",
+   "legenda_tiktok": "Qual é a melhor arma num apocalipse zumbi? 🧟 Não é nenhuma das que você pensou. E a sua, qual seria? Comenta 👇\n\n#curiosidades #historias #vocesabia #zumbi #apocalipse",
+   "legenda_instagram": "Qual é a melhor arma num apocalipse zumbi? 🧟 Não é nenhuma das que você pensou. E a sua, qual seria? Comenta 👇\n\n#curiosidades #historias #vocesabia #zumbi #apocalipse",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-03/COIOTE-LOTE-03-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 7
+  }
+ ]
+}
