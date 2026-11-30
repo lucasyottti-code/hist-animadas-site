@@ -1,0 +1,80 @@
+{
+ "canal": {
+  "id": "FEIJAO",
+  "nome": "Feijão Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-02",
+ "gerado": "2026-11-30T17:50:13",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 38.83,
+   "revisao": "aprovado",
+   "titulo": "Às sete da manhã, toda mentira virou espirro",
+   "legenda": "Às sete da manhã, toda mentira virou espirro. Lá em casa, ninguém sabia ainda. O pai sentou com o pão: acordei cedinho hoje. Atchim. Aí a mãe passou com a xícara…",
+   "legenda_tiktok": "Às sete da manhã, toda mentira virou espirro. Lá em casa, ninguém sabia ainda. O pai sentou com o pão: acordei cedinho hoje. Atchim. Aí a mãe passou com a xícara…\n\n#historia #familia #storytime #animacao #feijaoclip",
+   "legenda_instagram": "Às sete da manhã, toda mentira virou espirro. Lá em casa, ninguém sabia ainda. O pai sentou com o pão: acordei cedinho hoje. Atchim. Aí a mãe passou com a xícara…\n\n#historia #familia #storytime #animacao #feijaoclip",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FEIJAO-LOTE-02/FEIJAO-LOTE-02-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 4
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 42.73,
+   "revisao": "aprovado",
+   "titulo": "Toda noite, às três da manhã, a babá eletrônica do meu irmão canta",
+   "legenda": "Toda noite, às três da manhã, a babá eletrônica do meu irmão canta. Com a casa inteira dormindo. Na primeira vez, achei que era sonho. Na segunda, acordei a mãe. Ela escutou e só sorriu…",
+   "legenda_tiktok": "Toda noite, às três da manhã, a babá eletrônica do meu irmão canta. Com a casa inteira dormindo. Na primeira vez, achei que era sonho. Na segunda, acordei a mãe. Ela escutou e só sorriu…\n\n#historia #familia #storytime #animacao #feijaoclip",
+   "legenda_instagram": "Toda noite, às três da manhã, a babá eletrônica do meu irmão canta. Com a casa inteira dormindo. Na primeira vez, achei que era sonho. Na segunda, acordei a mãe. Ela escutou e só sorriu…\n\n#historia #familia #storytime #animacao #feijaoclip",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FEIJAO-LOTE-02/FEIJAO-LOTE-02-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 5
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 43.87,
+   "revisao": "aprovado",
+   "titulo": "Tirei quatro em matemática. O Wi-Fi caiu",
+   "legenda": "Tirei quatro em matemática. O Wi-Fi caiu. Na geladeira, um bilhete da mãe: senha nova, quanto é sete vezes oito? Semana seguinte, cinco em ciências. Caiu de novo…",
+   "legenda_tiktok": "Tirei quatro em matemática. O Wi-Fi caiu. Na geladeira, um bilhete da mãe: senha nova, quanto é sete vezes oito? Semana seguinte, cinco em ciências. Caiu de novo…\n\n#historia #familia #storytime #animacao #feijaoclip",
+   "legenda_instagram": "Tirei quatro em matemática. O Wi-Fi caiu. Na geladeira, um bilhete da mãe: senha nova, quanto é sete vezes oito? Semana seguinte, cinco em ciências. Caiu de novo…\n\n#historia #familia #storytime #animacao #feijaoclip",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FEIJAO-LOTE-02/FEIJAO-LOTE-02-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 6
+  }
+ ]
+}
