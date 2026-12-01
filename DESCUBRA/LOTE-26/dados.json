@@ -1,0 +1,61 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-26",
+ "gerado": "2026-11-30T10:13:09",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.93,
+   "revisao": "aprovado",
+   "titulo": "O Saci aguentaria pular numa perna só?",
+   "legenda": "O Saci aguentaria pular numa perna só? 🦵 No Brasil inteiro tem um passarinho chamado saci: fácil de ouvir, difícil de ver, e que bota o ovo no ninho dos outros. Você já ouviu esse assobio? Conta aí 👇",
+   "legenda_tiktok": "O Saci aguentaria pular numa perna só? 🦵 No Brasil inteiro tem um passarinho chamado saci: fácil de ouvir, difícil de ver, e que bota o ovo no ninho dos outros. Você já ouviu esse assobio? Conta aí 👇\n\n#curiosidades #natureza #vocesabia #folclore #aves",
+   "legenda_instagram": "O Saci aguentaria pular numa perna só? 🦵 No Brasil inteiro tem um passarinho chamado saci: fácil de ouvir, difícil de ver, e que bota o ovo no ninho dos outros. Você já ouviu esse assobio? Conta aí 👇\n\n#curiosidades #natureza #vocesabia #folclore #aves",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-26/DESCUBRA-LOTE-26-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 101
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 68.97,
+   "revisao": "aprovado",
+   "titulo": "A Iara poderia existir de verdade?",
+   "legenda": "A Iara poderia existir de verdade? 🎶 A sereia que os navegadores viam tem nome: peixe-boi. E o da Amazônia está Vulnerável. Manda pro pescador da família 👇",
+   "legenda_tiktok": "A Iara poderia existir de verdade? 🎶 A sereia que os navegadores viam tem nome: peixe-boi. E o da Amazônia está Vulnerável. Manda pro pescador da família 👇\n\n#curiosidades #natureza #vocesabia #folclore #animais",
+   "legenda_instagram": "A Iara poderia existir de verdade? 🎶 A sereia que os navegadores viam tem nome: peixe-boi. E o da Amazônia está Vulnerável. Manda pro pescador da família 👇\n\n#curiosidades #natureza #vocesabia #folclore #animais",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-26/DESCUBRA-LOTE-26-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 102
+  }
+ ]
+}
