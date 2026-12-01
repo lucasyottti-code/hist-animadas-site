@@ -1,0 +1,80 @@
+{
+ "canal": {
+  "id": "OFFICE",
+  "nome": "Office Clips",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-09",
+ "gerado": "2026-12-01T10:34:51",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 105.35,
+   "revisao": "aprovado",
+   "titulo": "A marca que todo criminoso TEMIA no Japão",
+   "legenda": "No Japão antigo, a tatuagem era castigo do juiz. Aí virou arte. Você cobriria a marca ou andaria de manga comprida a vida toda?",
+   "legenda_tiktok": "No Japão antigo, a tatuagem era castigo do juiz. Aí virou arte. Você cobriria a marca ou andaria de manga comprida a vida toda?\n\n#curiosidades #japao #esevoce #historia #tatuagem",
+   "legenda_instagram": "No Japão antigo, a tatuagem era castigo do juiz. Aí virou arte. Você cobriria a marca ou andaria de manga comprida a vida toda?\n\n#curiosidades #japao #esevoce #historia #tatuagem",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-09/OFFICE-LOTE-09-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 29
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 96.92,
+   "revisao": "aprovado",
+   "titulo": "Por que NÃO existe quarto andar na Coreia",
+   "legenda": "Em Seul, o quarto andar some do elevador e vira uma letra. Você apertava o F ou ia embora?",
+   "legenda_tiktok": "Em Seul, o quarto andar some do elevador e vira uma letra. Você apertava o F ou ia embora?\n\n#curiosidades #coreia #esevoce #seul #superstição",
+   "legenda_instagram": "Em Seul, o quarto andar some do elevador e vira uma letra. Você apertava o F ou ia embora?\n\n#curiosidades #coreia #esevoce #seul #superstição",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-09/OFFICE-LOTE-09-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 30
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 84.69,
+   "revisao": "aprovado",
+   "titulo": "Por que a mochila escolar no Japão custa o preço de um CELULAR",
+   "legenda": "No Japão, a mochila da primeira série custa o preço de um celular e dura seis anos. Quantas mochilas você gastou na escola?",
+   "legenda_tiktok": "No Japão, a mochila da primeira série custa o preço de um celular e dura seis anos. Quantas mochilas você gastou na escola?\n\n#curiosidades #japao #esevoce #escola #randoseru",
+   "legenda_instagram": "No Japão, a mochila da primeira série custa o preço de um celular e dura seis anos. Quantas mochilas você gastou na escola?\n\n#curiosidades #japao #esevoce #escola #randoseru",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-09/OFFICE-LOTE-09-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 31
+  }
+ ]
+}
