@@ -1,0 +1,82 @@
+{
+ "canal": {
+  "id": "FILMES",
+  "nome": "Office Filmes",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-02",
+ "gerado": "2026-11-30T20:11:04",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.17,
+   "revisao": "aprovado",
+   "titulo": "O que o Joe fez com o celular da Beck? Você (You), da Netflix",
+   "legenda": "Ela comprou um livro e pagou no cartão. Com o nome dela, o gerente da livraria achou as redes, o endereço e a janela sem cortina, e ainda ficou com o celular dela sem ela saber. Você deixa o seu perfil aberto ou fechado?",
+   "legenda_tiktok": "Ela comprou um livro e pagou no cartão. Com o nome dela, o gerente da livraria achou as redes, o endereço e a janela sem cortina, e ainda ficou com o celular dela sem ela saber. Você deixa o seu perfil aberto ou fechado?\n\n#series #filmes #resumodeserie #vocenetflix #joegoldberg",
+   "legenda_instagram": "Ela comprou um livro e pagou no cartão. Com o nome dela, o gerente da livraria achou as redes, o endereço e a janela sem cortina, e ainda ficou com o celular dela sem ela saber. Você deixa o seu perfil aberto ou fechado?\n\n#series #filmes #resumodeserie #vocenetflix #joegoldberg",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 6,
+   "removido": "2026-12-01"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.23,
+   "revisao": "aprovado",
+   "titulo": "Quem era o paciente 67 de Ilha do Medo?",
+   "legenda": "Dois agentes federais chegam a um hospital psiquiátrico numa ilha pra achar uma paciente que sumiu do quarto, descalça. No farol, o agente descobre quem é o paciente 67. Na sua leitura, ele recaiu de verdade ou escolheu ir?",
+   "legenda_tiktok": "Dois agentes federais chegam a um hospital psiquiátrico numa ilha pra achar uma paciente que sumiu do quarto, descalça. No farol, o agente descobre quem é o paciente 67. Na sua leitura, ele recaiu de verdade ou escolheu ir?\n\n#series #filmes #resumodeserie #ilhadomedo #shutterisland",
+   "legenda_instagram": "Dois agentes federais chegam a um hospital psiquiátrico numa ilha pra achar uma paciente que sumiu do quarto, descalça. No farol, o agente descobre quem é o paciente 67. Na sua leitura, ele recaiu de verdade ou escolheu ir?\n\n#series #filmes #resumodeserie #ilhadomedo #shutterisland",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FILMES-LOTE-02/FILMES-LOTE-02-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 7
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.53,
+   "revisao": "aprovado",
+   "titulo": "Como a Joyce falou com o Will pelas luzes de Natal? Stranger Things",
+   "legenda": "Em 1983, o Will sumiu voltando pra casa de bicicleta. A mãe dele pintou o alfabeto na parede, pendurou uma luz de Natal em cada letra, e as luzes responderam. Você acreditava na Joyce ou no chefe de polícia?",
+   "legenda_tiktok": "Em 1983, o Will sumiu voltando pra casa de bicicleta. A mãe dele pintou o alfabeto na parede, pendurou uma luz de Natal em cada letra, e as luzes responderam. Você acreditava na Joyce ou no chefe de polícia?\n\n#series #filmes #resumodeserie #strangerthings #willbyers",
+   "legenda_instagram": "Em 1983, o Will sumiu voltando pra casa de bicicleta. A mãe dele pintou o alfabeto na parede, pendurou uma luz de Natal em cada letra, e as luzes responderam. Você acreditava na Joyce ou no chefe de polícia?\n\n#series #filmes #resumodeserie #strangerthings #willbyers",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 8,
+   "removido": "2026-12-02"
+  }
+ ]
+}
