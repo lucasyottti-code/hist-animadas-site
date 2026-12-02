@@ -22,13 +22,14 @@
    "plataformas": [
     "tiktok"
    ],
-   "previa": "previa/V01-v2.mp4",
-   "capa": "previa/V01-v2.jpg",
-   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-01/ESTRANHOS-LOTE-01-V01-v2.mp4",
+   "previa": null,
+   "capa": null,
+   "download": null,
    "v": {
     "video": "v2"
    },
-   "numero": 1
+   "numero": 1,
+   "removido": "2026-12-02"
   }
  ]
 }
