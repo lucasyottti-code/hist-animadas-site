@@ -1,0 +1,111 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-27",
+ "gerado": "2026-12-01T12:00:19",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 88.47,
+   "revisao": "aprovado",
+   "titulo": "Como um dragão chinês, sem asa nenhuma, voaria de verdade?",
+   "legenda": "Como um dragão chinês, sem asa nenhuma, voaria de verdade? 🐉 A resposta passa por uma cobra, uma aranha e um raio. Você esperava esse final? Comenta aí 👇",
+   "legenda_tiktok": "Como um dragão chinês, sem asa nenhuma, voaria de verdade? 🐉 A resposta passa por uma cobra, uma aranha e um raio. Você esperava esse final? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Como um dragão chinês, sem asa nenhuma, voaria de verdade? 🐉 A resposta passa por uma cobra, uma aranha e um raio. Você esperava esse final? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-27/DESCUBRA-LOTE-27-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 103
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 66.0,
+   "revisao": "aprovado",
+   "titulo": "Como o mosassauro engolia um tubarão inteiro?",
+   "legenda": "Como o mosassauro engolia um tubarão inteiro? 🦈 O queixo abria no meio e tinha dente até no céu da boca. Você encarava um mergulho com ele? Comenta aí 👇",
+   "legenda_tiktok": "Como o mosassauro engolia um tubarão inteiro? 🦈 O queixo abria no meio e tinha dente até no céu da boca. Você encarava um mergulho com ele? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #ciencia",
+   "legenda_instagram": "Como o mosassauro engolia um tubarão inteiro? 🦈 O queixo abria no meio e tinha dente até no céu da boca. Você encarava um mergulho com ele? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-27/DESCUBRA-LOTE-27-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 104
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.67,
+   "revisao": "aprovado",
+   "titulo": "E se você criasse um mosassauro em casa?",
+   "legenda": "E se você criasse um mosassauro em casa? 🌊 Aquário, piscina, lago: nada segura esse filhote. Onde você ia arrumar lugar pra ele? Comenta aí 👇",
+   "legenda_tiktok": "E se você criasse um mosassauro em casa? 🌊 Aquário, piscina, lago: nada segura esse filhote. Onde você ia arrumar lugar pra ele? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #ciencia",
+   "legenda_instagram": "E se você criasse um mosassauro em casa? 🌊 Aquário, piscina, lago: nada segura esse filhote. Onde você ia arrumar lugar pra ele? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-27/DESCUBRA-LOTE-27-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 105
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.86,
+   "revisao": "aprovado",
+   "titulo": "O espinossauro sabia nadar?",
+   "legenda": "O espinossauro sabia nadar? 🦖 Osso de pinguim, cauda de crocodilo, e uma briga de cientistas que ainda não acabou. Nadador ou pescador de beira? Comenta aí 👇",
+   "legenda_tiktok": "O espinossauro sabia nadar? 🦖 Osso de pinguim, cauda de crocodilo, e uma briga de cientistas que ainda não acabou. Nadador ou pescador de beira? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dinossauros #ciencia",
+   "legenda_instagram": "O espinossauro sabia nadar? 🦖 Osso de pinguim, cauda de crocodilo, e uma briga de cientistas que ainda não acabou. Nadador ou pescador de beira? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dinossauros #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-27/DESCUBRA-LOTE-27-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 106
+  }
+ ]
+}
