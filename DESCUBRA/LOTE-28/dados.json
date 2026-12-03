@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-28",
- "gerado": "2026-12-02T21:31:54",
+ "gerado": "2026-12-03T11:24:00",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 94.86,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como a evolução montou o tricerátops?",
    "legenda": "Como a evolução montou o tricerátops, peça por peça? 🦖 Você adivinhou o bicho antes dos chifres? Comenta aí 👇",
    "legenda_tiktok": "Como a evolução montou o tricerátops, peça por peça? 🦖 Você adivinhou o bicho antes dos chifres? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 107
   },
   {
    "id": "V02",
@@ -39,7 +39,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 85.1,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se um espinossauro nascesse hoje na Amazônia?",
    "legenda": "E se um espinossauro nascesse hoje, na Amazônia? 🦕 Qual bicho você achou que ia parar ele? Comenta aí 👇",
    "legenda_tiktok": "E se um espinossauro nascesse hoje, na Amazônia? 🦕 Qual bicho você achou que ia parar ele? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #brasil",
@@ -55,7 +55,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 108
   },
   {
    "id": "V03",
@@ -64,7 +64,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 95.03,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se a maior cobra da história nascesse hoje?",
    "legenda": "E se a titanoboa, a maior cobra já encontrada, nascesse hoje? 🐍 Você entrava nessa piscina? Comenta aí 👇",
    "legenda_tiktok": "E se a titanoboa, a maior cobra já encontrada, nascesse hoje? 🐍 Você entrava nessa piscina? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
@@ -80,7 +80,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 109
   },
   {
    "id": "V04",
@@ -89,7 +89,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 93.2,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como um ovo de dragão ficaria vivo por quinhentos anos?",
    "legenda": "Como um ovo de dragão ficaria vivo por quinhentos anos? 🥚🐉 A receita tem açúcar que vira vidro, casca de pedra e fogo. Qual truque te pegou de surpresa? Comenta aí 👇",
    "legenda_tiktok": "Como um ovo de dragão ficaria vivo por quinhentos anos? 🥚🐉 A receita tem açúcar que vira vidro, casca de pedra e fogo. Qual truque te pegou de surpresa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -105,7 +105,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 110
   },
   {
    "id": "V05",
@@ -114,7 +114,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 78.87,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como um dinossauro gigante andava na lama sem afundar?",
    "legenda": "Como um dinossauro gigante andava na lama sem afundar? 🦕 O segredo está no pé: almofada de gordura e três garras. Você sabia dessa? Comenta aí 👇",
    "legenda_tiktok": "Como um dinossauro gigante andava na lama sem afundar? 🦕 O segredo está no pé: almofada de gordura e três garras. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dinossauros #ciencia",
@@ -130,7 +130,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 111
   },
   {
    "id": "V06",
@@ -139,7 +139,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 93.95,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como um dragão dormiria cem anos sem morrer de fome?",
    "legenda": "Como um dragão dormiria cem anos sem morrer de fome? 🐉 A resposta tem urso, tartaruga, astronauta e um peixe que vive no barro. Qual truque te surpreendeu mais? Comenta aí 👇",
    "legenda_tiktok": "Como um dragão dormiria cem anos sem morrer de fome? 🐉 A resposta tem urso, tartaruga, astronauta e um peixe que vive no barro. Qual truque te surpreendeu mais? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -155,7 +155,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 112
   }
  ]
 }

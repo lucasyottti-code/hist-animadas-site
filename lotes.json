@@ -850,15 +850,6 @@
   "formato": "curtos"
  },
  {
-  "canal": "DESCUBRA",
-  "nome": "Descubra Natureza",
-  "lote": "LOTE-28",
-  "gerado": "2026-12-02T21:31:54",
-  "videos": 6,
-  "postados": 0,
-  "formato": "curtos"
- },
- {
   "canal": "OFFICE",
   "nome": "Office Clips",
   "lote": "LOTE-10",
@@ -872,6 +863,15 @@
   "nome": "Coiote Clip",
   "lote": "LOTE-07",
   "gerado": "2026-12-03T11:22:40",
+  "videos": 6,
+  "postados": 0,
+  "formato": "curtos"
+ },
+ {
+  "canal": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "lote": "LOTE-28",
+  "gerado": "2026-12-03T11:24:00",
   "videos": 6,
   "postados": 0,
   "formato": "curtos"
