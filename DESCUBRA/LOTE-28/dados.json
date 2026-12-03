@@ -1,0 +1,161 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-28",
+ "gerado": "2026-12-02T21:31:54",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 94.86,
+   "revisao": "pendente",
+   "titulo": "Como a evolução montou o tricerátops?",
+   "legenda": "Como a evolução montou o tricerátops, peça por peça? 🦖 Você adivinhou o bicho antes dos chifres? Comenta aí 👇",
+   "legenda_tiktok": "Como a evolução montou o tricerátops, peça por peça? 🦖 Você adivinhou o bicho antes dos chifres? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Como a evolução montou o tricerátops, peça por peça? 🦖 Você adivinhou o bicho antes dos chifres? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-28/DESCUBRA-LOTE-28-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 85.1,
+   "revisao": "pendente",
+   "titulo": "E se um espinossauro nascesse hoje na Amazônia?",
+   "legenda": "E se um espinossauro nascesse hoje, na Amazônia? 🦕 Qual bicho você achou que ia parar ele? Comenta aí 👇",
+   "legenda_tiktok": "E se um espinossauro nascesse hoje, na Amazônia? 🦕 Qual bicho você achou que ia parar ele? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #brasil",
+   "legenda_instagram": "E se um espinossauro nascesse hoje, na Amazônia? 🦕 Qual bicho você achou que ia parar ele? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #brasil",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-28/DESCUBRA-LOTE-28-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 95.03,
+   "revisao": "pendente",
+   "titulo": "E se a maior cobra da história nascesse hoje?",
+   "legenda": "E se a titanoboa, a maior cobra já encontrada, nascesse hoje? 🐍 Você entrava nessa piscina? Comenta aí 👇",
+   "legenda_tiktok": "E se a titanoboa, a maior cobra já encontrada, nascesse hoje? 🐍 Você entrava nessa piscina? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
+   "legenda_instagram": "E se a titanoboa, a maior cobra já encontrada, nascesse hoje? 🐍 Você entrava nessa piscina? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-28/DESCUBRA-LOTE-28-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 93.2,
+   "revisao": "pendente",
+   "titulo": "Como um ovo de dragão ficaria vivo por quinhentos anos?",
+   "legenda": "Como um ovo de dragão ficaria vivo por quinhentos anos? 🥚🐉 A receita tem açúcar que vira vidro, casca de pedra e fogo. Qual truque te pegou de surpresa? Comenta aí 👇",
+   "legenda_tiktok": "Como um ovo de dragão ficaria vivo por quinhentos anos? 🥚🐉 A receita tem açúcar que vira vidro, casca de pedra e fogo. Qual truque te pegou de surpresa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Como um ovo de dragão ficaria vivo por quinhentos anos? 🥚🐉 A receita tem açúcar que vira vidro, casca de pedra e fogo. Qual truque te pegou de surpresa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-28/DESCUBRA-LOTE-28-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 78.87,
+   "revisao": "pendente",
+   "titulo": "Como um dinossauro gigante andava na lama sem afundar?",
+   "legenda": "Como um dinossauro gigante andava na lama sem afundar? 🦕 O segredo está no pé: almofada de gordura e três garras. Você sabia dessa? Comenta aí 👇",
+   "legenda_tiktok": "Como um dinossauro gigante andava na lama sem afundar? 🦕 O segredo está no pé: almofada de gordura e três garras. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dinossauros #ciencia",
+   "legenda_instagram": "Como um dinossauro gigante andava na lama sem afundar? 🦕 O segredo está no pé: almofada de gordura e três garras. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dinossauros #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V05-v1.mp4",
+   "capa": "previa/V05-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-28/DESCUBRA-LOTE-28-V05-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V06",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 93.95,
+   "revisao": "pendente",
+   "titulo": "Como um dragão dormiria cem anos sem morrer de fome?",
+   "legenda": "Como um dragão dormiria cem anos sem morrer de fome? 🐉 A resposta tem urso, tartaruga, astronauta e um peixe que vive no barro. Qual truque te surpreendeu mais? Comenta aí 👇",
+   "legenda_tiktok": "Como um dragão dormiria cem anos sem morrer de fome? 🐉 A resposta tem urso, tartaruga, astronauta e um peixe que vive no barro. Qual truque te surpreendeu mais? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Como um dragão dormiria cem anos sem morrer de fome? 🐉 A resposta tem urso, tartaruga, astronauta e um peixe que vive no barro. Qual truque te surpreendeu mais? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V06-v1.mp4",
+   "capa": "previa/V06-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-28/DESCUBRA-LOTE-28-V06-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}
