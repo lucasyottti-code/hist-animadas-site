@@ -859,20 +859,20 @@
   "formato": "curtos"
  },
  {
-  "canal": "COIOTE",
-  "nome": "Coiote Clip",
-  "lote": "LOTE-07",
-  "gerado": "2026-12-03T03:35:10",
-  "videos": 6,
-  "postados": 0,
-  "formato": "curtos"
- },
- {
   "canal": "OFFICE",
   "nome": "Office Clips",
   "lote": "LOTE-10",
   "gerado": "2026-12-03T08:56:59",
   "videos": 3,
+  "postados": 0,
+  "formato": "curtos"
+ },
+ {
+  "canal": "COIOTE",
+  "nome": "Coiote Clip",
+  "lote": "LOTE-07",
+  "gerado": "2026-12-03T11:21:43",
+  "videos": 6,
   "postados": 0,
   "formato": "curtos"
  }

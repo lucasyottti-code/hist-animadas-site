@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-07",
- "gerado": "2026-12-03T03:35:10",
+ "gerado": "2026-12-03T11:21:43",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 90.63,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que colocaram pneu de borracha num trem?",
    "legenda": "Ele trocou as rodas de aço de um trem por pneu de borracha e apostou o emprego que ninguém ia acordar 🚂 Você dormiria nesse trem? Comenta 👇",
    "legenda_tiktok": "Ele trocou as rodas de aço de um trem por pneu de borracha e apostou o emprego que ninguém ia acordar 🚂 Você dormiria nesse trem? Comenta 👇\n\n#curiosidades #historias #vocesabia #invencoes #trem",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 15
   },
   {
    "id": "V02",
@@ -37,7 +37,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 78.92,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que toda fechadura já inventada foi vencida?",
    "legenda": "Toda fechadura já inventada foi vencida 🔐 Inclusive a que tá na sua porta agora. Já ficou trancado pra fora? Conta como entrou 👇",
    "legenda_tiktok": "Toda fechadura já inventada foi vencida 🔐 Inclusive a que tá na sua porta agora. Já ficou trancado pra fora? Conta como entrou 👇\n\n#curiosidades #historias #vocesabia #invencoes #historia",
@@ -51,7 +51,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 16
   },
   {
    "id": "V03",
@@ -60,7 +60,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 70.1,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que avião usa rebite e não solda?",
    "legenda": "Por que avião usa rebite e não solda? ✈️ Tudo começa com um prego. Você jurava que avião era soldado? Comenta 👇",
    "legenda_tiktok": "Por que avião usa rebite e não solda? ✈️ Tudo começa com um prego. Você jurava que avião era soldado? Comenta 👇\n\n#curiosidades #historias #vocesabia #ciencia #aviao",
@@ -74,7 +74,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 17
   },
   {
    "id": "V04",
@@ -83,7 +83,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 91.33,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que alguns caminhões de lixo têm dois volantes?",
    "legenda": "Por que alguns caminhões de lixo têm dois volantes? 🚛 A resposta decide uma aposta de cem lixeiras. Você apostava em quem? Comenta 👇",
    "legenda_tiktok": "Por que alguns caminhões de lixo têm dois volantes? 🚛 A resposta decide uma aposta de cem lixeiras. Você apostava em quem? Comenta 👇\n\n#curiosidades #historias #vocesabia #invencoes #caminhao",
@@ -97,7 +97,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 18
   },
   {
    "id": "V05",
@@ -106,7 +106,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 69.0,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como foi o tiro de sniper mais longo da história?",
    "legenda": "O tiro de sniper mais longo da história: mais de 3 km, uns 10 segundos no ar 🎯 Você ficava parado esse tempo todo? Comenta 👇",
    "legenda_tiktok": "O tiro de sniper mais longo da história: mais de 3 km, uns 10 segundos no ar 🎯 Você ficava parado esse tempo todo? Comenta 👇\n\n#curiosidades #historias #vocesabia #ciencia #fisica",
@@ -120,7 +120,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 19
   },
   {
    "id": "V06",
@@ -129,7 +129,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 72.67,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que as balas não queimavam um dirigível de hidrogênio?",
    "legenda": "Em 1916, as balas atravessavam um dirigível cheio de hidrogênio e nada pegava fogo 🔥 Até um piloto mudar o jeito de atirar. Você sabia dessa? Comenta 👇",
    "legenda_tiktok": "Em 1916, as balas atravessavam um dirigível cheio de hidrogênio e nada pegava fogo 🔥 Até um piloto mudar o jeito de atirar. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #historia #ciencia",
@@ -143,7 +143,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 20
   }
  ]
 }
