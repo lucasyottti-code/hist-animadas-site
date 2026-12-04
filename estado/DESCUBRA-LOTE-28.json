@@ -1,0 +1,37 @@
+{
+ "videos": {
+  "V01": {
+   "postado": {
+    "facebook": "2026-12-03",
+    "instagram": "2026-12-03",
+    "tiktok": "2026-12-03"
+   }
+  },
+  "V02": {
+   "postado": {
+    "facebook": "2026-12-03",
+    "instagram": "2026-12-03",
+    "tiktok": "2026-12-03"
+   }
+  },
+  "V03": {
+   "postado": {
+    "facebook": "2026-12-03",
+    "instagram": "2026-12-03"
+   }
+  },
+  "V04": {
+   "postado": {
+    "facebook": "2026-12-04",
+    "instagram": "2026-12-04"
+   }
+  },
+  "V05": {
+   "postado": {}
+  },
+  "V06": {
+   "postado": {}
+  }
+ },
+ "atualizado": "2026-12-04T15:44:40.986471+00:00"
+}
