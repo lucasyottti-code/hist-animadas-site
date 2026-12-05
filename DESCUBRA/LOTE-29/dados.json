@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-29",
- "gerado": "2026-12-05T16:17:39",
+ "gerado": "2026-12-05T16:20:26",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 71.47,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "A baleia já andou em quatro patas?",
    "legenda": "A baleia já andou em quatro patas? 🐋 E carrega a prova no esqueleto até hoje. Você sabia dessa? Comenta aí 👇",
    "legenda_tiktok": "A baleia já andou em quatro patas? 🐋 E carrega a prova no esqueleto até hoje. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #oceano",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 113
   },
   {
    "id": "V02",
@@ -39,7 +39,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 90.37,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como o sangue de um dragão de gelo não congela?",
    "legenda": "Como o sangue de um dragão de gelo não congela? 🧊🐉 O truque existe de verdade, num peixe da Antártida. E o gelo que sobra lá dentro, como você tirava? Comenta aí 👇",
    "legenda_tiktok": "Como o sangue de um dragão de gelo não congela? 🧊🐉 O truque existe de verdade, num peixe da Antártida. E o gelo que sobra lá dentro, como você tirava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -55,7 +55,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 114
   },
   {
    "id": "V03",
@@ -64,7 +64,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 89.47,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como um filhote de dragão aprenderia a cuspir fogo sem morrer?",
    "legenda": "Como um filhote de dragão aprenderia a cuspir fogo sem morrer? 🐉🔥 A receita tem cocô de coala, dente de leite e meleca. Qual parte te deu mais nojo? Comenta aí 👇",
    "legenda_tiktok": "Como um filhote de dragão aprenderia a cuspir fogo sem morrer? 🐉🔥 A receita tem cocô de coala, dente de leite e meleca. Qual parte te deu mais nojo? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -80,7 +80,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 115
   },
   {
    "id": "V04",
@@ -89,7 +89,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 93.3,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como um tubarão falso afundaria um navio de guerra?",
    "legenda": "Como um tubarão falso afundaria um navio de guerra? 🦈 O plano tem leme, anzol e refletor de bicicleta. Você entrava nesse tubarão? Comenta aí 👇",
    "legenda_tiktok": "Como um tubarão falso afundaria um navio de guerra? 🦈 O plano tem leme, anzol e refletor de bicicleta. Você entrava nesse tubarão? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #animais",
@@ -105,7 +105,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 116
   }
  ]
 }
