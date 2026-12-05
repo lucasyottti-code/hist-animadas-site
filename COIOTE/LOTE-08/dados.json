@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-08",
- "gerado": "2026-12-05T15:01:25",
+ "gerado": "2026-12-05T15:18:55",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 72.53,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como um vulcão vira um rio de lava no seu quintal?",
    "legenda": "Da boca do vulcão até uma cachoeira de lava no fundo de casa 🌋 Você moraria nesse quintal? Comenta 👇",
    "legenda_tiktok": "Da boca do vulcão até uma cachoeira de lava no fundo de casa 🌋 Você moraria nesse quintal? Comenta 👇\n\n#curiosidades #historias #vocesabia #vulcao #engenharia",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 21
   },
   {
    "id": "V02",
@@ -37,7 +37,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 70.17,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que o preso dava o jantar pra parede?",
    "legenda": "Morrendo de fome, ele dava o jantar inteiro pra parede da cela 🧱 Você aguentava a linguiça debaixo do nariz? Comenta 👇",
    "legenda_tiktok": "Morrendo de fome, ele dava o jantar inteiro pra parede da cela 🧱 Você aguentava a linguiça debaixo do nariz? Comenta 👇\n\n#curiosidades #historias #vocesabia #ciencia #fuga",
@@ -51,7 +51,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 22
   },
   {
    "id": "V03",
@@ -60,7 +60,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 97.57,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que caminhão de leite balança parado no sinal?",
    "legenda": "Por que caminhão de leite balança parado no sinal? 🥛 O de gasolina, do lado, não mexe um centímetro. Você sabia dessa? Comenta 👇",
    "legenda_tiktok": "Por que caminhão de leite balança parado no sinal? 🥛 O de gasolina, do lado, não mexe um centímetro. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #caminhao #ciencia",
@@ -74,7 +74,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 23
   },
   {
    "id": "V04",
@@ -83,7 +83,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 67.43,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que os caixas vivem ganhando na loteria?",
    "legenda": "Por que caixa de loja vive ganhando na loteria? 🎟️ Esse aqui ficou com o bilhete de um milhão do cliente. Você devolvia? Comenta 👇",
    "legenda_tiktok": "Por que caixa de loja vive ganhando na loteria? 🎟️ Esse aqui ficou com o bilhete de um milhão do cliente. Você devolvia? Comenta 👇\n\n#curiosidades #historias #vocesabia #golpe #dinheiro",
@@ -97,7 +97,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 24
   }
  ]
 }
