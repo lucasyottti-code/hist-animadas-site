@@ -1,0 +1,111 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-29",
+ "gerado": "2026-12-05T16:17:39",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.47,
+   "revisao": "pendente",
+   "titulo": "A baleia já andou em quatro patas?",
+   "legenda": "A baleia já andou em quatro patas? 🐋 E carrega a prova no esqueleto até hoje. Você sabia dessa? Comenta aí 👇",
+   "legenda_tiktok": "A baleia já andou em quatro patas? 🐋 E carrega a prova no esqueleto até hoje. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #oceano",
+   "legenda_instagram": "A baleia já andou em quatro patas? 🐋 E carrega a prova no esqueleto até hoje. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #oceano",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-29/DESCUBRA-LOTE-29-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 90.37,
+   "revisao": "pendente",
+   "titulo": "Como o sangue de um dragão de gelo não congela?",
+   "legenda": "Como o sangue de um dragão de gelo não congela? 🧊🐉 O truque existe de verdade, num peixe da Antártida. E o gelo que sobra lá dentro, como você tirava? Comenta aí 👇",
+   "legenda_tiktok": "Como o sangue de um dragão de gelo não congela? 🧊🐉 O truque existe de verdade, num peixe da Antártida. E o gelo que sobra lá dentro, como você tirava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Como o sangue de um dragão de gelo não congela? 🧊🐉 O truque existe de verdade, num peixe da Antártida. E o gelo que sobra lá dentro, como você tirava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-29/DESCUBRA-LOTE-29-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 89.47,
+   "revisao": "pendente",
+   "titulo": "Como um filhote de dragão aprenderia a cuspir fogo sem morrer?",
+   "legenda": "Como um filhote de dragão aprenderia a cuspir fogo sem morrer? 🐉🔥 A receita tem cocô de coala, dente de leite e meleca. Qual parte te deu mais nojo? Comenta aí 👇",
+   "legenda_tiktok": "Como um filhote de dragão aprenderia a cuspir fogo sem morrer? 🐉🔥 A receita tem cocô de coala, dente de leite e meleca. Qual parte te deu mais nojo? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Como um filhote de dragão aprenderia a cuspir fogo sem morrer? 🐉🔥 A receita tem cocô de coala, dente de leite e meleca. Qual parte te deu mais nojo? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-29/DESCUBRA-LOTE-29-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 93.3,
+   "revisao": "pendente",
+   "titulo": "Como um tubarão falso afundaria um navio de guerra?",
+   "legenda": "Como um tubarão falso afundaria um navio de guerra? 🦈 O plano tem leme, anzol e refletor de bicicleta. Você entrava nesse tubarão? Comenta aí 👇",
+   "legenda_tiktok": "Como um tubarão falso afundaria um navio de guerra? 🦈 O plano tem leme, anzol e refletor de bicicleta. Você entrava nesse tubarão? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #animais",
+   "legenda_instagram": "Como um tubarão falso afundaria um navio de guerra? 🦈 O plano tem leme, anzol e refletor de bicicleta. Você entrava nesse tubarão? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #animais",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-29/DESCUBRA-LOTE-29-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}
