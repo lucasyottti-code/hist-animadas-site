@@ -1,0 +1,34 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-04",
+ "gerado": "2026-12-07T16:07:42",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 69.63,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre os vikings",
+   "legenda": "10 coisas estranhas sobre os vikings 🪓 dente pintado, corvo que acha terra e o fim do mundo numa batalha só. Qual dessas você não sabia?",
+   "legenda_tiktok": "10 coisas estranhas sobre os vikings 🪓 dente pintado, corvo que acha terra e o fim do mundo numa batalha só. Qual dessas você não sabia?\n\n#coisasestranhas #vikings #historia #mitologianordica",
+   "legenda_instagram": "10 coisas estranhas sobre os vikings 🪓 dente pintado, corvo que acha terra e o fim do mundo numa batalha só. Qual dessas você não sabia?\n\n#coisasestranhas #vikings #historia #mitologianordica",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-04/ESTRANHOS-LOTE-04-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 8
+  }
+ ]
+}

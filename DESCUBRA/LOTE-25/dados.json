@@ -1,0 +1,61 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-25",
+ "gerado": "2026-11-29T12:55:45",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 97.87,
+   "revisao": "aprovado",
+   "titulo": "Por que os tiranossauros tinham mordida na cara?",
+   "legenda": "Por que os tiranossauros tinham mordida cicatrizada na cara? 🦖 Quem conta é o filhote. E na sua casa, quem é o irmão que foge do carinho da mãe? Comenta aí 👇",
+   "legenda_tiktok": "Por que os tiranossauros tinham mordida cicatrizada na cara? 🦖 Quem conta é o filhote. E na sua casa, quem é o irmão que foge do carinho da mãe? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #dinossauros",
+   "legenda_instagram": "Por que os tiranossauros tinham mordida cicatrizada na cara? 🦖 Quem conta é o filhote. E na sua casa, quem é o irmão que foge do carinho da mãe? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #dinossauros",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-25/DESCUBRA-LOTE-25-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 99
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 101.17,
+   "revisao": "aprovado",
+   "titulo": "Por que cortar a cabeça da hidra só piora?",
+   "legenda": "Por que cortar a cabeça da hidra só piora? 🐉 A resposta tem lagartixa, verme, veado e elefante. E um ponto fraco só. Você sabia qual era? Comenta aí 👇",
+   "legenda_tiktok": "Por que cortar a cabeça da hidra só piora? 🐉 A resposta tem lagartixa, verme, veado e elefante. E um ponto fraco só. Você sabia qual era? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Por que cortar a cabeça da hidra só piora? 🐉 A resposta tem lagartixa, verme, veado e elefante. E um ponto fraco só. Você sabia qual era? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-25/DESCUBRA-LOTE-25-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 100
+  }
+ ]
+}
