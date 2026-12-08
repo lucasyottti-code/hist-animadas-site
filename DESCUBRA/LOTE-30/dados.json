@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-30",
- "gerado": "2026-12-08T03:42:05",
+ "gerado": "2026-12-08T15:40:11",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 95.5,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se você montasse um gorila pra viver na neve?",
    "legenda": "E se você montasse um gorila pra viver na neve? 🦍❄️ No fim ele vira um bicho que você conhece de nome. Manda pra quem dorme de meia 👇",
    "legenda_tiktok": "E se você montasse um gorila pra viver na neve? 🦍❄️ No fim ele vira um bicho que você conhece de nome. Manda pra quem dorme de meia 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 117
   },
   {
    "id": "V02",
@@ -39,7 +39,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 86.3,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como um dragão vive mil anos sem envelhecer?",
    "legenda": "Como um dragão vive mil anos sem envelhecer? 🐉 Cada peça dele existe num bicho de verdade. E em você, o que você consertava? Comenta aí 👇",
    "legenda_tiktok": "Como um dragão vive mil anos sem envelhecer? 🐉 Cada peça dele existe num bicho de verdade. E em você, o que você consertava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -55,7 +55,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 118
   },
   {
    "id": "V03",
@@ -64,7 +64,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 97.43,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O que nasce de um tiranossauro com um tricerátops?",
    "legenda": "O que nasce de um tiranossauro com um tricerátops? 🦖 Saem três misturas. Qual delas você queria? Comenta aí 👇",
    "legenda_tiktok": "O que nasce de um tiranossauro com um tricerátops? 🦖 Saem três misturas. Qual delas você queria? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dinossauros #animais",
@@ -80,7 +80,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 119
   },
   {
    "id": "V04",
@@ -89,7 +89,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 64.4,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O que fazer se você cair numa água cheia de jacaré?",
    "legenda": "O que fazer se você cair numa água cheia de jacaré? 🐊 Nadar rápido pra margem é o primeiro erro. Você sabia dessa? Comenta aí 👇",
    "legenda_tiktok": "O que fazer se você cair numa água cheia de jacaré? 🐊 Nadar rápido pra margem é o primeiro erro. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
@@ -105,7 +105,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 120
   }
  ]
 }

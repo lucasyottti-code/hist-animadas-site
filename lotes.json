@@ -942,15 +942,6 @@
   "formato": "curtos"
  },
  {
-  "canal": "DESCUBRA",
-  "nome": "Descubra Natureza",
-  "lote": "LOTE-30",
-  "gerado": "2026-12-08T03:42:05",
-  "videos": 4,
-  "postados": 0,
-  "formato": "curtos"
- },
- {
   "canal": "ESTRANHOS",
   "nome": "Por Quê, Mané?",
   "lote": "LOTE-05",
@@ -964,6 +955,15 @@
   "nome": "Coiote Clip",
   "lote": "LOTE-09",
   "gerado": "2026-12-08T15:39:35",
+  "videos": 4,
+  "postados": 0,
+  "formato": "curtos"
+ },
+ {
+  "canal": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "lote": "LOTE-30",
+  "gerado": "2026-12-08T15:40:11",
   "videos": 4,
   "postados": 0,
   "formato": "curtos"
