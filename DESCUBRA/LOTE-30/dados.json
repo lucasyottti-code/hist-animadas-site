@@ -1,0 +1,111 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-30",
+ "gerado": "2026-12-08T03:42:05",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 95.5,
+   "revisao": "pendente",
+   "titulo": "E se você montasse um gorila pra viver na neve?",
+   "legenda": "E se você montasse um gorila pra viver na neve? 🦍❄️ No fim ele vira um bicho que você conhece de nome. Manda pra quem dorme de meia 👇",
+   "legenda_tiktok": "E se você montasse um gorila pra viver na neve? 🦍❄️ No fim ele vira um bicho que você conhece de nome. Manda pra quem dorme de meia 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "E se você montasse um gorila pra viver na neve? 🦍❄️ No fim ele vira um bicho que você conhece de nome. Manda pra quem dorme de meia 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-30/DESCUBRA-LOTE-30-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 86.3,
+   "revisao": "pendente",
+   "titulo": "Como um dragão vive mil anos sem envelhecer?",
+   "legenda": "Como um dragão vive mil anos sem envelhecer? 🐉 Cada peça dele existe num bicho de verdade. E em você, o que você consertava? Comenta aí 👇",
+   "legenda_tiktok": "Como um dragão vive mil anos sem envelhecer? 🐉 Cada peça dele existe num bicho de verdade. E em você, o que você consertava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Como um dragão vive mil anos sem envelhecer? 🐉 Cada peça dele existe num bicho de verdade. E em você, o que você consertava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-30/DESCUBRA-LOTE-30-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 97.43,
+   "revisao": "pendente",
+   "titulo": "O que nasce de um tiranossauro com um tricerátops?",
+   "legenda": "O que nasce de um tiranossauro com um tricerátops? 🦖 Saem três misturas. Qual delas você queria? Comenta aí 👇",
+   "legenda_tiktok": "O que nasce de um tiranossauro com um tricerátops? 🦖 Saem três misturas. Qual delas você queria? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dinossauros #animais",
+   "legenda_instagram": "O que nasce de um tiranossauro com um tricerátops? 🦖 Saem três misturas. Qual delas você queria? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dinossauros #animais",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-30/DESCUBRA-LOTE-30-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 64.4,
+   "revisao": "pendente",
+   "titulo": "O que fazer se você cair numa água cheia de jacaré?",
+   "legenda": "O que fazer se você cair numa água cheia de jacaré? 🐊 Nadar rápido pra margem é o primeiro erro. Você sabia dessa? Comenta aí 👇",
+   "legenda_tiktok": "O que fazer se você cair numa água cheia de jacaré? 🐊 Nadar rápido pra margem é o primeiro erro. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
+   "legenda_instagram": "O que fazer se você cair numa água cheia de jacaré? 🐊 Nadar rápido pra margem é o primeiro erro. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-30/DESCUBRA-LOTE-30-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}

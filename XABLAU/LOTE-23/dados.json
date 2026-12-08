@@ -1,0 +1,162 @@
+{
+ "canal": {
+  "id": "XABLAU",
+  "nome": "Professor Xablau",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-23",
+ "gerado": "2026-12-07T10:24:27",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v2",
+   "duracao": 65.3,
+   "revisao": "aprovado",
+   "titulo": "O Roxo do Gojo vence o Kamehameha do Goku de frente? 💥",
+   "legenda": "O Roxo é um tiro só. O Kamehameha vai somando. De frente, quem ganha: Gojo ou Goku? 💥 Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "O Roxo é um tiro só. O Kamehameha vai somando. De frente, quem ganha: Gojo ou Goku? 💥 Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #jujutsukaisen #dragonball",
+   "legenda_instagram": "O Roxo é um tiro só. O Kamehameha vai somando. De frente, quem ganha: Gojo ou Goku? 💥 Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #jujutsukaisen #dragonball",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v2.mp4",
+   "capa": "previa/V01-v2.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-23/XABLAU-LOTE-23-V01-v2.mp4",
+   "v": {
+    "video": "v2"
+   },
+   "numero": 85
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v2",
+   "duracao": 67.0,
+   "revisao": "aprovado",
+   "titulo": "Saitama × Luffy Gear 5: um soco vence a borracha? 👊",
+   "legenda": "A borracha devolve o soco… até o soco ser rápido demais. Um soco do Saitama vence o Luffy Gear 5? 👊 Comenta: SAITAMA ou LUFFY 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "A borracha devolve o soco… até o soco ser rápido demais. Um soco do Saitama vence o Luffy Gear 5? 👊 Comenta: SAITAMA ou LUFFY 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #onepunchman #onepiece",
+   "legenda_instagram": "A borracha devolve o soco… até o soco ser rápido demais. Um soco do Saitama vence o Luffy Gear 5? 👊 Comenta: SAITAMA ou LUFFY 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #onepunchman #onepiece",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v2.mp4",
+   "capa": "previa/V02-v2.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-23/XABLAU-LOTE-23-V02-v2.mp4",
+   "v": {
+    "video": "v2"
+   },
+   "numero": 86
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v2",
+   "duracao": 65.56,
+   "revisao": "aprovado",
+   "titulo": "O Mahoraga se adapta ao Instinto Superior do Goku? 🌀",
+   "legenda": "Uma defesa é rápida. A outra aprende. O Mahoraga se adapta ao Instinto Superior, ou o Goku acaba antes? 🌀 Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "Uma defesa é rápida. A outra aprende. O Mahoraga se adapta ao Instinto Superior, ou o Goku acaba antes? 🌀 Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #jujutsukaisen #dragonball",
+   "legenda_instagram": "Uma defesa é rápida. A outra aprende. O Mahoraga se adapta ao Instinto Superior, ou o Goku acaba antes? 🌀 Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #jujutsukaisen #dragonball",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v2.mp4",
+   "capa": "previa/V03-v2.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-23/XABLAU-LOTE-23-V03-v2.mp4",
+   "v": {
+    "video": "v2"
+   },
+   "numero": 87
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v3",
+   "duracao": 68.49,
+   "revisao": "aprovado",
+   "titulo": "Sasuke contra Luffy: a borracha segura o Chidori? ⚡",
+   "legenda": "A borracha do Luffy segura o Chidori do Sasuke? ⚡ Segurou o raio. E a espada? Comenta: SASUKE ou LUFFY 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "A borracha do Luffy segura o Chidori do Sasuke? ⚡ Segurou o raio. E a espada? Comenta: SASUKE ou LUFFY 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #naruto #onepiece",
+   "legenda_instagram": "A borracha do Luffy segura o Chidori do Sasuke? ⚡ Segurou o raio. E a espada? Comenta: SASUKE ou LUFFY 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #naruto #onepiece",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V04-v3.mp4",
+   "capa": "previa/V04-v3.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-23/XABLAU-LOTE-23-V04-v3.mp4",
+   "v": {
+    "video": "v3"
+   },
+   "numero": 88
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v3",
+   "duracao": 70.93,
+   "revisao": "aprovado",
+   "titulo": "Zoro contra Naruto: da forma base até o máximo, quem vence? ⚔️",
+   "legenda": "Zoro contra Naruto, sem ninguém começar no máximo: da forma base até o topo. E sem o Bárion, quem levava? ⚔️ Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "Zoro contra Naruto, sem ninguém começar no máximo: da forma base até o topo. E sem o Bárion, quem levava? ⚔️ Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #onepiece #naruto",
+   "legenda_instagram": "Zoro contra Naruto, sem ninguém começar no máximo: da forma base até o topo. E sem o Bárion, quem levava? ⚔️ Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #onepiece #naruto",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V05-v3.mp4",
+   "capa": "previa/V05-v3.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-23/XABLAU-LOTE-23-V05-v3.mp4",
+   "v": {
+    "video": "v3"
+   },
+   "numero": 89
+  },
+  {
+   "id": "V06",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v3",
+   "duracao": 70.47,
+   "revisao": "aprovado",
+   "titulo": "Naruto Modo Bárion contra Luffy Gear 5: quem vence a revanche? 🔥",
+   "legenda": "A revanche: agora o Naruto veio de Modo Bárion. Qual relógio acaba primeiro, o do Bárion ou o do Gear 5? 🔥 Comenta: NARUTO ou LUFFY 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "A revanche: agora o Naruto veio de Modo Bárion. Qual relógio acaba primeiro, o do Bárion ou o do Gear 5? 🔥 Comenta: NARUTO ou LUFFY 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #naruto #onepiece",
+   "legenda_instagram": "A revanche: agora o Naruto veio de Modo Bárion. Qual relógio acaba primeiro, o do Bárion ou o do Gear 5? 🔥 Comenta: NARUTO ou LUFFY 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #naruto #onepiece",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v3"
+   },
+   "numero": 90,
+   "removido": "2026-12-08"
+  }
+ ]
+}
