@@ -942,15 +942,6 @@
   "formato": "curtos"
  },
  {
-  "canal": "COIOTE",
-  "nome": "Coiote Clip",
-  "lote": "LOTE-09",
-  "gerado": "2026-12-08T03:22:01",
-  "videos": 3,
-  "postados": 0,
-  "formato": "curtos"
- },
- {
   "canal": "DESCUBRA",
   "nome": "Descubra Natureza",
   "lote": "LOTE-30",
@@ -965,6 +956,15 @@
   "lote": "LOTE-05",
   "gerado": "2026-12-08T11:26:50",
   "videos": 2,
+  "postados": 0,
+  "formato": "curtos"
+ },
+ {
+  "canal": "COIOTE",
+  "nome": "Coiote Clip",
+  "lote": "LOTE-09",
+  "gerado": "2026-12-08T14:11:14",
+  "videos": 4,
   "postados": 0,
   "formato": "curtos"
  }

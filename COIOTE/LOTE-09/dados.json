@@ -5,8 +5,31 @@
   "formato": "curtos"
  },
  "lote": "LOTE-09",
- "gerado": "2026-12-08T03:22:01",
+ "gerado": "2026-12-08T14:11:14",
  "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 79.43,
+   "revisao": "pendente",
+   "titulo": "Por que os ricos ficam mais ricos e os pobres mais pobres?",
+   "legenda": "Por que os ricos ficam mais ricos e os pobres mais pobres? Uma galinha explica 🐔 Com três dias de fome, você comia a sua ou guardava? Comenta 👇",
+   "legenda_tiktok": "Por que os ricos ficam mais ricos e os pobres mais pobres? Uma galinha explica 🐔 Com três dias de fome, você comia a sua ou guardava? Comenta 👇\n\n#curiosidades #historias #vocesabia #dinheiro #riqueza",
+   "legenda_instagram": "Por que os ricos ficam mais ricos e os pobres mais pobres? Uma galinha explica 🐔 Com três dias de fome, você comia a sua ou guardava? Comenta 👇\n\n#curiosidades #historias #vocesabia #dinheiro #riqueza",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-09/COIOTE-LOTE-09-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
   {
    "id": "V02",
    "tipo": "curto",
