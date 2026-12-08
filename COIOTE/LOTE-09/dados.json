@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-09",
- "gerado": "2026-12-08T14:11:14",
+ "gerado": "2026-12-08T15:39:20",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 79.43,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que os ricos ficam mais ricos e os pobres mais pobres?",
    "legenda": "Por que os ricos ficam mais ricos e os pobres mais pobres? Uma galinha explica 🐔 Com três dias de fome, você comia a sua ou guardava? Comenta 👇",
    "legenda_tiktok": "Por que os ricos ficam mais ricos e os pobres mais pobres? Uma galinha explica 🐔 Com três dias de fome, você comia a sua ou guardava? Comenta 👇\n\n#curiosidades #historias #vocesabia #dinheiro #riqueza",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 25
   },
   {
    "id": "V02",
@@ -37,7 +37,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 71.2,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como uma mina naval destrói um navio num piscar de olhos?",
    "legenda": "Como uma mina naval destrói um navio num piscar de olhos? 💥 A bateria dela nasce seca e espera anos no mar. Você sabia dessa? Comenta 👇",
    "legenda_tiktok": "Como uma mina naval destrói um navio num piscar de olhos? 💥 A bateria dela nasce seca e espera anos no mar. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #engenharia #navios",
@@ -51,7 +51,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 26
   },
   {
    "id": "V03",
@@ -60,7 +60,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 74.5,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como uma carroça com 82 furos parou um exército inteiro?",
    "legenda": "Um exército inteiro subindo o morro, e ele no canto, fazendo 82 furos numa tábua 🏹 No lugar do comandante, você deixava ele terminar? Comenta 👇",
    "legenda_tiktok": "Um exército inteiro subindo o morro, e ele no canto, fazendo 82 furos numa tábua 🏹 No lugar do comandante, você deixava ele terminar? Comenta 👇\n\n#curiosidades #historias #vocesabia #historia #invencoes",
@@ -74,7 +74,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 27
   },
   {
    "id": "V04",
@@ -83,7 +83,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 80.8,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O preso que jogava a sopa fora toda noite e sumiu da cela",
    "legenda": "Um frio de matar, e toda noite ele virava a única sopa quente no chão da cela 🥣 Maluco ou gênio? Comenta o seu palpite 👇",
    "legenda_tiktok": "Um frio de matar, e toda noite ele virava a única sopa quente no chão da cela 🥣 Maluco ou gênio? Comenta o seu palpite 👇\n\n#curiosidades #historias #vocesabia #fuga #japao",
@@ -97,7 +97,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 28
   }
  ]
 }
