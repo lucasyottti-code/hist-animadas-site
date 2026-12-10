@@ -997,5 +997,14 @@
   "videos": 1,
   "postados": 0,
   "formato": "curtos"
+ },
+ {
+  "canal": "COIOTE",
+  "nome": "Coiote Clip",
+  "lote": "LOTE-10",
+  "gerado": "2026-12-10T06:34:52",
+  "videos": 3,
+  "postados": 0,
+  "formato": "curtos"
  }
 ]
