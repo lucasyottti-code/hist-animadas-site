@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-31",
- "gerado": "2026-12-10T19:05:25",
+ "gerado": "2026-12-10T19:47:04",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 96.75,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que um mamute trazido de volta precisa comer cocô?",
    "legenda": "Por que um mamute trazido de volta precisa comer cocô? 🦣 Sem isso ele não digere nem capim. Você sabia dessa? Comenta aí 👇",
    "legenda_tiktok": "Por que um mamute trazido de volta precisa comer cocô? 🦣 Sem isso ele não digere nem capim. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 121
   },
   {
    "id": "V02",
@@ -39,7 +39,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 103.47,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que a mãe tiranossauro usa um crânio na cara?",
    "legenda": "Por que a mãe tiranossauro nunca tira o crânio da cara? 💀 Quem conta é o filhote. E na sua casa, qual era a regra que ninguém explicava? Comenta aí 👇",
    "legenda_tiktok": "Por que a mãe tiranossauro nunca tira o crânio da cara? 💀 Quem conta é o filhote. E na sua casa, qual era a regra que ninguém explicava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #dinossauros",
@@ -55,7 +55,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 122
   },
   {
    "id": "V03",
@@ -64,7 +64,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 86.47,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Um caça de hoje ganharia de um dragão?",
    "legenda": "Um caça de hoje ganharia de um dragão? 🐉 Arma por arma, até sobrar a mais boba de todas. E você, usava o quê? Comenta aí 👇",
    "legenda_tiktok": "Um caça de hoje ganharia de um dragão? 🐉 Arma por arma, até sobrar a mais boba de todas. E você, usava o quê? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -80,7 +80,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 123
   },
   {
    "id": "V04",
@@ -89,7 +89,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 92.17,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como um dragão guardaria o ouro por mil anos sem sair do lugar?",
    "legenda": "Como um dragão guardaria o ouro por mil anos sem sair do lugar? 🐉 Cada truque dele existe num bicho de verdade. Qual você copiava? Comenta aí 👇",
    "legenda_tiktok": "Como um dragão guardaria o ouro por mil anos sem sair do lugar? 🐉 Cada truque dele existe num bicho de verdade. Qual você copiava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -105,7 +105,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 124
   }
  ]
 }
