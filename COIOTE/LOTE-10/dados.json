@@ -1,0 +1,80 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-10",
+ "gerado": "2026-12-10T06:34:52",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 87.77,
+   "revisao": "pendente",
+   "titulo": "Como uma pedra enrolada num cobertor salvou Zeus?",
+   "legenda": "O seu pai engoliu os seus cinco irmãos, e o próximo é você ⚡ Mar, mundo dos mortos ou céu: você ficava com qual? Comenta 👇",
+   "legenda_tiktok": "O seu pai engoliu os seus cinco irmãos, e o próximo é você ⚡ Mar, mundo dos mortos ou céu: você ficava com qual? Comenta 👇\n\n#curiosidades #historias #vocesabia #mitologia #zeus",
+   "legenda_instagram": "O seu pai engoliu os seus cinco irmãos, e o próximo é você ⚡ Mar, mundo dos mortos ou céu: você ficava com qual? Comenta 👇\n\n#curiosidades #historias #vocesabia #mitologia #zeus",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-10/COIOTE-LOTE-10-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 66.33,
+   "revisao": "pendente",
+   "titulo": "Como sobreviver aos Jogos Vorazes?",
+   "legenda": "Como sobreviver aos Jogos Vorazes, passo a passo 🔥 Esse plano funciona ou tem furo? Comenta 👇",
+   "legenda_tiktok": "Como sobreviver aos Jogos Vorazes, passo a passo 🔥 Esse plano funciona ou tem furo? Comenta 👇\n\n#curiosidades #historias #vocesabia #jogosvorazes #sobrevivencia",
+   "legenda_instagram": "Como sobreviver aos Jogos Vorazes, passo a passo 🔥 Esse plano funciona ou tem furo? Comenta 👇\n\n#curiosidades #historias #vocesabia #jogosvorazes #sobrevivencia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-10/COIOTE-LOTE-10-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 69.6,
+   "revisao": "pendente",
+   "titulo": "O homem que depositou um cheque de propaganda e o banco pagou",
+   "legenda": "Ele depositou um cheque de propaganda de brincadeira, e o banco pagou 💸 Gênio ou folgado? Comenta aí 👇",
+   "legenda_tiktok": "Ele depositou um cheque de propaganda de brincadeira, e o banco pagou 💸 Gênio ou folgado? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #dinheiro #banco",
+   "legenda_instagram": "Ele depositou um cheque de propaganda de brincadeira, e o banco pagou 💸 Gênio ou folgado? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #dinheiro #banco",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-10/COIOTE-LOTE-10-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}
