@@ -101,13 +101,14 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V04-v3.mp4",
-   "capa": "previa/V04-v3.jpg",
-   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-23/XABLAU-LOTE-23-V04-v3.mp4",
+   "previa": null,
+   "capa": null,
+   "download": null,
    "v": {
     "video": "v3"
    },
-   "numero": 88
+   "numero": 88,
+   "removido": "2026-12-10"
   },
   {
    "id": "V05",
