@@ -972,15 +972,6 @@
   "formato": "curtos"
  },
  {
-  "canal": "ESTRANHOS",
-  "nome": "Por Quê, Mané?",
-  "lote": "LOTE-06",
-  "gerado": "2026-12-09T18:34:09",
-  "videos": 3,
-  "postados": 1,
-  "formato": "curtos"
- },
- {
   "canal": "GATOTOM",
   "nome": "Balasso Clip",
   "lote": "LOTE-01",
@@ -1032,6 +1023,15 @@
   "gerado": "2026-12-10T17:53:56",
   "videos": 6,
   "postados": 0,
+  "formato": "curtos"
+ },
+ {
+  "canal": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "lote": "LOTE-06",
+  "gerado": "2026-12-10T18:06:13",
+  "videos": 3,
+  "postados": 1,
   "formato": "curtos"
  }
 ]
