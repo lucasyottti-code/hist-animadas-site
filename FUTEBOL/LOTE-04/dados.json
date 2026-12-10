@@ -1,0 +1,241 @@
+{
+ "canal": {
+  "id": "FUTEBOL",
+  "nome": "Descubra Futebol",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-04",
+ "gerado": "2026-12-01T07:16:27",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 79.17,
+   "revisao": "pendente",
+   "titulo": "Como o erro de Andreas Pereira virou título no mesmo estádio?",
+   "legenda": "O erro de Andreas Pereira deu a Libertadores de 2021 ao Palmeiras. Cinco anos depois, ele foi campeão pelo Palmeiras no mesmo estádio 🏆 Você acredita em destino no futebol? Comenta aí 👇",
+   "legenda_tiktok": "O erro de Andreas Pereira deu a Libertadores de 2021 ao Palmeiras. Cinco anos depois, ele foi campeão pelo Palmeiras no mesmo estádio 🏆 Você acredita em destino no futebol? Comenta aí 👇\n\n#curiosidades #futebol #historia #libertadores #futebolbrasileiro",
+   "legenda_instagram": "O erro de Andreas Pereira deu a Libertadores de 2021 ao Palmeiras. Cinco anos depois, ele foi campeão pelo Palmeiras no mesmo estádio 🏆 Você acredita em destino no futebol? Comenta aí 👇\n\n#curiosidades #futebol #historia #libertadores #futebolbrasileiro",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FUTEBOL-LOTE-04/FUTEBOL-LOTE-04-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.4,
+   "revisao": "pendente",
+   "titulo": "Como a Alemanha levou 8 gols e foi campeã da Copa de 1954?",
+   "legenda": "A Alemanha levou 8 da Hungria na Copa de 1954 e, 14 dias depois, ganhou a final da mesma Hungria ⚽ 8x3 ou 3x2: qual placar você contaria primeiro? Comenta aí 👇",
+   "legenda_tiktok": "A Alemanha levou 8 da Hungria na Copa de 1954 e, 14 dias depois, ganhou a final da mesma Hungria ⚽ 8x3 ou 3x2: qual placar você contaria primeiro? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo",
+   "legenda_instagram": "A Alemanha levou 8 da Hungria na Copa de 1954 e, 14 dias depois, ganhou a final da mesma Hungria ⚽ 8x3 ou 3x2: qual placar você contaria primeiro? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FUTEBOL-LOTE-04/FUTEBOL-LOTE-04-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 77.1,
+   "revisao": "pendente",
+   "titulo": "Como o Real Madrid perdeu uma final com 3 gols de Puskás?",
+   "legenda": "O Real Madrid vencia a final de 1962 por 3x2 com 3 gols de Puskás e perdeu de virada para um garoto de 19 anos 😱 Veterano ou garoto: quem você colocaria pra bater esse pênalti? Comenta aí 👇",
+   "legenda_tiktok": "O Real Madrid vencia a final de 1962 por 3x2 com 3 gols de Puskás e perdeu de virada para um garoto de 19 anos 😱 Veterano ou garoto: quem você colocaria pra bater esse pênalti? Comenta aí 👇\n\n#curiosidades #futebol #historia #futebolportugues",
+   "legenda_instagram": "O Real Madrid vencia a final de 1962 por 3x2 com 3 gols de Puskás e perdeu de virada para um garoto de 19 anos 😱 Veterano ou garoto: quem você colocaria pra bater esse pênalti? Comenta aí 👇\n\n#curiosidades #futebol #historia #futebolportugues",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FUTEBOL-LOTE-04/FUTEBOL-LOTE-04-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.1,
+   "revisao": "pendente",
+   "titulo": "Quanto tempo o Brasil esperou para reencontrar o Uruguai numa Copa?",
+   "legenda": "Depois do Maracanazo de 1950, Brasil e Uruguai só se reencontraram numa Copa 20 anos depois, em 1970 ⏳ Você aguentaria esperar 20 anos por um jogo? Comenta aí 👇",
+   "legenda_tiktok": "Depois do Maracanazo de 1950, Brasil e Uruguai só se reencontraram numa Copa 20 anos depois, em 1970 ⏳ Você aguentaria esperar 20 anos por um jogo? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #brasil",
+   "legenda_instagram": "Depois do Maracanazo de 1950, Brasil e Uruguai só se reencontraram numa Copa 20 anos depois, em 1970 ⏳ Você aguentaria esperar 20 anos por um jogo? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #brasil",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FUTEBOL-LOTE-04/FUTEBOL-LOTE-04-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.7,
+   "revisao": "pendente",
+   "titulo": "Como a Mão de Deus e o Gol do Século saíram do mesmo jogo?",
+   "legenda": "A Mão de Deus e o Gol do Século saíram do mesmo jogador, no mesmo jogo da Copa de 1986, com 4 minutos de diferença ⏱️ Se você só pudesse rever um dos dois, qual seria? Comenta aí 👇",
+   "legenda_tiktok": "A Mão de Deus e o Gol do Século saíram do mesmo jogador, no mesmo jogo da Copa de 1986, com 4 minutos de diferença ⏱️ Se você só pudesse rever um dos dois, qual seria? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo",
+   "legenda_instagram": "A Mão de Deus e o Gol do Século saíram do mesmo jogador, no mesmo jogo da Copa de 1986, com 4 minutos de diferença ⏱️ Se você só pudesse rever um dos dois, qual seria? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V05-v1.mp4",
+   "capa": "previa/V05-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FUTEBOL-LOTE-04/FUTEBOL-LOTE-04-V05-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V06",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 76.27,
+   "revisao": "pendente",
+   "titulo": "O que aconteceu quando Brasil e Itália se reencontraram depois do Sarrià?",
+   "legenda": "A Itália eliminou o Brasil em 1982 e, 12 anos depois, os dois decidiram a Copa ⚽ Você acredita em revanche no futebol ou é só coincidência? Comenta aí 👇",
+   "legenda_tiktok": "A Itália eliminou o Brasil em 1982 e, 12 anos depois, os dois decidiram a Copa ⚽ Você acredita em revanche no futebol ou é só coincidência? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #copa1994",
+   "legenda_instagram": "A Itália eliminou o Brasil em 1982 e, 12 anos depois, os dois decidiram a Copa ⚽ Você acredita em revanche no futebol ou é só coincidência? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #copa1994",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V06-v1.mp4",
+   "capa": "previa/V06-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FUTEBOL-LOTE-04/FUTEBOL-LOTE-04-V06-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V07",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.13,
+   "revisao": "pendente",
+   "titulo": "Como Ronaldo foi do mal-estar na final de 1998 aos 2 gols da final de 2002?",
+   "legenda": "Horas antes da final de 1998 ele passou mal. Na final seguinte, fez os 2 gols ⚽ Você já viu uma volta por cima dessas no futebol? Comenta aí 👇",
+   "legenda_tiktok": "Horas antes da final de 1998 ele passou mal. Na final seguinte, fez os 2 gols ⚽ Você já viu uma volta por cima dessas no futebol? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #copa2002",
+   "legenda_instagram": "Horas antes da final de 1998 ele passou mal. Na final seguinte, fez os 2 gols ⚽ Você já viu uma volta por cima dessas no futebol? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #copa2002",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V07-v1.mp4",
+   "capa": "previa/V07-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FUTEBOL-LOTE-04/FUTEBOL-LOTE-04-V07-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V08",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.17,
+   "revisao": "pendente",
+   "titulo": "Como o recorde de gols de Ronaldo em Copas foi quebrado dentro do Brasil?",
+   "legenda": "O recorde de gols em Copas era do Ronaldo e foi quebrado dentro do Brasil, com ele no estádio ⚽ Coincidência do destino ou o futebol tem roteiro? Comenta aí 👇",
+   "legenda_tiktok": "O recorde de gols em Copas era do Ronaldo e foi quebrado dentro do Brasil, com ele no estádio ⚽ Coincidência do destino ou o futebol tem roteiro? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #recorde",
+   "legenda_instagram": "O recorde de gols em Copas era do Ronaldo e foi quebrado dentro do Brasil, com ele no estádio ⚽ Coincidência do destino ou o futebol tem roteiro? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #recorde",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V08-v1.mp4",
+   "capa": "previa/V08-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FUTEBOL-LOTE-04/FUTEBOL-LOTE-04-V08-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V09",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.25,
+   "revisao": "pendente",
+   "titulo": "Como Mbappé fez 3 gols numa final de Copa e perdeu?",
+   "legenda": "Ele fez 3 gols numa final de Copa e mesmo assim perdeu ⚽ Você preferia fazer 3 gols e perder ou nenhum e ser campeão? Comenta aí 👇",
+   "legenda_tiktok": "Ele fez 3 gols numa final de Copa e mesmo assim perdeu ⚽ Você preferia fazer 3 gols e perder ou nenhum e ser campeão? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #copa2022",
+   "legenda_instagram": "Ele fez 3 gols numa final de Copa e mesmo assim perdeu ⚽ Você preferia fazer 3 gols e perder ou nenhum e ser campeão? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #copa2022",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V09-v1.mp4",
+   "capa": "previa/V09-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FUTEBOL-LOTE-04/FUTEBOL-LOTE-04-V09-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V10",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.03,
+   "revisao": "pendente",
+   "titulo": "Quem abraçou Messi depois da final da Copa de 2026?",
+   "legenda": "Na final da Copa de 2026, o jogador com mais finais começadas na história levou um abraço de um garoto de 19 anos do time campeão 🤝 Você acha que ele ainda volta pra mais uma Copa? Comenta aí 👇",
+   "legenda_tiktok": "Na final da Copa de 2026, o jogador com mais finais começadas na história levou um abraço de um garoto de 19 anos do time campeão 🤝 Você acha que ele ainda volta pra mais uma Copa? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #copa2026",
+   "legenda_instagram": "Na final da Copa de 2026, o jogador com mais finais começadas na história levou um abraço de um garoto de 19 anos do time campeão 🤝 Você acha que ele ainda volta pra mais uma Copa? Comenta aí 👇\n\n#curiosidades #futebol #historia #copadomundo #copa2026",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V10-v1.mp4",
+   "capa": "previa/V10-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/FUTEBOL-LOTE-04/FUTEBOL-LOTE-04-V10-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}
