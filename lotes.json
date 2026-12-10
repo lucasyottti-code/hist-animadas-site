@@ -1008,15 +1008,6 @@
   "formato": "curtos"
  },
  {
-  "canal": "ESTRANHOS",
-  "nome": "Por Quê, Mané?",
-  "lote": "LOTE-07",
-  "gerado": "2026-12-10T17:25:14",
-  "videos": 2,
-  "postados": 0,
-  "formato": "curtos"
- },
- {
   "canal": "XABLAU",
   "nome": "Professor Xablau",
   "lote": "LOTE-24",
@@ -1032,6 +1023,15 @@
   "gerado": "2026-12-10T18:06:13",
   "videos": 3,
   "postados": 1,
+  "formato": "curtos"
+ },
+ {
+  "canal": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "lote": "LOTE-07",
+  "gerado": "2026-12-10T18:09:17",
+  "videos": 2,
+  "postados": 0,
   "formato": "curtos"
  }
 ]
