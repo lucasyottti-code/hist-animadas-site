@@ -1,0 +1,128 @@
+{
+ "canal": {
+  "id": "OFFICE",
+  "nome": "Office Clips",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-11",
+ "gerado": "2026-12-07T20:34:58",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 96.53,
+   "revisao": "aprovado",
+   "titulo": "Como se acha o AMOR verdadeiro na Coreia",
+   "legenda": "Em Seul, a menina deixa a unha crescer por causa de um menino, e a resposta só chega com a primeira neve. Você esperava o inverno inteiro ou cortava a unha?",
+   "legenda_tiktok": "Em Seul, a menina deixa a unha crescer por causa de um menino, e a resposta só chega com a primeira neve. Você esperava o inverno inteiro ou cortava a unha?\n\n#curiosidades #coreia #esevoce #historia #seul",
+   "legenda_instagram": "Em Seul, a menina deixa a unha crescer por causa de um menino, e a resposta só chega com a primeira neve. Você esperava o inverno inteiro ou cortava a unha?\n\n#curiosidades #coreia #esevoce #historia #seul",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-11/OFFICE-LOTE-11-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 35
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 87.93,
+   "revisao": "aprovado",
+   "titulo": "O MISTÉRIO da contratação no Japão",
+   "legenda": "Em Tóquio, a entrevista foi perfeita, e o emprego foi embora numa pergunta: qual é o seu tipo sanguíneo? Você respondia ou dizia que isso não é da conta deles?",
+   "legenda_tiktok": "Em Tóquio, a entrevista foi perfeita, e o emprego foi embora numa pergunta: qual é o seu tipo sanguíneo? Você respondia ou dizia que isso não é da conta deles?\n\n#curiosidades #japao #esevoce #historia #emprego",
+   "legenda_instagram": "Em Tóquio, a entrevista foi perfeita, e o emprego foi embora numa pergunta: qual é o seu tipo sanguíneo? Você respondia ou dizia que isso não é da conta deles?\n\n#curiosidades #japao #esevoce #historia #emprego",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-11/OFFICE-LOTE-11-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 36
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 96.47,
+   "revisao": "aprovado",
+   "titulo": "As estações de trem tocam MÚSICA pra impedir crimes no Japão",
+   "legenda": "Em Tóquio, cada estação tem a própria música, e ela não é enfeite: quando acaba, a porta fecha. Se a estação do seu bairro tivesse uma, qual música você escolhia?",
+   "legenda_tiktok": "Em Tóquio, cada estação tem a própria música, e ela não é enfeite: quando acaba, a porta fecha. Se a estação do seu bairro tivesse uma, qual música você escolhia?\n\n#curiosidades #japao #esevoce #historia #trem",
+   "legenda_instagram": "Em Tóquio, cada estação tem a própria música, e ela não é enfeite: quando acaba, a porta fecha. Se a estação do seu bairro tivesse uma, qual música você escolhia?\n\n#curiosidades #japao #esevoce #historia #trem",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-11/OFFICE-LOTE-11-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 37
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 121.57,
+   "revisao": "aprovado",
+   "titulo": "Por que a Coreia tem agências de AMIGOS falsos",
+   "legenda": "Na Coreia do Sul, um desconhecido abraça o noivo como amigo de vinte anos. Ele veio de ônibus, alugado. Você pagaria pra encher o seu lado do salão?",
+   "legenda_tiktok": "Na Coreia do Sul, um desconhecido abraça o noivo como amigo de vinte anos. Ele veio de ônibus, alugado. Você pagaria pra encher o seu lado do salão?\n\n#curiosidades #esevoce #historia #coreia #casamento",
+   "legenda_instagram": "Na Coreia do Sul, um desconhecido abraça o noivo como amigo de vinte anos. Ele veio de ônibus, alugado. Você pagaria pra encher o seu lado do salão?\n\n#curiosidades #esevoce #historia #coreia #casamento",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 38,
+   "removido": "2026-12-09"
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 86.62,
+   "revisao": "aprovado",
+   "titulo": "Por que as idosas do Japão querem ir pra CADEIA",
+   "legenda": "No Japão, uma senhora de 81 anos põe um bolinho de arroz na bolsa e senta pra esperar a polícia. O que ela quer não é o bolinho. Você conhece alguém que mora sozinho assim?",
+   "legenda_tiktok": "No Japão, uma senhora de 81 anos põe um bolinho de arroz na bolsa e senta pra esperar a polícia. O que ela quer não é o bolinho. Você conhece alguém que mora sozinho assim?\n\n#curiosidades #esevoce #historia #japao #idosos",
+   "legenda_instagram": "No Japão, uma senhora de 81 anos põe um bolinho de arroz na bolsa e senta pra esperar a polícia. O que ela quer não é o bolinho. Você conhece alguém que mora sozinho assim?\n\n#curiosidades #esevoce #historia #japao #idosos",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 39,
+   "removido": "2026-12-09"
+  }
+ ]
+}
