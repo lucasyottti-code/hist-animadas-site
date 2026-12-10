@@ -1033,5 +1033,14 @@
   "videos": 2,
   "postados": 1,
   "formato": "curtos"
+ },
+ {
+  "canal": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "lote": "LOTE-31",
+  "gerado": "2026-12-10T19:05:03",
+  "videos": 4,
+  "postados": 0,
+  "formato": "curtos"
  }
 ]
