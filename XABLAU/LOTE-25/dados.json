@@ -1,0 +1,113 @@
+{
+ "canal": {
+  "id": "XABLAU",
+  "nome": "Professor Xablau",
+  "formato": "longo+cortes"
+ },
+ "lote": "LOTE-25",
+ "gerado": "2026-12-11T12:25:55",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "longo",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 646.47,
+   "revisao": "aprovado",
+   "titulo": "Você sobreviveria a um apocalipse zumbi no Brasil?",
+   "legenda": "Qual é o melhor lugar pra sobreviver a um apocalipse zumbi no Brasil? Cinema do shopping, apartamento, atacado ou sítio: eu testei os quatro por um ano e dei nota na lousa. E você, montava a sua base onde? Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "Qual é o melhor lugar pra sobreviver a um apocalipse zumbi no Brasil? Cinema do shopping, apartamento, atacado ou sítio: eu testei os quatro por um ano e dei nota na lousa. E você, montava a sua base onde? Professor Xablau ensinou, agora vai pesquisar!\n\n#professorxablau #apocalipsezumbi #sobrevivencia",
+   "legenda_instagram": "Qual é o melhor lugar pra sobreviver a um apocalipse zumbi no Brasil? Cinema do shopping, apartamento, atacado ou sítio: eu testei os quatro por um ano e dei nota na lousa. E você, montava a sua base onde? Professor Xablau ensinou, agora vai pesquisar!\n\n#professorxablau #apocalipsezumbi #sobrevivencia",
+   "plataformas": [
+    "youtube"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-25/XABLAU-LOTE-25-V01-v1.mp4",
+   "v": {
+    "video": "v1",
+    "titulo": "fe2f552d",
+    "thumbs": "d66dd6ee",
+    "descricao": "ace1d108"
+   },
+   "numero": 97,
+   "cortes_plano": [
+    {
+     "n": 1,
+     "de": "F01",
+     "ate": "F32",
+     "inicio": null,
+     "fim": null,
+     "gancho": "Desligo o celular pra ver um filme de duas horas. Quando ligo: trinta e sete chamadas perdidas.",
+     "ideia": "O Xablau sai de um filme no cinema do shopping e o mundo mudou: trinta e sete chamadas perdidas, um homem que não anda direito no estacionamento, a turma dele sem resposta. Na lousa, a regra dos três e a pergunta: qual lugar mantém ele vivo por um ano? A primeira noite no cinema vai bem até a luz cair. Termina no escuro e puxa para o episódio. A F21 (o feijão) fica só como piada: essa semente paga fora do corte."
+    },
+    {
+     "n": 2,
+     "de": "F64",
+     "ate": "F86",
+     "inicio": null,
+     "fim": null,
+     "gancho": "Prédio: água lá embaixo e uma escada só. Nota cinco.",
+     "ideia": "A nota ao plano dos outros. Do décimo quarto andar, pelo binóculo, o Xablau dá nota na lousa ao shopping (três), ao condomínio fechado (seis) e à casa de muro alto (sete), e pede o plano de quem assiste. Fecha com o povo do shopping parado no estacionamento dele: todos. A lousa do corte mostra só essas quatro linhas."
+    },
+    {
+     "n": 3,
+     "de": "F106",
+     "ate": "F124",
+     "inicio": null,
+     "fim": null,
+     "gancho": "Gasto quatro dias no melhor alarme da cidade.",
+     "ideia": "No atacado, o alarme de linha de pesca, latas e babá eletrônica dispara na nona noite. Dez segundos de silêncio, a lanterna no estoque escuro, e quem furou a defesa é um vira-lata caramelo que não late. Ele zera o painel de dias sem nada entrar e ganha o nome por isso: Zero. Termina em 'uma noite, é' e puxa para o episódio."
+    },
+    {
+     "n": 4,
+     "de": "F140",
+     "ate": "F160",
+     "inicio": null,
+     "fim": null,
+     "gancho": "Sol do meio-dia deixa eles lentos. Não fracos: lentos.",
+     "ideia": "A travessia. A mochila com tudo o que ele aprendeu, o bote inflável em que ninguém pensou e o rio, a saída mais quieta da cidade, porque eles não nadam. Ele passa por baixo da faixa que manda aguardar em casa há três meses e chega a um sítio numa curva do rio, que ele começa a cercar. Termina na cerca entrando no rio (F160) e puxa para o episódio: a nota do sítio e a frase-resposta não entram."
+    }
+   ],
+   "embalagem_pendente": false,
+   "titulos": [
+    "Você sobreviveria a um apocalipse zumbi no Brasil?",
+    "Qual é a melhor base pra sobreviver a um apocalipse zumbi no Brasil?",
+    "Apocalipse zumbi no Brasil: cinema, prédio, atacado ou sítio?",
+    "4 bases, 1 ano de apocalipse zumbi no Brasil e só uma tira nota 10"
+   ],
+   "titulos_teste": [
+    2,
+    3
+   ],
+   "titulo_escolhido": "Você sobreviveria a um apocalipse zumbi no Brasil?",
+   "thumbs": [
+    {
+     "n": 1,
+     "arquivo": "thumbs/V01-1-bbd0c078.jpg",
+     "modelo": "A",
+     "texto": "MELHOR BASE!?"
+    },
+    {
+     "n": 2,
+     "arquivo": "thumbs/V01-2-f9903fb0.jpg",
+     "modelo": "A",
+     "texto": "QUAL BASE?"
+    },
+    {
+     "n": 3,
+     "arquivo": "thumbs/V01-3-d5200b33.jpg",
+     "modelo": "A",
+     "texto": "NOTA 10?"
+    }
+   ],
+   "thumbs_escolhidas": [
+    1
+   ],
+   "descricao": "Desliguei o celular pra ver um filme e, quando liguei, o mundo tinha mudado: o Brasil entrou em apocalipse zumbi. Eu tenho um ano pela frente e uma pergunta: qual é o melhor lugar pra sobreviver? Testei quatro bases (o cinema do shopping, o apartamento no 14º andar, o atacado do bairro e um sítio na curva do rio) e dei nota de 0 a 10 a cada uma. Escreve nos comentários onde você montava a sua.\n\n0:00 O filme que acabou antes da hora\n0:39 Base 1 · O cinema do shopping\n1:48 Base 2 · O apartamento no 14º andar\n2:48 O plano dos outros: shopping, condomínio e casa de muro alto\n3:43 Base 3 · O atacado do bairro\n6:51 A travessia pelo rio\n7:40 Base 4 · O sítio na curva do rio\n9:09 A resposta\n\nDesenho, animação, voz e música do canal. Professor Xablau ensinou, agora vai pesquisar!\n\n#professorxablau #apocalipsezumbi #sobrevivencia",
+   "tags": "\"apocalipse zumbi\",\"apocalipse zumbi no brasil\",\"sobreviver a um apocalipse zumbi\",\"melhor lugar para sobreviver\",\"melhor base apocalipse zumbi\",\"e se tivesse um apocalipse zumbi\",sobrevivência,animação,\"professor xablau\"",
+   "comentario": "E você, montava a sua base onde? Eu dou a nota."
+  }
+ ]
+}

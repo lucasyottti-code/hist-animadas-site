@@ -1,0 +1,105 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-09",
+ "gerado": "2026-12-08T15:39:35",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 79.43,
+   "revisao": "aprovado",
+   "titulo": "Por que os ricos ficam mais ricos e os pobres mais pobres?",
+   "legenda": "Por que os ricos ficam mais ricos e os pobres mais pobres? Uma galinha explica 🐔 Com três dias de fome, você comia a sua ou guardava? Comenta 👇",
+   "legenda_tiktok": "Por que os ricos ficam mais ricos e os pobres mais pobres? Uma galinha explica 🐔 Com três dias de fome, você comia a sua ou guardava? Comenta 👇\n\n#curiosidades #historias #vocesabia #dinheiro #riqueza",
+   "legenda_instagram": "Por que os ricos ficam mais ricos e os pobres mais pobres? Uma galinha explica 🐔 Com três dias de fome, você comia a sua ou guardava? Comenta 👇\n\n#curiosidades #historias #vocesabia #dinheiro #riqueza",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 25,
+   "removido": "2026-12-10"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.2,
+   "revisao": "aprovado",
+   "titulo": "Como uma mina naval destrói um navio num piscar de olhos?",
+   "legenda": "Como uma mina naval destrói um navio num piscar de olhos? 💥 A bateria dela nasce seca e espera anos no mar. Você sabia dessa? Comenta 👇",
+   "legenda_tiktok": "Como uma mina naval destrói um navio num piscar de olhos? 💥 A bateria dela nasce seca e espera anos no mar. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #engenharia #navios",
+   "legenda_instagram": "Como uma mina naval destrói um navio num piscar de olhos? 💥 A bateria dela nasce seca e espera anos no mar. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #engenharia #navios",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 26,
+   "removido": "2026-12-09"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.5,
+   "revisao": "aprovado",
+   "titulo": "Como uma carroça com 82 furos parou um exército inteiro?",
+   "legenda": "Um exército inteiro subindo o morro, e ele no canto, fazendo 82 furos numa tábua 🏹 No lugar do comandante, você deixava ele terminar? Comenta 👇",
+   "legenda_tiktok": "Um exército inteiro subindo o morro, e ele no canto, fazendo 82 furos numa tábua 🏹 No lugar do comandante, você deixava ele terminar? Comenta 👇\n\n#curiosidades #historias #vocesabia #historia #invencoes",
+   "legenda_instagram": "Um exército inteiro subindo o morro, e ele no canto, fazendo 82 furos numa tábua 🏹 No lugar do comandante, você deixava ele terminar? Comenta 👇\n\n#curiosidades #historias #vocesabia #historia #invencoes",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-09/COIOTE-LOTE-09-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 27
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 80.8,
+   "revisao": "aprovado",
+   "titulo": "O preso que jogava a sopa fora toda noite e sumiu da cela",
+   "legenda": "Um frio de matar, e toda noite ele virava a única sopa quente no chão da cela 🥣 Maluco ou gênio? Comenta o seu palpite 👇",
+   "legenda_tiktok": "Um frio de matar, e toda noite ele virava a única sopa quente no chão da cela 🥣 Maluco ou gênio? Comenta o seu palpite 👇\n\n#curiosidades #historias #vocesabia #fuga #japao",
+   "legenda_instagram": "Um frio de matar, e toda noite ele virava a única sopa quente no chão da cela 🥣 Maluco ou gênio? Comenta o seu palpite 👇\n\n#curiosidades #historias #vocesabia #fuga #japao",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-09/COIOTE-LOTE-09-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 28
+  }
+ ]
+}
