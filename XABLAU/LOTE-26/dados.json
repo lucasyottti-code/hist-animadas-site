@@ -1,0 +1,111 @@
+{
+ "canal": {
+  "id": "XABLAU",
+  "nome": "Professor Xablau",
+  "formato": "longo+cortes"
+ },
+ "lote": "LOTE-26",
+ "gerado": "2026-12-11T16:58:07",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "longo",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 611.0,
+   "revisao": "pendente",
+   "titulo": "E se a humanidade vivesse debaixo d'água?",
+   "legenda": "E se a humanidade vivesse debaixo d'água? Eu nasci numa cidade que anda pelo fundo do mar e nunca vi o que tem acima do teto. E você, batia na parede pra seguir a comida? Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "E se a humanidade vivesse debaixo d'água? Eu nasci numa cidade que anda pelo fundo do mar e nunca vi o que tem acima do teto. E você, batia na parede pra seguir a comida? Professor Xablau ensinou, agora vai pesquisar!\n\n#professorxablau #esefosse #fundodomar",
+   "legenda_instagram": "E se a humanidade vivesse debaixo d'água? Eu nasci numa cidade que anda pelo fundo do mar e nunca vi o que tem acima do teto. E você, batia na parede pra seguir a comida? Professor Xablau ensinou, agora vai pesquisar!\n\n#professorxablau #esefosse #fundodomar",
+   "plataformas": [
+    "youtube"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-26/XABLAU-LOTE-26-V01-v1.mp4",
+   "v": {
+    "video": "v1",
+    "titulo": "cba13ecf",
+    "thumbs": "c7e7e7ca",
+    "descricao": "5541bb76"
+   },
+   "numero": null,
+   "cortes_plano": [
+    {
+     "n": 1,
+     "de": "F01",
+     "ate": "F22",
+     "inicio": null,
+     "fim": null,
+     "gancho": "Umas duas vezes por dia, alguma coisa cai pelo teto. Pega um peixe e sobe de volta.",
+     "ideia": "O Xablau nasceu numa cidade que anda pelo fundo do mar. Duas vezes por dia uma coisa cai pelo teto, pega um peixe e some, e ninguém sabe o que é. Ele limpa por fora as onze mil janelas do Cardume, e a mais vista é a janelona do salão, onde a cidade inteira toma café olhando o mar. Termina no café dele, ainda pingando, e puxa para o episódio: o que cai pelo teto não se explica aqui."
+    },
+    {
+     "n": 2,
+     "de": "F43",
+     "ate": "F67",
+     "inicio": 120.45,
+     "fim": 611.0,
+     "gancho": "Sair leva uma manhã. Quatrocentos cascos soltam a amarra, um por um.",
+     "ideia": "Como se pilota uma cidade sem motor: os quatrocentos cascos soltam a amarra e o Xablau desenha na lousinha de mergulhador o mar em camadas, cada uma indo para um lado. Depois vêm o treino de tempestade e as três regras do teto: quente demais, claro demais, barulhento demais. Termina em 'por aqui, pelo menos' e puxa para o episódio: a conferência das três regras fica fora do corte."
+    },
+    {
+     "n": 3,
+     "de": "F126",
+     "ate": "F150",
+     "inicio": null,
+     "fim": null,
+     "gancho": "Ninguém vivo chegou tão perto do teto.",
+     "ideia": "A cidade nunca esteve tão perto do teto e alguém tem de nadar na frente: o Xablau põe o nome. Ele acha uma cidade afogada, com uma ponta em cima de cada parede, uma janela que abre, com trinco por dentro, e uma rampa de pedra em que ele senta, solta e nada acontece. Termina em 'só funciona se der pra cair'. Os tocos ficam fora do corte, e o trinco só paga no episódio."
+    },
+    {
+     "n": 4,
+     "de": "F151",
+     "ate": "F178",
+     "inicio": null,
+     "fim": null,
+     "gancho": "Naquela noite, o teto fica barulhento.",
+     "ideia": "A noite em que o teto grita: o Cardume não pode descer, senta em cima da cidade afogada, a janela grande racha e, como é janela, quem sai para remendar no escuro é o Xablau. De manhã, ancorado a doze metros do teto, ele confere na lousinha as três regras, uma por uma. Termina com as três riscadas e puxa para o episódio: a subida e o que tem acima do teto não entram."
+    }
+   ],
+   "embalagem_pendente": false,
+   "titulos": [
+    "E se a humanidade vivesse debaixo d'água?",
+    "Nasci numa cidade que anda no fundo do mar e nunca vi o céu",
+    "40 mil pessoas, 400 cascos e uma cidade que anda pelo mar",
+    "Todo dia, algo cai pelo teto do mar. Eu vou descobrir o quê"
+   ],
+   "titulos_teste": [
+    2,
+    3
+   ],
+   "titulo_escolhido": "E se a humanidade vivesse debaixo d'água?",
+   "thumbs": [
+    {
+     "n": 1,
+     "arquivo": "thumbs/V01-1-6addbb24.jpg",
+     "modelo": "B",
+     "texto": "NASCI NO MAR"
+    },
+    {
+     "n": 2,
+     "arquivo": "thumbs/V01-2-226c4100.jpg",
+     "modelo": "B",
+     "texto": "CIDADE SUBMARINA"
+    },
+    {
+     "n": 3,
+     "arquivo": "thumbs/V01-3-067c2b53.jpg",
+     "modelo": "B",
+     "texto": "NUNCA VI O CÉU"
+    }
+   ],
+   "thumbs_escolhidas": [],
+   "descricao": "Eu nasci no Cardume, uma cidade de quarenta mil pessoas que anda pelo fundo do mar, e limpo as janelas dela por fora. Desde os seis anos, duas vezes por dia, uma coisa cai pelo teto, pega um peixe e sobe, e ninguém sabe pra onde ela vai. Quando a comida muda de lugar, o Cardume sai da rota de sempre, e eu fico perto demais de descobrir. Se a sua cidade seguisse a comida até o fim do mapa, você batia na parede pra votar a favor ou contra? Conta nos comentários.\n\n0:00 A vida no Cardume\n1:41 Como se pilota uma cidade\n3:04 A comida foi pro norte\n4:46 O fundo sobe\n6:57 A noite em que o teto gritou\n8:19 Acima do teto\n\nDesenho, animação, voz e música do canal. Professor Xablau ensinou, agora vai pesquisar!\n\n#professorxablau #fundodomar #cidadesubmarina",
+   "tags": "\"e se\",\"e se vivêssemos debaixo d'água\",\"viver debaixo d'água\",\"cidade submarina\",\"fundo do mar\",oceano,\"vida no oceano\",animação,\"história animada\",\"professor xablau\"",
+   "comentario": "E você, batia na parede pra seguir a comida ou ficava na rota de sempre?"
+  }
+ ]
+}

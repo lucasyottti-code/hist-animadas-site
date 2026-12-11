@@ -1,0 +1,111 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-31",
+ "gerado": "2026-12-10T19:47:04",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 96.75,
+   "revisao": "aprovado",
+   "titulo": "Por que um mamute trazido de volta precisa comer cocô?",
+   "legenda": "Por que um mamute trazido de volta precisa comer cocô? 🦣 Sem isso ele não digere nem capim. Você sabia dessa? Comenta aí 👇",
+   "legenda_tiktok": "Por que um mamute trazido de volta precisa comer cocô? 🦣 Sem isso ele não digere nem capim. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Por que um mamute trazido de volta precisa comer cocô? 🦣 Sem isso ele não digere nem capim. Você sabia dessa? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-31/DESCUBRA-LOTE-31-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 121
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 103.47,
+   "revisao": "aprovado",
+   "titulo": "Por que a mãe tiranossauro usa um crânio na cara?",
+   "legenda": "Por que a mãe tiranossauro nunca tira o crânio da cara? 💀 Quem conta é o filhote. E na sua casa, qual era a regra que ninguém explicava? Comenta aí 👇",
+   "legenda_tiktok": "Por que a mãe tiranossauro nunca tira o crânio da cara? 💀 Quem conta é o filhote. E na sua casa, qual era a regra que ninguém explicava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #dinossauros",
+   "legenda_instagram": "Por que a mãe tiranossauro nunca tira o crânio da cara? 💀 Quem conta é o filhote. E na sua casa, qual era a regra que ninguém explicava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #dinossauros",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-31/DESCUBRA-LOTE-31-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 122
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 86.47,
+   "revisao": "aprovado",
+   "titulo": "Um caça de hoje ganharia de um dragão?",
+   "legenda": "Um caça de hoje ganharia de um dragão? 🐉 Arma por arma, até sobrar a mais boba de todas. E você, usava o quê? Comenta aí 👇",
+   "legenda_tiktok": "Um caça de hoje ganharia de um dragão? 🐉 Arma por arma, até sobrar a mais boba de todas. E você, usava o quê? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Um caça de hoje ganharia de um dragão? 🐉 Arma por arma, até sobrar a mais boba de todas. E você, usava o quê? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-31/DESCUBRA-LOTE-31-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 123
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 92.17,
+   "revisao": "aprovado",
+   "titulo": "Como um dragão guardaria o ouro por mil anos sem sair do lugar?",
+   "legenda": "Como um dragão guardaria o ouro por mil anos sem sair do lugar? 🐉 Cada truque dele existe num bicho de verdade. Qual você copiava? Comenta aí 👇",
+   "legenda_tiktok": "Como um dragão guardaria o ouro por mil anos sem sair do lugar? 🐉 Cada truque dele existe num bicho de verdade. Qual você copiava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "Como um dragão guardaria o ouro por mil anos sem sair do lugar? 🐉 Cada truque dele existe num bicho de verdade. Qual você copiava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-31/DESCUBRA-LOTE-31-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 124
+  }
+ ]
+}
