@@ -1,0 +1,82 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-06",
+ "gerado": "2026-12-10T18:06:13",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.8,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre os soldados romanos",
+   "legenda": "10 coisas estranhas que você não sabia sobre os soldados romanos 🛡️ espada de madeira mais pesada que a de verdade, acampamento montado toda noite e uma aposentadoria que quase ninguém via. Você aguentava o treino ou caía na primeira marcha?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre os soldados romanos 🛡️ espada de madeira mais pesada que a de verdade, acampamento montado toda noite e uma aposentadoria que quase ninguém via. Você aguentava o treino ou caía na primeira marcha?\n\n#coisasestranhas #soldadosromanos #historia #romaantiga",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre os soldados romanos 🛡️ espada de madeira mais pesada que a de verdade, acampamento montado toda noite e uma aposentadoria que quase ninguém via. Você aguentava o treino ou caía na primeira marcha?\n\n#coisasestranhas #soldadosromanos #historia #romaantiga",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 12,
+   "removido": "2026-12-11"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.56,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o The Rock",
+   "legenda": "10 coisas estranhas que você não sabia sobre o The Rock 🪨 academia que viaja de caminhão, sete dólares na carteira e horas fantasiado de bichinho amarelo. Levar a academia inteira pra todo lugar: dedicação ou loucura?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o The Rock 🪨 academia que viaja de caminhão, sete dólares na carteira e horas fantasiado de bichinho amarelo. Levar a academia inteira pra todo lugar: dedicação ou loucura?\n\n#famosos #coisasestranhas #therock #dwaynejohnson #cinema",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o The Rock 🪨 academia que viaja de caminhão, sete dólares na carteira e horas fantasiado de bichinho amarelo. Levar a academia inteira pra todo lugar: dedicação ou loucura?\n\n#famosos #coisasestranhas #therock #dwaynejohnson #cinema",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-06/ESTRANHOS-LOTE-06-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 13
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 69.97,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Kobe Bryant",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Kobe Bryant 🏀 treino às quatro da manhã, oitocentos acertos antes de ir embora e dois lances livres com o tendão rompido. Isso é talento ou é obsessão?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Kobe Bryant 🏀 treino às quatro da manhã, oitocentos acertos antes de ir embora e dois lances livres com o tendão rompido. Isso é talento ou é obsessão?\n\n#famosos #coisasestranhas #kobebryant #basquete #esporte",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Kobe Bryant 🏀 treino às quatro da manhã, oitocentos acertos antes de ir embora e dois lances livres com o tendão rompido. Isso é talento ou é obsessão?\n\n#famosos #coisasestranhas #kobebryant #basquete #esporte",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 11,
+   "removido": "2026-12-09"
+  }
+ ]
+}
