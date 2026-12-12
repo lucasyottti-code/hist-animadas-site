@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-02",
+ "gerado": "2026-12-09T20:06:52",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 141.3,
+   "revisao": "aprovado",
+   "titulo": "A máquina de refrigerante lê o miolo da moeda",
+   "legenda": "Como a máquina de refrigerante sabe que a moeda é de verdade: o moedeiro por dentro, peça por peça. Qual dessas trapaças você achava que ia funcionar?",
+   "legenda_tiktok": "Como a máquina de refrigerante sabe que a moeda é de verdade: o moedeiro por dentro, peça por peça. Qual dessas trapaças você achava que ia funcionar?\n\n#curiosidades #animacao #comofunciona #engenharia",
+   "legenda_instagram": "Como a máquina de refrigerante sabe que a moeda é de verdade: o moedeiro por dentro, peça por peça. Qual dessas trapaças você achava que ia funcionar?\n\n#curiosidades #animacao #comofunciona #engenharia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-02/GATOTOM-LOTE-02-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 2
+  }
+ ]
+}

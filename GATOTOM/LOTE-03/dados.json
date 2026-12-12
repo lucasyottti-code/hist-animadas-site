@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-03",
+ "gerado": "2026-12-12T13:42:04",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 125.13,
+   "revisao": "pendente",
+   "titulo": "Se seu humano de estimação esquentar, esqueça a geladeira",
+   "legenda": "Como cuidar de um humano de estimação, um conserto de cada vez: do pote de ração ao bairro inteiro. E o seu humano, dá muito trabalho?",
+   "legenda_tiktok": "Como cuidar de um humano de estimação, um conserto de cada vez: do pote de ração ao bairro inteiro. E o seu humano, dá muito trabalho?\n\n#curiosidades #animacao #comocuidar #humanodeestimacao",
+   "legenda_instagram": "Como cuidar de um humano de estimação, um conserto de cada vez: do pote de ração ao bairro inteiro. E o seu humano, dá muito trabalho?\n\n#curiosidades #animacao #comocuidar #humanodeestimacao",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-03/GATOTOM-LOTE-03-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}

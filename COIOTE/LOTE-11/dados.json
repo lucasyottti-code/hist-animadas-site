@@ -1,0 +1,104 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-11",
+ "gerado": "2026-12-11T18:50:10",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 95.43,
+   "revisao": "aprovado",
+   "titulo": "E se o Subaru comesse um dedo do Sukuna?",
+   "legenda": "E se o Subaru comesse um dedo do Sukuna? 💀 E você, comeria? Comenta sim ou não 👇",
+   "legenda_tiktok": "E se o Subaru comesse um dedo do Sukuna? 💀 E você, comeria? Comenta sim ou não 👇\n\n#curiosidades #vocesabia #anime #jujutsukaisen #rezero",
+   "legenda_instagram": "E se o Subaru comesse um dedo do Sukuna? 💀 E você, comeria? Comenta sim ou não 👇\n\n#curiosidades #vocesabia #anime #jujutsukaisen #rezero",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-11/COIOTE-LOTE-11-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 33
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 69.3,
+   "revisao": "aprovado",
+   "titulo": "Zenitsu x Tanjiro: a briga de gangorra pela Nezuko",
+   "legenda": "Zenitsu x Tanjiro numa gangorra, e o Inosuke de trenó ⚡ De que lado você pisa? Comenta aí 👇",
+   "legenda_tiktok": "Zenitsu x Tanjiro numa gangorra, e o Inosuke de trenó ⚡ De que lado você pisa? Comenta aí 👇\n\n#curiosidades #vocesabia #anime #demonslayer #zenitsu",
+   "legenda_instagram": "Zenitsu x Tanjiro numa gangorra, e o Inosuke de trenó ⚡ De que lado você pisa? Comenta aí 👇\n\n#curiosidades #vocesabia #anime #demonslayer #zenitsu",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-11/COIOTE-LOTE-11-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 34
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.7,
+   "revisao": "aprovado",
+   "titulo": "Personagem de anime contra casca de banana",
+   "legenda": "Personagem de anime contra casca de banana 🍌 A mocinha pulou de propósito ou foi sem querer? Comenta 👇",
+   "legenda_tiktok": "Personagem de anime contra casca de banana 🍌 A mocinha pulou de propósito ou foi sem querer? Comenta 👇\n\n#curiosidades #vocesabia #anime #humor #animacao",
+   "legenda_instagram": "Personagem de anime contra casca de banana 🍌 A mocinha pulou de propósito ou foi sem querer? Comenta 👇\n\n#curiosidades #vocesabia #anime #humor #animacao",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 35,
+   "removido": "2026-12-11"
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.57,
+   "revisao": "aprovado",
+   "titulo": "E se você usasse o haki do rei num cachorro bravo?",
+   "legenda": "Um cachorro te alcança em 3 segundos: dá tempo de ativar o haki do rei? 👑 (Só no anime: na rua, não tente.) Já correu de cachorro? Conta aí 👇",
+   "legenda_tiktok": "Um cachorro te alcança em 3 segundos: dá tempo de ativar o haki do rei? 👑 (Só no anime: na rua, não tente.) Já correu de cachorro? Conta aí 👇\n\n#curiosidades #vocesabia #anime #onepiece #haki",
+   "legenda_instagram": "Um cachorro te alcança em 3 segundos: dá tempo de ativar o haki do rei? 👑 (Só no anime: na rua, não tente.) Já correu de cachorro? Conta aí 👇\n\n#curiosidades #vocesabia #anime #onepiece #haki",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-11/COIOTE-LOTE-11-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 36
+  }
+ ]
+}
