@@ -1073,20 +1073,20 @@
   "formato": "curtos"
  },
  {
-  "canal": "DESCUBRA",
-  "nome": "Descubra Natureza",
-  "lote": "LOTE-32",
-  "gerado": "2026-12-11T18:56:46",
-  "videos": 5,
-  "postados": 0,
-  "formato": "curtos"
- },
- {
   "canal": "ESTRANHOS",
   "nome": "Por Quê, Mané?",
   "lote": "LOTE-08",
   "gerado": "2026-12-11T20:43:40",
   "videos": 4,
+  "postados": 0,
+  "formato": "curtos"
+ },
+ {
+  "canal": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "lote": "LOTE-32",
+  "gerado": "2026-12-11T23:12:19",
+  "videos": 5,
   "postados": 0,
   "formato": "curtos"
  }
