@@ -1,0 +1,80 @@
+{
+ "canal": {
+  "id": "OFFICE",
+  "nome": "Office Clips",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-12",
+ "gerado": "2026-12-10T12:52:31",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 76.43,
+   "revisao": "aprovado",
+   "titulo": "Por que a Coreia do Norte CORTA A LUZ na noite do filme",
+   "legenda": "Na Coreia do Norte, a luz cai e o seu pai se joga no DVD. Você ia querer saber o que tá escondido na sua meia, ou preferia nem saber?",
+   "legenda_tiktok": "Na Coreia do Norte, a luz cai e o seu pai se joga no DVD. Você ia querer saber o que tá escondido na sua meia, ou preferia nem saber?\n\n#curiosidades #esevoce #historia #coreiadonorte",
+   "legenda_instagram": "Na Coreia do Norte, a luz cai e o seu pai se joga no DVD. Você ia querer saber o que tá escondido na sua meia, ou preferia nem saber?\n\n#curiosidades #esevoce #historia #coreiadonorte",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-12/OFFICE-LOTE-12-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 40
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.33,
+   "revisao": "aprovado",
+   "titulo": "Por que as garotas do Japão NUNCA pegam um pente do chão",
+   "legenda": "Em Osaka, ela deixa cair o pente caro e não pega de volta; você tenta ajudar e leva um tapa na mão. Você pegava o pente mesmo assim?",
+   "legenda_tiktok": "Em Osaka, ela deixa cair o pente caro e não pega de volta; você tenta ajudar e leva um tapa na mão. Você pegava o pente mesmo assim?\n\n#curiosidades #esevoce #historia #japao #osaka",
+   "legenda_instagram": "Em Osaka, ela deixa cair o pente caro e não pega de volta; você tenta ajudar e leva um tapa na mão. Você pegava o pente mesmo assim?\n\n#curiosidades #esevoce #historia #japao #osaka",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-12/OFFICE-LOTE-12-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 41
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v2",
+   "duracao": 92.9,
+   "revisao": "aprovado",
+   "titulo": "A prova que PARA a Coreia",
+   "legenda": "Em Seul, o seu avião para na pista e ninguém explica; a bolsa atrasa, o metrô põe trem extra, e a razão é uma prova de escola. Você aceitava esperar na pista pela prova de alguém?",
+   "legenda_tiktok": "Em Seul, o seu avião para na pista e ninguém explica; a bolsa atrasa, o metrô põe trem extra, e a razão é uma prova de escola. Você aceitava esperar na pista pela prova de alguém?\n\n#curiosidades #esevoce #historia #coreia #seul",
+   "legenda_instagram": "Em Seul, o seu avião para na pista e ninguém explica; a bolsa atrasa, o metrô põe trem extra, e a razão é uma prova de escola. Você aceitava esperar na pista pela prova de alguém?\n\n#curiosidades #esevoce #historia #coreia #seul",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v2.mp4",
+   "capa": "previa/V03-v2.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-12/OFFICE-LOTE-12-V03-v2.mp4",
+   "v": {
+    "video": "v2"
+   },
+   "numero": 42
+  }
+ ]
+}
