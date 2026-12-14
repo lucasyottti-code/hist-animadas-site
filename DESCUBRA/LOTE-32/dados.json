@@ -1,0 +1,136 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-32",
+ "gerado": "2026-12-11T23:12:30",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.33,
+   "revisao": "aprovado",
+   "titulo": "Achou um barbeiro em casa: o que fazer?",
+   "legenda": "Achou esse bicho na parede? Não esmaga 🪲 O sinal é o bico, e o Ministério da Saúde pede ele vivo. Já apareceu barbeiro na sua casa? Conta aí 👇",
+   "legenda_tiktok": "Achou esse bicho na parede? Não esmaga 🪲 O sinal é o bico, e o Ministério da Saúde pede ele vivo. Já apareceu barbeiro na sua casa? Conta aí 👇\n\n#curiosidades #natureza #vocesabia #bichos #brasil",
+   "legenda_instagram": "Achou esse bicho na parede? Não esmaga 🪲 O sinal é o bico, e o Ministério da Saúde pede ele vivo. Já apareceu barbeiro na sua casa? Conta aí 👇\n\n#curiosidades #natureza #vocesabia #bichos #brasil",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-32/DESCUBRA-LOTE-32-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 125
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 68.85,
+   "revisao": "aprovado",
+   "titulo": "Filé de cação tem mercúrio?",
+   "legenda": "O que vem junto no filé de cação? 🦈 Não é espinha: é um metal que subiu de boca em boca até o tubarão. Na sua casa entra cação? Comenta aí 👇",
+   "legenda_tiktok": "O que vem junto no filé de cação? 🦈 Não é espinha: é um metal que subiu de boca em boca até o tubarão. Na sua casa entra cação? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #comida",
+   "legenda_instagram": "O que vem junto no filé de cação? 🦈 Não é espinha: é um metal que subiu de boca em boca até o tubarão. Na sua casa entra cação? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #comida",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-32/DESCUBRA-LOTE-32-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 126
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 64.93,
+   "revisao": "aprovado",
+   "titulo": "Por que ninguém nunca viu cabeça de bacalhau?",
+   "legenda": "Por que ninguém nunca viu cabeça de bacalhau? 🐟 O da sua ceia já chegou sem, e a cabeça tem outro destino. Na sua casa, quem faz o bacalhau? Comenta 👇",
+   "legenda_tiktok": "Por que ninguém nunca viu cabeça de bacalhau? 🐟 O da sua ceia já chegou sem, e a cabeça tem outro destino. Na sua casa, quem faz o bacalhau? Comenta 👇\n\n#curiosidades #natureza #vocesabia #comida #oceano",
+   "legenda_instagram": "Por que ninguém nunca viu cabeça de bacalhau? 🐟 O da sua ceia já chegou sem, e a cabeça tem outro destino. Na sua casa, quem faz o bacalhau? Comenta 👇\n\n#curiosidades #natureza #vocesabia #comida #oceano",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-32/DESCUBRA-LOTE-32-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 127
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 77.73,
+   "revisao": "aprovado",
+   "titulo": "O que acontece com o seu corpo montado num dragão?",
+   "legenda": "POV: você montou num dragão 🐉 O que o voo faria com o seu corpo, metro por metro. Em que altura você pedia pra descer? Comenta aí 👇",
+   "legenda_tiktok": "POV: você montou num dragão 🐉 O que o voo faria com o seu corpo, metro por metro. Em que altura você pedia pra descer? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "POV: você montou num dragão 🐉 O que o voo faria com o seu corpo, metro por metro. Em que altura você pedia pra descer? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-32/DESCUBRA-LOTE-32-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 128
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.83,
+   "revisao": "aprovado",
+   "titulo": "Como seria criar um filhote de dragão?",
+   "legenda": "Dia 1 criando um dragão 🐉 O ovo rachou no quintal, e cada dia traz um problema que bicho de verdade já resolveu. Que nome você dava pra ele? Comenta aí 👇",
+   "legenda_tiktok": "Dia 1 criando um dragão 🐉 O ovo rachou no quintal, e cada dia traz um problema que bicho de verdade já resolveu. Que nome você dava pra ele? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
+   "legenda_instagram": "Dia 1 criando um dragão 🐉 O ovo rachou no quintal, e cada dia traz um problema que bicho de verdade já resolveu. Que nome você dava pra ele? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V05-v1.mp4",
+   "capa": "previa/V05-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-32/DESCUBRA-LOTE-32-V05-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 129
+  }
+ ]
+}
