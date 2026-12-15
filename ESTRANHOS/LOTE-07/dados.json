@@ -1,0 +1,59 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-07",
+ "gerado": "2026-12-10T18:09:17",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.75,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Michael Jackson",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Michael Jackson 🕺 a luva que caiu na privada, o chimpanzé que tomou chá com um prefeito e a saída de moonwalk no meio da conversa. Sair de moonwalk de conversa chata: genial ou falta de educação?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Michael Jackson 🕺 a luva que caiu na privada, o chimpanzé que tomou chá com um prefeito e a saída de moonwalk no meio da conversa. Sair de moonwalk de conversa chata: genial ou falta de educação?\n\n#famosos #coisasestranhas #michaeljackson #musica #reidopop",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Michael Jackson 🕺 a luva que caiu na privada, o chimpanzé que tomou chá com um prefeito e a saída de moonwalk no meio da conversa. Sair de moonwalk de conversa chata: genial ou falta de educação?\n\n#famosos #coisasestranhas #michaeljackson #musica #reidopop",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 14,
+   "removido": "2026-12-12"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.9,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Erling Haaland",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Erling Haaland ⚽ o gol que apareceu no sensor de terremoto, as bolas que ele chama de namoradas e o despertador com o hino da Liga dos Campeões. Ele é gênio ou é o cara mais esquisito do futebol?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Erling Haaland ⚽ o gol que apareceu no sensor de terremoto, as bolas que ele chama de namoradas e o despertador com o hino da Liga dos Campeões. Ele é gênio ou é o cara mais esquisito do futebol?\n\n#famosos #coisasestranhas #haaland #futebol #noruega",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Erling Haaland ⚽ o gol que apareceu no sensor de terremoto, as bolas que ele chama de namoradas e o despertador com o hino da Liga dos Campeões. Ele é gênio ou é o cara mais esquisito do futebol?\n\n#famosos #coisasestranhas #haaland #futebol #noruega",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 15,
+   "removido": "2026-12-10"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-04",
+ "gerado": "2026-12-07T16:07:42",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 69.63,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre os vikings",
+   "legenda": "10 coisas estranhas sobre os vikings 🪓 dente pintado, corvo que acha terra e o fim do mundo numa batalha só. Qual dessas você não sabia?",
+   "legenda_tiktok": "10 coisas estranhas sobre os vikings 🪓 dente pintado, corvo que acha terra e o fim do mundo numa batalha só. Qual dessas você não sabia?\n\n#coisasestranhas #vikings #historia #mitologianordica",
+   "legenda_instagram": "10 coisas estranhas sobre os vikings 🪓 dente pintado, corvo que acha terra e o fim do mundo numa batalha só. Qual dessas você não sabia?\n\n#coisasestranhas #vikings #historia #mitologianordica",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 8,
+   "removido": "2026-12-07"
+  }
+ ]
+}

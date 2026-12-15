@@ -1,0 +1,80 @@
+{
+ "canal": {
+  "id": "OFFICE",
+  "nome": "Office Clips",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-13",
+ "gerado": "2026-12-15T17:05:11",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 85.83,
+   "revisao": "pendente",
+   "titulo": "Por que o celular da Coreia do Norte TROCA as suas palavras",
+   "legenda": "Na Coreia do Norte, você digita 'querida' e chega 'camarada'. E a pasta que você nunca criou tá cheia de fotos da sua tela. Você continuava testando ou largava o celular?",
+   "legenda_tiktok": "Na Coreia do Norte, você digita 'querida' e chega 'camarada'. E a pasta que você nunca criou tá cheia de fotos da sua tela. Você continuava testando ou largava o celular?\n\n#curiosidades #esevoce #historia #coreiadonorte #celular",
+   "legenda_instagram": "Na Coreia do Norte, você digita 'querida' e chega 'camarada'. E a pasta que você nunca criou tá cheia de fotos da sua tela. Você continuava testando ou largava o celular?\n\n#curiosidades #esevoce #historia #coreiadonorte #celular",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-13/OFFICE-LOTE-13-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 86.1,
+   "revisao": "pendente",
+   "titulo": "Por que o Japão come ovo CRU",
+   "legenda": "Em Tóquio, o café da manhã vem com um ovo cru em cima do arroz, e ninguém tem medo. Você comia ou devolvia o prato?",
+   "legenda_tiktok": "Em Tóquio, o café da manhã vem com um ovo cru em cima do arroz, e ninguém tem medo. Você comia ou devolvia o prato?\n\n#curiosidades #esevoce #historia #japao #comida",
+   "legenda_instagram": "Em Tóquio, o café da manhã vem com um ovo cru em cima do arroz, e ninguém tem medo. Você comia ou devolvia o prato?\n\n#curiosidades #esevoce #historia #japao #comida",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-13/OFFICE-LOTE-13-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 94.97,
+   "revisao": "pendente",
+   "titulo": "O ano em que os bebês NÃO nasceram",
+   "legenda": "Em 1966, meio milhão de bebês não nasceram no Japão por causa de um cavalo. Você nasceu em ano de cavalo? Conta aí qual.",
+   "legenda_tiktok": "Em 1966, meio milhão de bebês não nasceram no Japão por causa de um cavalo. Você nasceu em ano de cavalo? Conta aí qual.\n\n#curiosidades #esevoce #historia #japao #zodiaco",
+   "legenda_instagram": "Em 1966, meio milhão de bebês não nasceram no Japão por causa de um cavalo. Você nasceu em ano de cavalo? Conta aí qual.\n\n#curiosidades #esevoce #historia #japao #zodiaco",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-13/OFFICE-LOTE-13-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}

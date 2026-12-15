@@ -1,0 +1,83 @@
+{
+ "canal": {
+  "id": "OFFICE",
+  "nome": "Office Clips",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-10",
+ "gerado": "2026-12-03T08:56:59",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 95.97,
+   "revisao": "aprovado",
+   "titulo": "O rabo de cavalo que PAROU no portão",
+   "legenda": "No Japão, a escola para a menina no portão por causa de um rabo de cavalo. E o motivo são os meninos. Regra que protege ou regra que vigia?",
+   "legenda_tiktok": "No Japão, a escola para a menina no portão por causa de um rabo de cavalo. E o motivo são os meninos. Regra que protege ou regra que vigia?\n\n#curiosidades #japao #esevoce #historia #escola",
+   "legenda_instagram": "No Japão, a escola para a menina no portão por causa de um rabo de cavalo. E o motivo são os meninos. Regra que protege ou regra que vigia?\n\n#curiosidades #japao #esevoce #historia #escola",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 32,
+   "removido": "2026-12-04"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 94.03,
+   "revisao": "aprovado",
+   "titulo": "A escola que AMARRAVA as suas mãos",
+   "legenda": "Nos anos 1960, uma criança surda no Japão fazia uma pergunta em sinais e tinha as mãos amarradas. A lei a favor da língua de sinais só veio em 2025. Você aprenderia sinais por alguém?",
+   "legenda_tiktok": "Nos anos 1960, uma criança surda no Japão fazia uma pergunta em sinais e tinha as mãos amarradas. A lei a favor da língua de sinais só veio em 2025. Você aprenderia sinais por alguém?\n\n#curiosidades #japao #esevoce #historia #linguadesinais",
+   "legenda_instagram": "Nos anos 1960, uma criança surda no Japão fazia uma pergunta em sinais e tinha as mãos amarradas. A lei a favor da língua de sinais só veio em 2025. Você aprenderia sinais por alguém?\n\n#curiosidades #japao #esevoce #historia #linguadesinais",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 33,
+   "removido": "2026-12-08"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 91.35,
+   "revisao": "aprovado",
+   "titulo": "CASADOS com desconhecidos num dia só",
+   "legenda": "Coreia do Sul, 1961: a polícia tirou centenas de adolescentes da rua, pôs todos pra construir um muro e, dois anos depois, casou 125 casais num dia só. Foi crueldade ou foi cálculo?",
+   "legenda_tiktok": "Coreia do Sul, 1961: a polícia tirou centenas de adolescentes da rua, pôs todos pra construir um muro e, dois anos depois, casou 125 casais num dia só. Foi crueldade ou foi cálculo?\n\n#curiosidades #coreia #esevoce #historia #coreiadosul",
+   "legenda_instagram": "Coreia do Sul, 1961: a polícia tirou centenas de adolescentes da rua, pôs todos pra construir um muro e, dois anos depois, casou 125 casais num dia só. Foi crueldade ou foi cálculo?\n\n#curiosidades #coreia #esevoce #historia #coreiadosul",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 34,
+   "removido": "2026-12-07"
+  }
+ ]
+}
