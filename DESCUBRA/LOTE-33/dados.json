@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-33",
- "gerado": "2026-12-15T13:02:57",
+ "gerado": "2026-12-15T15:19:24",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 81.09,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se um cervo começasse a comer carne?",
    "legenda": "E se um cervo começasse a comer carne? 🦌 Ele já rói osso, e no fim dessa conta nasce um monstro de lenda. Você conhecia o Wendigo? Comenta aí 👇",
    "legenda_tiktok": "E se um cervo começasse a comer carne? 🦌 Ele já rói osso, e no fim dessa conta nasce um monstro de lenda. Você conhecia o Wendigo? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 130
   },
   {
    "id": "V02",
@@ -39,7 +39,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 94.5,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se uma pantera vivesse debaixo d'água?",
    "legenda": "E se uma pantera vivesse debaixo d'água? 🐆 Pé de pato, rabo de ariranha, chifre e espinho: no fim ela vira uma lenda dos Grandes Lagos. Você conhecia o Mishipeshu? Comenta aí 👇",
    "legenda_tiktok": "E se uma pantera vivesse debaixo d'água? 🐆 Pé de pato, rabo de ariranha, chifre e espinho: no fim ela vira uma lenda dos Grandes Lagos. Você conhecia o Mishipeshu? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
@@ -55,7 +55,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 131
   },
   {
    "id": "V03",
@@ -64,7 +64,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 93.43,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que todo berçário de leviatã precisa dessa beirada?",
    "legenda": "Por que todo berçário de leviatã precisa dessa beirada? 🐉 Sem ela, a mãe de quarenta toneladas esmaga um filhote dormindo. Você criaria um leviatã? Comenta aí 👇",
    "legenda_tiktok": "Por que todo berçário de leviatã precisa dessa beirada? 🐉 Sem ela, a mãe de quarenta toneladas esmaga um filhote dormindo. Você criaria um leviatã? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #bichos",
@@ -80,7 +80,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 132
   },
   {
    "id": "V04",
@@ -89,7 +89,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 91.55,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se você desse um chifre pra um cavalo?",
    "legenda": "E se você desse um chifre pra um cavalo? 🐴 Ele não ia conseguir nem comer. Qual conserto você achou mais maluco? Comenta aí 👇",
    "legenda_tiktok": "E se você desse um chifre pra um cavalo? 🐴 Ele não ia conseguir nem comer. Qual conserto você achou mais maluco? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #unicornio",
@@ -105,7 +105,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 133
   },
   {
    "id": "V05",
@@ -114,7 +114,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 77.73,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O que um crocodilo faz quando ouve um bebê chorando?",
    "legenda": "O que um crocodilo faz quando ouve um bebê chorando? 🐊 Cientistas testaram num lago cheio deles. Pra você, ele foi lá pra comer ou pra cuidar? Comenta aí 👇",
    "legenda_tiktok": "O que um crocodilo faz quando ouve um bebê chorando? 🐊 Cientistas testaram num lago cheio deles. Pra você, ele foi lá pra comer ou pra cuidar? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
@@ -130,7 +130,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 134
   },
   {
    "id": "V06",
@@ -139,7 +139,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 102.03,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que a mãe tiranossauro não consegue fechar a boca?",
    "legenda": "Por que a mãe tiranossauro não consegue fechar a boca? 🦖 Quem conta é o filhote, e o final é real. Você fugia ou corria pra ela? Comenta aí 👇",
    "legenda_tiktok": "Por que a mãe tiranossauro não consegue fechar a boca? 🦖 Quem conta é o filhote, e o final é real. Você fugia ou corria pra ela? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #dinossauros",
@@ -155,7 +155,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 135
   }
  ]
 }

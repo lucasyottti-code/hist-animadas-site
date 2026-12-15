@@ -1130,20 +1130,20 @@
   "formato": "curtos"
  },
  {
-  "canal": "DESCUBRA",
-  "nome": "Descubra Natureza",
-  "lote": "LOTE-33",
-  "gerado": "2026-12-15T13:02:57",
-  "videos": 6,
-  "postados": 0,
-  "formato": "curtos"
- },
- {
   "canal": "GATOTOM",
   "nome": "Balasso Clip",
   "lote": "LOTE-06",
   "gerado": "2026-12-15T15:01:03",
   "videos": 1,
+  "postados": 0,
+  "formato": "curtos"
+ },
+ {
+  "canal": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "lote": "LOTE-33",
+  "gerado": "2026-12-15T15:19:24",
+  "videos": 6,
   "postados": 0,
   "formato": "curtos"
  }
