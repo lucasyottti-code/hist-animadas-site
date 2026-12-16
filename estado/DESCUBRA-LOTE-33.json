@@ -1,0 +1,31 @@
+{
+ "videos": {
+  "V01": {
+   "postado": {
+    "facebook": "2026-12-15",
+    "instagram": "2026-12-15"
+   }
+  },
+  "V02": {
+   "postado": {
+    "facebook": "2026-12-15",
+    "instagram": "2026-12-15"
+   }
+  },
+  "V03": {
+   "postado": {}
+  },
+  "V04": {
+   "postado": {
+    "tiktok": "2026-12-15"
+   }
+  },
+  "V05": {
+   "postado": {}
+  },
+  "V06": {
+   "postado": {}
+  }
+ },
+ "atualizado": "2026-12-16T00:21:08.272473+00:00"
+}

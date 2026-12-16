@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-24",
+ "gerado": "2026-11-28T17:36:18",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 97.13,
+   "revisao": "aprovado",
+   "titulo": "O que acontece se um dragão e um baiacu tiverem um filhote?",
+   "legenda": "O que acontece se um dragão e um baiacu tiverem um filhote? 🐡🐉 Nenhum sai igual ao outro. Qual mistura você ia querer? Comenta aí 👇",
+   "legenda_tiktok": "O que acontece se um dragão e um baiacu tiverem um filhote? 🐡🐉 Nenhum sai igual ao outro. Qual mistura você ia querer? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #oceano",
+   "legenda_instagram": "O que acontece se um dragão e um baiacu tiverem um filhote? 🐡🐉 Nenhum sai igual ao outro. Qual mistura você ia querer? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #oceano",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-24/DESCUBRA-LOTE-24-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 98
+  }
+ ]
+}

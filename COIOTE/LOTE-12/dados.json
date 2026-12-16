@@ -1,0 +1,57 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-12",
+ "gerado": "2026-12-16T07:37:29",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.93,
+   "revisao": "pendente",
+   "titulo": "Se um carro te seguir à noite, faça isso",
+   "legenda": "Se um carro te seguir à noite, nunca acelere 🚗 Você já passou por isso? Conta aí 👇",
+   "legenda_tiktok": "Se um carro te seguir à noite, nunca acelere 🚗 Você já passou por isso? Conta aí 👇\n\n#curiosidades #historias #vocesabia #seguranca #transito",
+   "legenda_instagram": "Se um carro te seguir à noite, nunca acelere 🚗 Você já passou por isso? Conta aí 👇\n\n#curiosidades #historias #vocesabia #seguranca #transito",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-12/COIOTE-LOTE-12-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 106.57,
+   "revisao": "pendente",
+   "titulo": "A garota que venceu os Jogos Vorazes sem dar um passo",
+   "legenda": "Ela venceu os Jogos Vorazes sem dar um passo 🏆 Você sabia quem era a irmãzinha? Comenta aí 👇",
+   "legenda_tiktok": "Ela venceu os Jogos Vorazes sem dar um passo 🏆 Você sabia quem era a irmãzinha? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #jogosvorazes #hungergames",
+   "legenda_instagram": "Ela venceu os Jogos Vorazes sem dar um passo 🏆 Você sabia quem era a irmãzinha? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #jogosvorazes #hungergames",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-12/COIOTE-LOTE-12-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}

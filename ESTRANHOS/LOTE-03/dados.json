@@ -1,0 +1,83 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-03",
+ "gerado": "2026-12-04T13:00:08",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 66.33,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Ronaldo Fenômeno",
+   "legenda": "10 coisas estranhas sobre o Ronaldo Fenômeno ⚽ e a última muda o jeito de olhar pro cabelo da Copa de 2002. Você teria coragem de fazer aquele corte?",
+   "legenda_tiktok": "10 coisas estranhas sobre o Ronaldo Fenômeno ⚽ e a última muda o jeito de olhar pro cabelo da Copa de 2002. Você teria coragem de fazer aquele corte?\n\n#famosos #coisasestranhas #ronaldofenomeno #futebol",
+   "legenda_instagram": "10 coisas estranhas sobre o Ronaldo Fenômeno ⚽ e a última muda o jeito de olhar pro cabelo da Copa de 2002. Você teria coragem de fazer aquele corte?\n\n#famosos #coisasestranhas #ronaldofenomeno #futebol",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 5,
+   "removido": "2026-12-06"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 75.53,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Elvis Presley",
+   "legenda": "10 coisas estranhas sobre o Elvis Presley 🎸 e a última tem jatinho, madrugada e sanduíche. Você voaria duas horas por um lanche?",
+   "legenda_tiktok": "10 coisas estranhas sobre o Elvis Presley 🎸 e a última tem jatinho, madrugada e sanduíche. Você voaria duas horas por um lanche?\n\n#famosos #coisasestranhas #elvispresley #musica",
+   "legenda_instagram": "10 coisas estranhas sobre o Elvis Presley 🎸 e a última tem jatinho, madrugada e sanduíche. Você voaria duas horas por um lanche?\n\n#famosos #coisasestranhas #elvispresley #musica",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 6,
+   "removido": "2026-12-07"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 65.83,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Einstein",
+   "legenda": "10 coisas estranhas sobre o Einstein 🧠 e a última conta onde o cérebro dele foi parar. O médico tinha o direito de ficar com ele?",
+   "legenda_tiktok": "10 coisas estranhas sobre o Einstein 🧠 e a última conta onde o cérebro dele foi parar. O médico tinha o direito de ficar com ele?\n\n#famosos #coisasestranhas #einstein #ciencia",
+   "legenda_instagram": "10 coisas estranhas sobre o Einstein 🧠 e a última conta onde o cérebro dele foi parar. O médico tinha o direito de ficar com ele?\n\n#famosos #coisasestranhas #einstein #ciencia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 7,
+   "removido": "2026-12-04"
+  }
+ ]
+}
