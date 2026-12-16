@@ -22,8 +22,8 @@
    "plataformas": [
     "youtube"
    ],
-   "previa": "previa/V01-v1.mp4",
-   "capa": "previa/V01-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/KENJI-LOTE-05/KENJI-LOTE-05-V01-v1.mp4",
    "v": {
     "video": "v1",
@@ -98,7 +98,8 @@
    "thumbs_escolhidas": [],
    "descricao": "His grandfather asked him for one afternoon under the cherry blossoms. Kenji kept saying \"next time\", at dinner, at the photo album, even on his birthday. This is a short animated story about the people we put off, and the Japanese word for what he learned too late.\n\nAnimated stories about discipline, with one Japanese idea in every film.",
    "tags": "grandpa,regret,\"next time\",family,\"cherry blossom\",mujo,\"japanese philosophy\",\"animated story\",\"short film\",emotional",
-   "comentario": "Who is the person you keep saying \"next time\" to?"
+   "comentario": "Who is the person you keep saying \"next time\" to?",
+   "previa_apagada": "2026-12-16"
   }
  ]
 }

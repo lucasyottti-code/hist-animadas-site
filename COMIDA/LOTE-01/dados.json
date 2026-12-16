@@ -22,13 +22,14 @@
    "plataformas": [
     "tiktok"
    ],
-   "previa": "previa/V01-v1.mp4",
-   "capa": "previa/V01-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COMIDA-LOTE-01/COMIDA-LOTE-01-V01-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": null,
+   "previa_apagada": "2026-12-16"
   },
   {
    "id": "V02",
@@ -45,13 +46,14 @@
    "plataformas": [
     "tiktok"
    ],
-   "previa": "previa/V02-v1.mp4",
-   "capa": "previa/V02-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COMIDA-LOTE-01/COMIDA-LOTE-01-V02-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": null,
+   "previa_apagada": "2026-12-16"
   }
  ]
 }
