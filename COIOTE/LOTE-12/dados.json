@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-12",
- "gerado": "2026-12-16T07:37:29",
+ "gerado": "2026-12-16T14:23:16",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 74.93,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Se um carro te seguir à noite, faça isso",
    "legenda": "Se um carro te seguir à noite, nunca acelere 🚗 Você já passou por isso? Conta aí 👇",
    "legenda_tiktok": "Se um carro te seguir à noite, nunca acelere 🚗 Você já passou por isso? Conta aí 👇\n\n#curiosidades #historias #vocesabia #seguranca #transito",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 37
   },
   {
    "id": "V02",
@@ -37,7 +37,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 106.57,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "A garota que venceu os Jogos Vorazes sem dar um passo",
    "legenda": "Ela venceu os Jogos Vorazes sem dar um passo 🏆 Você sabia quem era a irmãzinha? Comenta aí 👇",
    "legenda_tiktok": "Ela venceu os Jogos Vorazes sem dar um passo 🏆 Você sabia quem era a irmãzinha? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #jogosvorazes #hungergames",
@@ -51,7 +51,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 38
   }
  ]
 }
