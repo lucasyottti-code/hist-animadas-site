@@ -22,8 +22,8 @@
    "plataformas": [
     "youtube"
    ],
-   "previa": "previa/V01-v1.mp4",
-   "capa": "previa/V01-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-26/XABLAU-LOTE-26-V01-v1.mp4",
    "v": {
     "video": "v1",
@@ -105,7 +105,8 @@
    "thumbs_escolhidas": [],
    "descricao": "Eu nasci no Cardume, uma cidade de quarenta mil pessoas que anda pelo fundo do mar, e limpo as janelas dela por fora. Desde os seis anos, duas vezes por dia, uma coisa cai pelo teto, pega um peixe e sobe, e ninguém sabe pra onde ela vai. Quando a comida muda de lugar, o Cardume sai da rota de sempre, e eu fico perto demais de descobrir. Se a sua cidade seguisse a comida até o fim do mapa, você batia na parede pra votar a favor ou contra? Conta nos comentários.\n\n0:00 A vida no Cardume\n1:41 Como se pilota uma cidade\n3:04 A comida foi pro norte\n4:46 O fundo sobe\n6:57 A noite em que o teto gritou\n8:19 Acima do teto\n\nDesenho, animação, voz e música do canal. Professor Xablau ensinou, agora vai pesquisar!\n\n#professorxablau #fundodomar #cidadesubmarina",
    "tags": "\"e se\",\"e se vivêssemos debaixo d'água\",\"viver debaixo d'água\",\"cidade submarina\",\"fundo do mar\",oceano,\"vida no oceano\",animação,\"história animada\",\"professor xablau\"",
-   "comentario": "E você, batia na parede pra seguir a comida ou ficava na rota de sempre?"
+   "comentario": "E você, batia na parede pra seguir a comida ou ficava na rota de sempre?",
+   "previa_apagada": "2026-12-16"
   }
  ]
 }

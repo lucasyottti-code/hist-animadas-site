@@ -22,8 +22,8 @@
    "plataformas": [
     "youtube"
    ],
-   "previa": "previa/V01-v1.mp4",
-   "capa": "previa/V01-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-25/XABLAU-LOTE-25-V01-v1.mp4",
    "v": {
     "video": "v1",
@@ -107,7 +107,8 @@
    ],
    "descricao": "Desliguei o celular pra ver um filme e, quando liguei, o mundo tinha mudado: o Brasil entrou em apocalipse zumbi. Eu tenho um ano pela frente e uma pergunta: qual é o melhor lugar pra sobreviver? Testei quatro bases (o cinema do shopping, o apartamento no 14º andar, o atacado do bairro e um sítio na curva do rio) e dei nota de 0 a 10 a cada uma. Escreve nos comentários onde você montava a sua.\n\n0:00 O filme que acabou antes da hora\n0:39 Base 1 · O cinema do shopping\n1:48 Base 2 · O apartamento no 14º andar\n2:48 O plano dos outros: shopping, condomínio e casa de muro alto\n3:43 Base 3 · O atacado do bairro\n6:51 A travessia pelo rio\n7:40 Base 4 · O sítio na curva do rio\n9:09 A resposta\n\nDesenho, animação, voz e música do canal. Professor Xablau ensinou, agora vai pesquisar!\n\n#professorxablau #apocalipsezumbi #sobrevivencia",
    "tags": "\"apocalipse zumbi\",\"apocalipse zumbi no brasil\",\"sobreviver a um apocalipse zumbi\",\"melhor lugar para sobreviver\",\"melhor base apocalipse zumbi\",\"e se tivesse um apocalipse zumbi\",sobrevivência,animação,\"professor xablau\"",
-   "comentario": "E você, montava a sua base onde? Eu dou a nota."
+   "comentario": "E você, montava a sua base onde? Eu dou a nota.",
+   "previa_apagada": "2026-12-16"
   }
  ]
 }

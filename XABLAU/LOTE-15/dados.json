@@ -22,8 +22,8 @@
    "plataformas": [
     "youtube"
    ],
-   "previa": "previa/V01-v2.mp4",
-   "capa": "previa/V01-v2.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-15/XABLAU-LOTE-15-V01-v2.mp4",
    "v": {
     "video": "v2",
@@ -110,7 +110,8 @@
    ],
    "descricao": "Você nasce em Ulm, em 1879, com uma cabeça tão grande e angulosa que sua mãe se assusta. Demora a falar, fica brabo à toa e, aos 5 anos, uma bússola do seu pai faz você achar que existe algo escondido por trás das coisas. Daqui a pouco você vai virar o Einstein: mudar a física sendo funcionário de terceira classe, ser chamado pelos nazistas de \"ainda não enforcado\" e assinar a carta da bomba atômica, o grande erro da sua vida. Você assinaria aquela carta de novo? Conta aqui embaixo. E quem nasce no próximo episódio?\n\n0:00 Prólogo · O bebê que falava baixinho\n1:42 I · O garoto que odiava decoreba\n2:57 II · O funcionário de terceira classe\n3:33 III · O ano milagroso\n4:19 IV · A noite da fama\n5:45 V · O exílio\n6:22 VI · A carta\n6:57 VII · O velho de Princeton\n\nHistória real contada em animação: desenho, animação, voz e música são do canal, e os fatos vêm de biografias e arquivos.\n\n#professorxablau #einstein #historia\n\n#professorxablau #einstein #historia",
    "tags": "einstein,\"albert einstein\",\"e se você nascesse como\",\"vida do einstein\",\"história do einstein\",\"teoria da relatividade\",\"eclipse de sobral\",\"carta de einstein a roosevelt\",\"biografia animada\",\"professor xablau\"",
-   "comentario": "Quem nasce no próximo episódio?"
+   "comentario": "Quem nasce no próximo episódio?",
+   "previa_apagada": "2026-12-16"
   }
  ]
 }
