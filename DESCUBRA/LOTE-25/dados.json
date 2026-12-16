@@ -24,13 +24,14 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V01-v1.mp4",
-   "capa": "previa/V01-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-25/DESCUBRA-LOTE-25-V01-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": 99
+   "numero": 99,
+   "previa_saiu": "2026-12-16"
   },
   {
    "id": "V02",
@@ -49,13 +50,14 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V02-v1.mp4",
-   "capa": "previa/V02-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-25/DESCUBRA-LOTE-25-V02-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": 100
+   "numero": 100,
+   "previa_saiu": "2026-12-16"
   }
  ]
 }

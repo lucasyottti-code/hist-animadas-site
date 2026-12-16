@@ -125,13 +125,14 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V05-v1.mp4",
-   "capa": "previa/V05-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-13/DESCUBRA-LOTE-13-V05-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": 62
+   "numero": 62,
+   "previa_saiu": "2026-12-16"
   },
   {
    "id": "V06",
@@ -150,13 +151,14 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V06-v1.mp4",
-   "capa": "previa/V06-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-13/DESCUBRA-LOTE-13-V06-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": 63
+   "numero": 63,
+   "previa_saiu": "2026-12-16"
   }
  ]
 }
