@@ -1,0 +1,61 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-08",
+ "gerado": "2026-12-16T22:02:10",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 81.07,
+   "revisao": "pendente",
+   "titulo": "Por que o caixa eletrônico esconde tinta no dinheiro?",
+   "legenda": "Caixa eletrônico por dentro, conserto por conserto: da caixa de dinheiro largada na calçada até a bomba de tinta que mancha nota por nota. Você aguentaria uma senha de seis dígitos ou também ia ficar nos quatro?",
+   "legenda_tiktok": "Caixa eletrônico por dentro, conserto por conserto: da caixa de dinheiro largada na calçada até a bomba de tinta que mancha nota por nota. Você aguentaria uma senha de seis dígitos ou também ia ficar nos quatro?\n\n#curiosidades #animacao #comocuidar #comofunciona #caixaeletronico",
+   "legenda_instagram": "Caixa eletrônico por dentro, conserto por conserto: da caixa de dinheiro largada na calçada até a bomba de tinta que mancha nota por nota. Você aguentaria uma senha de seis dígitos ou também ia ficar nos quatro?\n\n#curiosidades #animacao #comocuidar #comofunciona #caixaeletronico",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-08/GATOTOM-LOTE-08-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 117.67,
+   "revisao": "pendente",
+   "titulo": "Seu formigário só precisa de uma formiga: a rainha",
+   "legenda": "Formigário em casa: terra, dois vidros e formiga do quintal não bastam. Da barreira de talco até o tubo da rainha, um conserto de cada vez. E você, já tentou criar formiga num pote?",
+   "legenda_tiktok": "Formigário em casa: terra, dois vidros e formiga do quintal não bastam. Da barreira de talco até o tubo da rainha, um conserto de cada vez. E você, já tentou criar formiga num pote?\n\n#curiosidades #animacao #comocuidar #formigas #formigario",
+   "legenda_instagram": "Formigário em casa: terra, dois vidros e formiga do quintal não bastam. Da barreira de talco até o tubo da rainha, um conserto de cada vez. E você, já tentou criar formiga num pote?\n\n#curiosidades #animacao #comocuidar #formigas #formigario",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-08/GATOTOM-LOTE-08-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}
