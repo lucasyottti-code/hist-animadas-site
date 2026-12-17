@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-13",
- "gerado": "2026-12-17T14:29:18",
+ "gerado": "2026-12-17T16:03:38",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 74.07,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que caminhão vazio anda com rodas no ar?",
    "legenda": "Por que caminhão vazio anda com rodas no ar? 🚛 Não é carreta quebrada: é pedágio. Você sabia dessa? Comenta 👇",
    "legenda_tiktok": "Por que caminhão vazio anda com rodas no ar? 🚛 Não é carreta quebrada: é pedágio. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #caminhao #brasil",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 39
   },
   {
    "id": "V04",
@@ -37,7 +37,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 71.9,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "A rinoceronte que teve mais votos que qualquer vereador de São Paulo",
    "legenda": "Uma rinoceronte teve mais votos que qualquer vereador de São Paulo 🦏 Que bicho você botava na cédula? Comenta aí 👇",
    "legenda_tiktok": "Uma rinoceronte teve mais votos que qualquer vereador de São Paulo 🦏 Que bicho você botava na cédula? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #brasil #historia",
@@ -51,7 +51,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 40
   }
  ]
 }
