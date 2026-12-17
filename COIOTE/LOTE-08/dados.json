@@ -1,0 +1,107 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-08",
+ "gerado": "2026-12-05T15:18:55",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.53,
+   "revisao": "aprovado",
+   "titulo": "Como um vulcão vira um rio de lava no seu quintal?",
+   "legenda": "Da boca do vulcão até uma cachoeira de lava no fundo de casa 🌋 Você moraria nesse quintal? Comenta 👇",
+   "legenda_tiktok": "Da boca do vulcão até uma cachoeira de lava no fundo de casa 🌋 Você moraria nesse quintal? Comenta 👇\n\n#curiosidades #historias #vocesabia #vulcao #engenharia",
+   "legenda_instagram": "Da boca do vulcão até uma cachoeira de lava no fundo de casa 🌋 Você moraria nesse quintal? Comenta 👇\n\n#curiosidades #historias #vocesabia #vulcao #engenharia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 21,
+   "removido": "2026-12-07"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.17,
+   "revisao": "aprovado",
+   "titulo": "Por que o preso dava o jantar pra parede?",
+   "legenda": "Morrendo de fome, ele dava o jantar inteiro pra parede da cela 🧱 Você aguentava a linguiça debaixo do nariz? Comenta 👇",
+   "legenda_tiktok": "Morrendo de fome, ele dava o jantar inteiro pra parede da cela 🧱 Você aguentava a linguiça debaixo do nariz? Comenta 👇\n\n#curiosidades #historias #vocesabia #ciencia #fuga",
+   "legenda_instagram": "Morrendo de fome, ele dava o jantar inteiro pra parede da cela 🧱 Você aguentava a linguiça debaixo do nariz? Comenta 👇\n\n#curiosidades #historias #vocesabia #ciencia #fuga",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 22,
+   "removido": "2026-12-08"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 97.57,
+   "revisao": "aprovado",
+   "titulo": "Por que caminhão de leite balança parado no sinal?",
+   "legenda": "Por que caminhão de leite balança parado no sinal? 🥛 O de gasolina, do lado, não mexe um centímetro. Você sabia dessa? Comenta 👇",
+   "legenda_tiktok": "Por que caminhão de leite balança parado no sinal? 🥛 O de gasolina, do lado, não mexe um centímetro. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #caminhao #ciencia",
+   "legenda_instagram": "Por que caminhão de leite balança parado no sinal? 🥛 O de gasolina, do lado, não mexe um centímetro. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #caminhao #ciencia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 23,
+   "removido": "2026-12-08"
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 67.43,
+   "revisao": "aprovado",
+   "titulo": "Por que os caixas vivem ganhando na loteria?",
+   "legenda": "Por que caixa de loja vive ganhando na loteria? 🎟️ Esse aqui ficou com o bilhete de um milhão do cliente. Você devolvia? Comenta 👇",
+   "legenda_tiktok": "Por que caixa de loja vive ganhando na loteria? 🎟️ Esse aqui ficou com o bilhete de um milhão do cliente. Você devolvia? Comenta 👇\n\n#curiosidades #historias #vocesabia #golpe #dinheiro",
+   "legenda_instagram": "Por que caixa de loja vive ganhando na loteria? 🎟️ Esse aqui ficou com o bilhete de um milhão do cliente. Você devolvia? Comenta 👇\n\n#curiosidades #historias #vocesabia #golpe #dinheiro",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 24,
+   "removido": "2026-12-08"
+  }
+ ]
+}
