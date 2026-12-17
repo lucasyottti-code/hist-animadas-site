@@ -943,8 +943,9 @@
   "lote": "LOTE-11",
   "gerado": "2026-12-07T20:34:58",
   "videos": 5,
-  "postados": 4,
-  "formato": "curtos"
+  "postados": 5,
+  "formato": "curtos",
+  "fechado": "2026-12-17"
  },
  {
   "canal": "ESTRANHOS",
@@ -1129,8 +1130,9 @@
   "lote": "LOTE-09",
   "gerado": "2026-12-14T19:21:34",
   "videos": 5,
-  "postados": 4,
-  "formato": "curtos"
+  "postados": 5,
+  "formato": "curtos",
+  "fechado": "2026-12-17"
  },
  {
   "canal": "GATOTOM",
