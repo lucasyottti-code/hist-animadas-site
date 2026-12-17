@@ -1,0 +1,57 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-13",
+ "gerado": "2026-12-17T14:29:18",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.07,
+   "revisao": "pendente",
+   "titulo": "Por que caminhão vazio anda com rodas no ar?",
+   "legenda": "Por que caminhão vazio anda com rodas no ar? 🚛 Não é carreta quebrada: é pedágio. Você sabia dessa? Comenta 👇",
+   "legenda_tiktok": "Por que caminhão vazio anda com rodas no ar? 🚛 Não é carreta quebrada: é pedágio. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #caminhao #brasil",
+   "legenda_instagram": "Por que caminhão vazio anda com rodas no ar? 🚛 Não é carreta quebrada: é pedágio. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #caminhao #brasil",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-13/COIOTE-LOTE-13-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.9,
+   "revisao": "pendente",
+   "titulo": "A rinoceronte que teve mais votos que qualquer vereador de São Paulo",
+   "legenda": "Uma rinoceronte teve mais votos que qualquer vereador de São Paulo 🦏 Que bicho você botava na cédula? Comenta aí 👇",
+   "legenda_tiktok": "Uma rinoceronte teve mais votos que qualquer vereador de São Paulo 🦏 Que bicho você botava na cédula? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #brasil #historia",
+   "legenda_instagram": "Uma rinoceronte teve mais votos que qualquer vereador de São Paulo 🦏 Que bicho você botava na cédula? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #brasil #historia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-13/COIOTE-LOTE-13-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}
