@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-01",
+ "gerado": "2026-12-09T20:05:53",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 160.17,
+   "revisao": "aprovado",
+   "titulo": "Se seu periquito mancar, não use poleiro de lixa",
+   "legenda": "Como cuidar de periquito, um conserto de cada vez: da gaiola redonda ao poleiro certo. E o seu periquito, mora sozinho ou já tem um bando?",
+   "legenda_tiktok": "Como cuidar de periquito, um conserto de cada vez: da gaiola redonda ao poleiro certo. E o seu periquito, mora sozinho ou já tem um bando?\n\n#curiosidades #animacao #comocuidar #periquito",
+   "legenda_instagram": "Como cuidar de periquito, um conserto de cada vez: da gaiola redonda ao poleiro certo. E o seu periquito, mora sozinho ou já tem um bando?\n\n#curiosidades #animacao #comocuidar #periquito",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-01/GATOTOM-LOTE-01-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 1
+  }
+ ]
+}

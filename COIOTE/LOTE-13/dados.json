@@ -1,0 +1,151 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-13",
+ "gerado": "2026-12-18T12:05:31",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.07,
+   "revisao": "aprovado",
+   "titulo": "Por que caminhão vazio anda com rodas no ar?",
+   "legenda": "Por que caminhão vazio anda com rodas no ar? 🚛 Não é carreta quebrada: é pedágio. Você sabia dessa? Comenta 👇",
+   "legenda_tiktok": "Por que caminhão vazio anda com rodas no ar? 🚛 Não é carreta quebrada: é pedágio. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #caminhao #brasil",
+   "legenda_instagram": "Por que caminhão vazio anda com rodas no ar? 🚛 Não é carreta quebrada: é pedágio. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #caminhao #brasil",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 39,
+   "removido": "2026-12-17"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.77,
+   "revisao": "aprovado",
+   "titulo": "Por que o Brasil não entregou o fugitivo que a Scotland Yard prendeu no Rio?",
+   "legenda": "A Scotland Yard achou o fugitivo de sunga em Copacabana e voltou pra casa sem ele ✈️ O Brasil devia ter entregado? Comenta de que lado você tá 👇",
+   "legenda_tiktok": "A Scotland Yard achou o fugitivo de sunga em Copacabana e voltou pra casa sem ele ✈️ O Brasil devia ter entregado? Comenta de que lado você tá 👇\n\n#curiosidades #historias #vocesabia #brasil #historia",
+   "legenda_instagram": "A Scotland Yard achou o fugitivo de sunga em Copacabana e voltou pra casa sem ele ✈️ O Brasil devia ter entregado? Comenta de que lado você tá 👇\n\n#curiosidades #historias #vocesabia #brasil #historia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-13/COIOTE-LOTE-13-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 41
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.4,
+   "revisao": "aprovado",
+   "titulo": "Por que a tomada brasileira de três furinhos quase não existe lá fora?",
+   "legenda": "Seu carregador não entra na tomada? 🔌 O desenho da nossa tomada de três furinhos era pra ser o do mundo inteiro, e quase ninguém adotou. Quantos adaptadores tem na sua casa? Comenta o número 👇",
+   "legenda_tiktok": "Seu carregador não entra na tomada? 🔌 O desenho da nossa tomada de três furinhos era pra ser o do mundo inteiro, e quase ninguém adotou. Quantos adaptadores tem na sua casa? Comenta o número 👇\n\n#curiosidades #historias #vocesabia #brasil #tomada",
+   "legenda_instagram": "Seu carregador não entra na tomada? 🔌 O desenho da nossa tomada de três furinhos era pra ser o do mundo inteiro, e quase ninguém adotou. Quantos adaptadores tem na sua casa? Comenta o número 👇\n\n#curiosidades #historias #vocesabia #brasil #tomada",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-13/COIOTE-LOTE-13-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 42
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.9,
+   "revisao": "aprovado",
+   "titulo": "A rinoceronte que teve mais votos que qualquer vereador de São Paulo",
+   "legenda": "Uma rinoceronte teve mais votos que qualquer vereador de São Paulo 🦏 Que bicho você botava na cédula? Comenta aí 👇",
+   "legenda_tiktok": "Uma rinoceronte teve mais votos que qualquer vereador de São Paulo 🦏 Que bicho você botava na cédula? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #brasil #historia",
+   "legenda_instagram": "Uma rinoceronte teve mais votos que qualquer vereador de São Paulo 🦏 Que bicho você botava na cédula? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #brasil #historia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 40,
+   "removido": "2026-12-18"
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.23,
+   "revisao": "aprovado",
+   "titulo": "Por que a água do filtro de barro sai fresca?",
+   "legenda": "A avó escondeu o purificador novo e desafiou o neto: filtro de barro contra purificador, com termômetro 🌡️ Na sua casa ainda tem filtro de barro? Conta aí 👇",
+   "legenda_tiktok": "A avó escondeu o purificador novo e desafiou o neto: filtro de barro contra purificador, com termômetro 🌡️ Na sua casa ainda tem filtro de barro? Conta aí 👇\n\n#curiosidades #historias #vocesabia #ciencia #brasil",
+   "legenda_instagram": "A avó escondeu o purificador novo e desafiou o neto: filtro de barro contra purificador, com termômetro 🌡️ Na sua casa ainda tem filtro de barro? Conta aí 👇\n\n#curiosidades #historias #vocesabia #ciencia #brasil",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V05-v1.mp4",
+   "capa": "previa/V05-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-13/COIOTE-LOTE-13-V05-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 43
+  },
+  {
+   "id": "V06",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.23,
+   "revisao": "aprovado",
+   "titulo": "Carro, moto, ônibus ou bicicleta: quem chega primeiro no pico de São Paulo?",
+   "legenda": "Carro, moto, ônibus e bicicleta saem juntos no pico de São Paulo 🏁 Em quem você apostava? Comenta aí 👇",
+   "legenda_tiktok": "Carro, moto, ônibus e bicicleta saem juntos no pico de São Paulo 🏁 Em quem você apostava? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #saopaulo #transito",
+   "legenda_instagram": "Carro, moto, ônibus e bicicleta saem juntos no pico de São Paulo 🏁 Em quem você apostava? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #saopaulo #transito",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V06-v1.mp4",
+   "capa": "previa/V06-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-13/COIOTE-LOTE-13-V06-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 44
+  }
+ ]
+}
