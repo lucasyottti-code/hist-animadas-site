@@ -1,0 +1,166 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-33",
+ "gerado": "2026-12-15T15:19:38",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 81.09,
+   "revisao": "aprovado",
+   "titulo": "E se um cervo começasse a comer carne?",
+   "legenda": "E se um cervo começasse a comer carne? 🦌 Ele já rói osso, e no fim dessa conta nasce um monstro de lenda. Você conhecia o Wendigo? Comenta aí 👇",
+   "legenda_tiktok": "E se um cervo começasse a comer carne? 🦌 Ele já rói osso, e no fim dessa conta nasce um monstro de lenda. Você conhecia o Wendigo? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
+   "legenda_instagram": "E se um cervo começasse a comer carne? 🦌 Ele já rói osso, e no fim dessa conta nasce um monstro de lenda. Você conhecia o Wendigo? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-33/DESCUBRA-LOTE-33-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 130,
+   "previa_saiu": "2026-12-16"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 94.5,
+   "revisao": "aprovado",
+   "titulo": "E se uma pantera vivesse debaixo d'água?",
+   "legenda": "E se uma pantera vivesse debaixo d'água? 🐆 Pé de pato, rabo de ariranha, chifre e espinho: no fim ela vira uma lenda dos Grandes Lagos. Você conhecia o Mishipeshu? Comenta aí 👇",
+   "legenda_tiktok": "E se uma pantera vivesse debaixo d'água? 🐆 Pé de pato, rabo de ariranha, chifre e espinho: no fim ela vira uma lenda dos Grandes Lagos. Você conhecia o Mishipeshu? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
+   "legenda_instagram": "E se uma pantera vivesse debaixo d'água? 🐆 Pé de pato, rabo de ariranha, chifre e espinho: no fim ela vira uma lenda dos Grandes Lagos. Você conhecia o Mishipeshu? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-33/DESCUBRA-LOTE-33-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 131,
+   "previa_saiu": "2026-12-16"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 93.43,
+   "revisao": "aprovado",
+   "titulo": "Por que todo berçário de leviatã precisa dessa beirada?",
+   "legenda": "Por que todo berçário de leviatã precisa dessa beirada? 🐉 Sem ela, a mãe de quarenta toneladas esmaga um filhote dormindo. Você criaria um leviatã? Comenta aí 👇",
+   "legenda_tiktok": "Por que todo berçário de leviatã precisa dessa beirada? 🐉 Sem ela, a mãe de quarenta toneladas esmaga um filhote dormindo. Você criaria um leviatã? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #bichos",
+   "legenda_instagram": "Por que todo berçário de leviatã precisa dessa beirada? 🐉 Sem ela, a mãe de quarenta toneladas esmaga um filhote dormindo. Você criaria um leviatã? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #bichos",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-33/DESCUBRA-LOTE-33-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 132,
+   "previa_saiu": "2026-12-18"
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 91.55,
+   "revisao": "aprovado",
+   "titulo": "E se você desse um chifre pra um cavalo?",
+   "legenda": "E se você desse um chifre pra um cavalo? 🐴 Ele não ia conseguir nem comer. Qual conserto você achou mais maluco? Comenta aí 👇",
+   "legenda_tiktok": "E se você desse um chifre pra um cavalo? 🐴 Ele não ia conseguir nem comer. Qual conserto você achou mais maluco? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #unicornio",
+   "legenda_instagram": "E se você desse um chifre pra um cavalo? 🐴 Ele não ia conseguir nem comer. Qual conserto você achou mais maluco? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #unicornio",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-33/DESCUBRA-LOTE-33-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 133,
+   "previa_saiu": "2026-12-16"
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 77.73,
+   "revisao": "aprovado",
+   "titulo": "O que um crocodilo faz quando ouve um bebê chorando?",
+   "legenda": "O que um crocodilo faz quando ouve um bebê chorando? 🐊 Cientistas testaram num lago cheio deles. Pra você, ele foi lá pra comer ou pra cuidar? Comenta aí 👇",
+   "legenda_tiktok": "O que um crocodilo faz quando ouve um bebê chorando? 🐊 Cientistas testaram num lago cheio deles. Pra você, ele foi lá pra comer ou pra cuidar? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "legenda_instagram": "O que um crocodilo faz quando ouve um bebê chorando? 🐊 Cientistas testaram num lago cheio deles. Pra você, ele foi lá pra comer ou pra cuidar? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-33/DESCUBRA-LOTE-33-V05-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 134,
+   "previa_saiu": "2026-12-18"
+  },
+  {
+   "id": "V06",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 102.03,
+   "revisao": "aprovado",
+   "titulo": "Por que a mãe tiranossauro não consegue fechar a boca?",
+   "legenda": "Por que a mãe tiranossauro não consegue fechar a boca? 🦖 Quem conta é o filhote, e o final é real. Você fugia ou corria pra ela? Comenta aí 👇",
+   "legenda_tiktok": "Por que a mãe tiranossauro não consegue fechar a boca? 🦖 Quem conta é o filhote, e o final é real. Você fugia ou corria pra ela? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #dinossauros",
+   "legenda_instagram": "Por que a mãe tiranossauro não consegue fechar a boca? 🦖 Quem conta é o filhote, e o final é real. Você fugia ou corria pra ela? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #dinossauros",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V06-v1.mp4",
+   "capa": "previa/V06-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-33/DESCUBRA-LOTE-33-V06-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 135
+  }
+ ]
+}
