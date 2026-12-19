@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-35",
+ "gerado": "2026-12-18T23:32:24",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 94.25,
+   "revisao": "aprovado",
+   "titulo": "E se você colocasse um dragão no oceano?",
+   "legenda": "E se você colocasse um dragão no oceano? 🐉 Ele não ia nem cuspir fogo. Você adivinhou o final antes da última frase? Comenta aí 👇",
+   "legenda_tiktok": "E se você colocasse um dragão no oceano? 🐉 Ele não ia nem cuspir fogo. Você adivinhou o final antes da última frase? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dragao #oceano",
+   "legenda_instagram": "E se você colocasse um dragão no oceano? 🐉 Ele não ia nem cuspir fogo. Você adivinhou o final antes da última frase? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dragao #oceano",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-35/DESCUBRA-LOTE-35-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 137
+  }
+ ]
+}
