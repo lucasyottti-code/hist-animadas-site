@@ -1,0 +1,37 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-34",
+ "gerado": "2026-12-18T17:22:12",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.6,
+   "revisao": "aprovado",
+   "titulo": "Dá pra saber se a coral é verdadeira só de olhar?",
+   "legenda": "Dá pra saber se a coral é verdadeira só de olhar? 🐍 Cada teste que te ensinaram tem um furo, e o que funciona ninguém faz. Qual jeito te ensinaram em casa? Conta aí 👇",
+   "legenda_tiktok": "Dá pra saber se a coral é verdadeira só de olhar? 🐍 Cada teste que te ensinaram tem um furo, e o que funciona ninguém faz. Qual jeito te ensinaram em casa? Conta aí 👇\n\n#curiosidades #natureza #vocesabia #bichos #brasil",
+   "legenda_instagram": "Dá pra saber se a coral é verdadeira só de olhar? 🐍 Cada teste que te ensinaram tem um furo, e o que funciona ninguém faz. Qual jeito te ensinaram em casa? Conta aí 👇\n\n#curiosidades #natureza #vocesabia #bichos #brasil",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-34/DESCUBRA-LOTE-34-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 136,
+   "previa_saiu": "2026-12-18"
+  }
+ ]
+}
