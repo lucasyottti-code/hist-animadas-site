@@ -24,13 +24,15 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V01-v1.mp4",
-   "capa": "previa/V01-v1.jpg",
-   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-10/GATOTOM-LOTE-10-V01-v1.mp4",
+   "previa": null,
+   "capa": null,
+   "download": null,
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": null,
+   "removido": "2026-12-21",
+   "excluido": true
   },
   {
    "id": "V02",
@@ -49,13 +51,15 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V02-v1.mp4",
-   "capa": "previa/V02-v1.jpg",
-   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-10/GATOTOM-LOTE-10-V02-v1.mp4",
+   "previa": null,
+   "capa": null,
+   "download": null,
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": null,
+   "removido": "2026-12-21",
+   "excluido": true
   },
   {
    "id": "V03",
@@ -74,13 +78,15 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V03-v1.mp4",
-   "capa": "previa/V03-v1.jpg",
-   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-10/GATOTOM-LOTE-10-V03-v1.mp4",
+   "previa": null,
+   "capa": null,
+   "download": null,
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": null,
+   "removido": "2026-12-21",
+   "excluido": true
   },
   {
    "id": "V04",
@@ -99,13 +105,15 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V04-v1.mp4",
-   "capa": "previa/V04-v1.jpg",
-   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-10/GATOTOM-LOTE-10-V04-v1.mp4",
+   "previa": null,
+   "capa": null,
+   "download": null,
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": null,
+   "removido": "2026-12-21",
+   "excluido": true
   },
   {
    "id": "V05",
@@ -124,13 +132,15 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V05-v1.mp4",
-   "capa": "previa/V05-v1.jpg",
-   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-10/GATOTOM-LOTE-10-V05-v1.mp4",
+   "previa": null,
+   "capa": null,
+   "download": null,
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": null,
+   "removido": "2026-12-21",
+   "excluido": true
   }
  ]
 }
