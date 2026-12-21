@@ -1,0 +1,126 @@
+{
+ "canal": {
+  "id": "OFFICE",
+  "nome": "Office Clips",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-14",
+ "gerado": "2026-12-21T10:11:04",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 86.1,
+   "revisao": "aprovado",
+   "titulo": "Por que XINGAR é crime no Japão",
+   "legenda": "No Japão, você chama um desconhecido de idiota na internet e, dias depois, a polícia manda uma carta. Um ano de cadeia ou trezentos mil ienes por um comentário. Você apagava e torcia, ou ia explicar na delegacia?",
+   "legenda_tiktok": "No Japão, você chama um desconhecido de idiota na internet e, dias depois, a polícia manda uma carta. Um ano de cadeia ou trezentos mil ienes por um comentário. Você apagava e torcia, ou ia explicar na delegacia?\n\n#curiosidades #esevoce #historia #japao #internet",
+   "legenda_instagram": "No Japão, você chama um desconhecido de idiota na internet e, dias depois, a polícia manda uma carta. Um ano de cadeia ou trezentos mil ienes por um comentário. Você apagava e torcia, ou ia explicar na delegacia?\n\n#curiosidades #esevoce #historia #japao #internet",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-14/OFFICE-LOTE-14-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 46
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 91.62,
+   "revisao": "aprovado",
+   "titulo": "E se você tentasse FUGIR da Coreia do Norte?",
+   "legenda": "Fugir da Coreia do Norte: a Coreia do Sul tá logo do lado, mas três caminhos caem um atrás do outro, e o que dá certo tem milhares de quilômetros. Qual você tentava primeiro?",
+   "legenda_tiktok": "Fugir da Coreia do Norte: a Coreia do Sul tá logo do lado, mas três caminhos caem um atrás do outro, e o que dá certo tem milhares de quilômetros. Qual você tentava primeiro?\n\n#curiosidades #esevoce #historia #coreiadonorte #fuga",
+   "legenda_instagram": "Fugir da Coreia do Norte: a Coreia do Sul tá logo do lado, mas três caminhos caem um atrás do outro, e o que dá certo tem milhares de quilômetros. Qual você tentava primeiro?\n\n#curiosidades #esevoce #historia #coreiadonorte #fuga",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-14/OFFICE-LOTE-14-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 47
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 90.97,
+   "revisao": "aprovado",
+   "titulo": "O piso que SALVOU um xogum",
+   "legenda": "No Japão dos xoguns, um carpinteiro fez um piso que canta feito passarinho a cada passo. A corte riu dele até a noite em que o piso cantou às três da manhã. Você dormia de novo ou ia ver sozinho?",
+   "legenda_tiktok": "No Japão dos xoguns, um carpinteiro fez um piso que canta feito passarinho a cada passo. A corte riu dele até a noite em que o piso cantou às três da manhã. Você dormia de novo ou ia ver sozinho?\n\n#curiosidades #esevoce #historia #japao #xogum",
+   "legenda_instagram": "No Japão dos xoguns, um carpinteiro fez um piso que canta feito passarinho a cada passo. A corte riu dele até a noite em que o piso cantou às três da manhã. Você dormia de novo ou ia ver sozinho?\n\n#curiosidades #esevoce #historia #japao #xogum",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-14/OFFICE-LOTE-14-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 48
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 109.42,
+   "revisao": "aprovado",
+   "titulo": "Por que a Coreia do Norte dá medalha de HERÓI pra máquina",
+   "legenda": "Na Coreia do Norte, o torno ganha a medalha de herói e o operário bate palma. Depois um martelo, uma árvore e um caminhão. No seu trabalho, qual máquina merecia medalha?",
+   "legenda_tiktok": "Na Coreia do Norte, o torno ganha a medalha de herói e o operário bate palma. Depois um martelo, uma árvore e um caminhão. No seu trabalho, qual máquina merecia medalha?\n\n#curiosidades #esevoce #historia #coreiadonorte #medalha",
+   "legenda_instagram": "Na Coreia do Norte, o torno ganha a medalha de herói e o operário bate palma. Depois um martelo, uma árvore e um caminhão. No seu trabalho, qual máquina merecia medalha?\n\n#curiosidades #esevoce #historia #coreiadonorte #medalha",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-14/OFFICE-LOTE-14-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 49
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 103.17,
+   "revisao": "aprovado",
+   "titulo": "Como a novela PROIBIDA entra na Coreia do Norte costurada na roupa",
+   "legenda": "Na Coreia do Norte, a novela chega num cartão do tamanho de uma unha, costurado na roupa ou dentro de um livro. Você assistia com a mão em cima do cartão a noite inteira?",
+   "legenda_tiktok": "Na Coreia do Norte, a novela chega num cartão do tamanho de uma unha, costurado na roupa ou dentro de um livro. Você assistia com a mão em cima do cartão a noite inteira?\n\n#curiosidades #esevoce #historia #coreiadonorte #novela",
+   "legenda_instagram": "Na Coreia do Norte, a novela chega num cartão do tamanho de uma unha, costurado na roupa ou dentro de um livro. Você assistia com a mão em cima do cartão a noite inteira?\n\n#curiosidades #esevoce #historia #coreiadonorte #novela",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V05-v1.mp4",
+   "capa": "previa/V05-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/OFFICE-LOTE-14/OFFICE-LOTE-14-V05-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 50
+  }
+ ]
+}

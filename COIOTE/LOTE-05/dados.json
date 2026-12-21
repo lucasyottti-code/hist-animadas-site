@@ -1,0 +1,35 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-05",
+ "gerado": "2026-11-30T18:44:04",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.2,
+   "revisao": "aprovado",
+   "titulo": "Como o triceratops sobrevivia a um T-Rex?",
+   "legenda": "Como o triceratops sobrevivia a um T-Rex? 🦖 Peça por peça: o escudo, os chifres, a cabeça do tamanho de uma porta. E você: encarava ou saía correndo? Comenta 👇",
+   "legenda_tiktok": "Como o triceratops sobrevivia a um T-Rex? 🦖 Peça por peça: o escudo, os chifres, a cabeça do tamanho de uma porta. E você: encarava ou saía correndo? Comenta 👇\n\n#curiosidades #historias #vocesabia #dinossauros #ciencia",
+   "legenda_instagram": "Como o triceratops sobrevivia a um T-Rex? 🦖 Peça por peça: o escudo, os chifres, a cabeça do tamanho de uma porta. E você: encarava ou saía correndo? Comenta 👇\n\n#curiosidades #historias #vocesabia #dinossauros #ciencia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 10,
+   "removido": "2026-11-30"
+  }
+ ]
+}
