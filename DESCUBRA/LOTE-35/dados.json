@@ -128,13 +128,14 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V05-v1.mp4",
-   "capa": "previa/V05-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-35/DESCUBRA-LOTE-35-V05-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": 141
+   "numero": 141,
+   "previa_saiu": "2026-12-22"
   },
   {
    "id": "V06",
