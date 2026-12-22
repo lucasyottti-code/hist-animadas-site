@@ -1301,20 +1301,20 @@
   "formato": "curtos"
  },
  {
-  "canal": "ESTRANHOS",
-  "nome": "Por Quê, Mané?",
-  "lote": "LOTE-13",
-  "gerado": "2026-12-22T02:17:50",
-  "videos": 3,
-  "postados": 0,
-  "formato": "curtos"
- },
- {
   "canal": "COIOTE",
   "nome": "Coiote Clip",
   "lote": "LOTE-14",
   "gerado": "2026-12-22T10:03:58",
   "videos": 4,
+  "postados": 0,
+  "formato": "curtos"
+ },
+ {
+  "canal": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "lote": "LOTE-13",
+  "gerado": "2026-12-22T11:41:10",
+  "videos": 3,
   "postados": 0,
   "formato": "curtos"
  }

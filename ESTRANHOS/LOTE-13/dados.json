@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-13",
- "gerado": "2026-12-22T02:17:50",
+ "gerado": "2026-12-22T11:41:10",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 73.9,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "10 coisas estranhas que você não sabia sobre o Jackie Chan",
    "legenda": "10 coisas estranhas que você não sabia sobre o Jackie Chan 🥋 as duas ou três horas de sono, os dois pandas de pelúcia que ele leva até pro Oscar e o buraco no crânio que ficou de uma queda de árvore. Repetir a mesma cena quase 2.900 vezes: perfeccionismo ou maluquice?",
    "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Jackie Chan 🥋 as duas ou três horas de sono, os dois pandas de pelúcia que ele leva até pro Oscar e o buraco no crânio que ficou de uma queda de árvore. Repetir a mesma cena quase 2.900 vezes: perfeccionismo ou maluquice?\n\n#famosos #coisasestranhas #jackiechan #cinema #kungfu",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 33
   },
   {
    "id": "V02",
@@ -37,7 +37,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 74.97,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "10 coisas estranhas que você não sabia sobre a Xuxa",
    "legenda": "10 coisas estranhas que você não sabia sobre a Xuxa 🥶 o quarto a nove graus, os morcegos do jardim e o duende que ela jura que viu. Você acredita no duende ou não?",
    "legenda_tiktok": "10 coisas estranhas que você não sabia sobre a Xuxa 🥶 o quarto a nove graus, os morcegos do jardim e o duende que ela jura que viu. Você acredita no duende ou não?\n\n#famosos #coisasestranhas #xuxa #tv #nostalgia",
@@ -51,7 +51,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 34
   },
   {
    "id": "V03",
@@ -60,7 +60,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 73.5,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "10 coisas estranhas que você não sabia sobre o Neymar",
    "legenda": "10 coisas estranhas que você não sabia sobre o Neymar ⚽ o Batmóvel que não pode andar na rua, o sósia que chegou ao gramado da Copa e o nome que quase foi outro. Neymar ou Mateus: qual combina mais com ele?",
    "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Neymar ⚽ o Batmóvel que não pode andar na rua, o sósia que chegou ao gramado da Copa e o nome que quase foi outro. Neymar ou Mateus: qual combina mais com ele?\n\n#famosos #coisasestranhas #neymar #futebol",
@@ -74,7 +74,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 35
   }
  ]
 }
