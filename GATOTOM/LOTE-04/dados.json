@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-04",
+ "gerado": "2026-12-14T11:39:29",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v2",
+   "duracao": 104.6,
+   "revisao": "aprovado",
+   "titulo": "O termômetro da churrasqueira de tambor é uma mola",
+   "legenda": "Churrasqueira de tambor, peça por peça: por que ela tem tampa, respiro, grelha e termômetro. Qual dessas peças falta na churrasqueira da sua casa?",
+   "legenda_tiktok": "Churrasqueira de tambor, peça por peça: por que ela tem tampa, respiro, grelha e termômetro. Qual dessas peças falta na churrasqueira da sua casa?\n\n#curiosidades #animacao #comocuidar #churrasco #comofunciona",
+   "legenda_instagram": "Churrasqueira de tambor, peça por peça: por que ela tem tampa, respiro, grelha e termômetro. Qual dessas peças falta na churrasqueira da sua casa?\n\n#curiosidades #animacao #comocuidar #churrasco #comofunciona",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v2.mp4",
+   "capa": "previa/V01-v2.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-04/GATOTOM-LOTE-04-V01-v2.mp4",
+   "v": {
+    "video": "v2"
+   },
+   "numero": 4
+  }
+ ]
+}

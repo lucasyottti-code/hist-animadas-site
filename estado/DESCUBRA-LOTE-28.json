@@ -1,0 +1,47 @@
+{
+ "videos": {
+  "V01": {
+   "postado": {
+    "facebook": "2026-12-03",
+    "instagram": "2026-12-03",
+    "tiktok": "2026-12-03"
+   }
+  },
+  "V02": {
+   "postado": {
+    "facebook": "2026-12-03",
+    "instagram": "2026-12-03",
+    "tiktok": "2026-12-03"
+   }
+  },
+  "V03": {
+   "postado": {
+    "facebook": "2026-12-03",
+    "instagram": "2026-12-03",
+    "tiktok": "2026-12-04"
+   }
+  },
+  "V04": {
+   "postado": {
+    "facebook": "2026-12-04",
+    "instagram": "2026-12-04",
+    "tiktok": "2026-12-05"
+   }
+  },
+  "V05": {
+   "postado": {
+    "facebook": "2026-12-04",
+    "instagram": "2026-12-04",
+    "tiktok": "2026-12-05"
+   }
+  },
+  "V06": {
+   "postado": {
+    "facebook": "2026-12-04",
+    "instagram": "2026-12-04",
+    "tiktok": "2026-12-06"
+   }
+  }
+ },
+ "atualizado": "2026-12-06T22:18:13.601216+00:00"
+}
