@@ -1,0 +1,80 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-13",
+ "gerado": "2026-12-22T02:17:50",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.9,
+   "revisao": "pendente",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Jackie Chan",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Jackie Chan 🥋 as duas ou três horas de sono, os dois pandas de pelúcia que ele leva até pro Oscar e o buraco no crânio que ficou de uma queda de árvore. Repetir a mesma cena quase 2.900 vezes: perfeccionismo ou maluquice?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Jackie Chan 🥋 as duas ou três horas de sono, os dois pandas de pelúcia que ele leva até pro Oscar e o buraco no crânio que ficou de uma queda de árvore. Repetir a mesma cena quase 2.900 vezes: perfeccionismo ou maluquice?\n\n#famosos #coisasestranhas #jackiechan #cinema #kungfu",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Jackie Chan 🥋 as duas ou três horas de sono, os dois pandas de pelúcia que ele leva até pro Oscar e o buraco no crânio que ficou de uma queda de árvore. Repetir a mesma cena quase 2.900 vezes: perfeccionismo ou maluquice?\n\n#famosos #coisasestranhas #jackiechan #cinema #kungfu",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-13/ESTRANHOS-LOTE-13-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.97,
+   "revisao": "pendente",
+   "titulo": "10 coisas estranhas que você não sabia sobre a Xuxa",
+   "legenda": "10 coisas estranhas que você não sabia sobre a Xuxa 🥶 o quarto a nove graus, os morcegos do jardim e o duende que ela jura que viu. Você acredita no duende ou não?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre a Xuxa 🥶 o quarto a nove graus, os morcegos do jardim e o duende que ela jura que viu. Você acredita no duende ou não?\n\n#famosos #coisasestranhas #xuxa #tv #nostalgia",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre a Xuxa 🥶 o quarto a nove graus, os morcegos do jardim e o duende que ela jura que viu. Você acredita no duende ou não?\n\n#famosos #coisasestranhas #xuxa #tv #nostalgia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-13/ESTRANHOS-LOTE-13-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.5,
+   "revisao": "pendente",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Neymar",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Neymar ⚽ o Batmóvel que não pode andar na rua, o sósia que chegou ao gramado da Copa e o nome que quase foi outro. Neymar ou Mateus: qual combina mais com ele?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Neymar ⚽ o Batmóvel que não pode andar na rua, o sósia que chegou ao gramado da Copa e o nome que quase foi outro. Neymar ou Mateus: qual combina mais com ele?\n\n#famosos #coisasestranhas #neymar #futebol",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Neymar ⚽ o Batmóvel que não pode andar na rua, o sósia que chegou ao gramado da Copa e o nome que quase foi outro. Neymar ou Mateus: qual combina mais com ele?\n\n#famosos #coisasestranhas #neymar #futebol",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-13/ESTRANHOS-LOTE-13-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-11",
+ "gerado": "2026-12-21T20:09:36",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v2",
+   "duracao": 117.3,
+   "revisao": "pendente",
+   "titulo": "Nunca deixe o seu tigre sem uma praia",
+   "legenda": "Tigre de estimação, conserto por conserto: do cesto à praia no quintal, porque tigre ama água. E o seu bicho, gosta de banho ou foge dele? (É ficção: tigre não é bicho de casa, e criar um em casa é proibido aqui.)",
+   "legenda_tiktok": "Tigre de estimação, conserto por conserto: do cesto à praia no quintal, porque tigre ama água. E o seu bicho, gosta de banho ou foge dele? (É ficção: tigre não é bicho de casa, e criar um em casa é proibido aqui.)\n\n#curiosidades #animacao #comocuidar #tigre #animais",
+   "legenda_instagram": "Tigre de estimação, conserto por conserto: do cesto à praia no quintal, porque tigre ama água. E o seu bicho, gosta de banho ou foge dele? (É ficção: tigre não é bicho de casa, e criar um em casa é proibido aqui.)\n\n#curiosidades #animacao #comocuidar #tigre #animais",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v2.mp4",
+   "capa": "previa/V01-v2.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-11/GATOTOM-LOTE-11-V01-v2.mp4",
+   "v": {
+    "video": "v2"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 97.0,
+   "revisao": "aprovado",
+   "titulo": "Nunca tire o controle da TV do seu vô de estimação",
+   "legenda": "Como cuidar de um vô de estimação, um conserto de cada vez: da poltrona ao controle da TV. E o seu vô, também avisa que tava assistindo quando você desliga a TV?\nFontes: sono e despertar mais cedo com a idade: Tua Saúde (2026) e Folha de Pernambuco (entrevista com geriatra).\nTelevisão entre idosos: Acosta, Rodrigues e Pastorio, Estudos Interdisciplinares sobre o Envelhecimento (UFRGS, 2012). Dominó de praça: coluna do Brasil de Fato (2020).",
+   "legenda_tiktok": "Como cuidar de um vô de estimação, um conserto de cada vez: da poltrona ao controle da TV. E o seu vô, também avisa que tava assistindo quando você desliga a TV?\nFontes: sono e despertar mais cedo com a idade: Tua Saúde (2026) e Folha de Pernambuco (entrevista com geriatra).\nTelevisão entre idosos: Acosta, Rodrigues e Pastorio, Estudos Interdisciplinares sobre o Envelhecimento (UFRGS, 2012). Dominó de praça: coluna do Brasil de Fato (2020).\n\n#curiosidades #animacao #comocuidar #vo #humanodeestimacao",
+   "legenda_instagram": "Como cuidar de um vô de estimação, um conserto de cada vez: da poltrona ao controle da TV. E o seu vô, também avisa que tava assistindo quando você desliga a TV?\nFontes: sono e despertar mais cedo com a idade: Tua Saúde (2026) e Folha de Pernambuco (entrevista com geriatra).\nTelevisão entre idosos: Acosta, Rodrigues e Pastorio, Estudos Interdisciplinares sobre o Envelhecimento (UFRGS, 2012). Dominó de praça: coluna do Brasil de Fato (2020).\n\n#curiosidades #animacao #comocuidar #vo #humanodeestimacao",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-11/GATOTOM-LOTE-11-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 16
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v2",
+   "duracao": 117.92,
+   "revisao": "pendente",
+   "titulo": "O elevador não cai nem se o cabo arrebentar",
+   "legenda": "Como funciona um elevador por dentro, peça por peça: contrapeso, vários cabos, freio de segurança, limitador, trava de porta, amortecedor e alarme. E você, também prende a respiração quando ele dá um tranco?\nFontes: limitador, freio de segurança, para-choques e mínimo de três cabos: artigo técnico da revista Obras Civis, da Marinha do Brasil. Contrapeso e trava de porta: TK Elevator e código de segurança de elevadores da Califórnia.\nTeste de 1854 e a mola de carroça: ASME, American Heritage, Scientific American e Guinness World Records. Elevador e escada nos Estados Unidos: Live Science e Gizmodo.",
+   "legenda_tiktok": "Como funciona um elevador por dentro, peça por peça: contrapeso, vários cabos, freio de segurança, limitador, trava de porta, amortecedor e alarme. E você, também prende a respiração quando ele dá um tranco?\nFontes: limitador, freio de segurança, para-choques e mínimo de três cabos: artigo técnico da revista Obras Civis, da Marinha do Brasil. Contrapeso e trava de porta: TK Elevator e código de segurança de elevadores da Califórnia.\nTeste de 1854 e a mola de carroça: ASME, American Heritage, Scientific American e Guinness World Records. Elevador e escada nos Estados Unidos: Live Science e Gizmodo.\n\n#curiosidades #animacao #comocuidar #elevador #comofunciona",
+   "legenda_instagram": "Como funciona um elevador por dentro, peça por peça: contrapeso, vários cabos, freio de segurança, limitador, trava de porta, amortecedor e alarme. E você, também prende a respiração quando ele dá um tranco?\nFontes: limitador, freio de segurança, para-choques e mínimo de três cabos: artigo técnico da revista Obras Civis, da Marinha do Brasil. Contrapeso e trava de porta: TK Elevator e código de segurança de elevadores da Califórnia.\nTeste de 1854 e a mola de carroça: ASME, American Heritage, Scientific American e Guinness World Records. Elevador e escada nos Estados Unidos: Live Science e Gizmodo.\n\n#curiosidades #animacao #comocuidar #elevador #comofunciona",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v2.mp4",
+   "capa": "previa/V03-v2.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-11/GATOTOM-LOTE-11-V03-v2.mp4",
+   "v": {
+    "video": "v2"
+   },
+   "numero": null
+  }
+ ]
+}
