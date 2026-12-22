@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-11",
- "gerado": "2026-12-21T20:09:36",
+ "gerado": "2026-12-22T11:41:51",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v2",
    "duracao": 117.3,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Nunca deixe o seu tigre sem uma praia",
    "legenda": "Tigre de estimação, conserto por conserto: do cesto à praia no quintal, porque tigre ama água. E o seu bicho, gosta de banho ou foge dele? (É ficção: tigre não é bicho de casa, e criar um em casa é proibido aqui.)",
    "legenda_tiktok": "Tigre de estimação, conserto por conserto: do cesto à praia no quintal, porque tigre ama água. E o seu bicho, gosta de banho ou foge dele? (É ficção: tigre não é bicho de casa, e criar um em casa é proibido aqui.)\n\n#curiosidades #animacao #comocuidar #tigre #animais",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v2"
    },
-   "numero": null
+   "numero": 17
   },
   {
    "id": "V02",
@@ -64,7 +64,7 @@
    "de": null,
    "versao": "v2",
    "duracao": 117.92,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O elevador não cai nem se o cabo arrebentar",
    "legenda": "Como funciona um elevador por dentro, peça por peça: contrapeso, vários cabos, freio de segurança, limitador, trava de porta, amortecedor e alarme. E você, também prende a respiração quando ele dá um tranco?\nFontes: limitador, freio de segurança, para-choques e mínimo de três cabos: artigo técnico da revista Obras Civis, da Marinha do Brasil. Contrapeso e trava de porta: TK Elevator e código de segurança de elevadores da Califórnia.\nTeste de 1854 e a mola de carroça: ASME, American Heritage, Scientific American e Guinness World Records. Elevador e escada nos Estados Unidos: Live Science e Gizmodo.",
    "legenda_tiktok": "Como funciona um elevador por dentro, peça por peça: contrapeso, vários cabos, freio de segurança, limitador, trava de porta, amortecedor e alarme. E você, também prende a respiração quando ele dá um tranco?\nFontes: limitador, freio de segurança, para-choques e mínimo de três cabos: artigo técnico da revista Obras Civis, da Marinha do Brasil. Contrapeso e trava de porta: TK Elevator e código de segurança de elevadores da Califórnia.\nTeste de 1854 e a mola de carroça: ASME, American Heritage, Scientific American e Guinness World Records. Elevador e escada nos Estados Unidos: Live Science e Gizmodo.\n\n#curiosidades #animacao #comocuidar #elevador #comofunciona",
@@ -80,7 +80,7 @@
    "v": {
     "video": "v2"
    },
-   "numero": null
+   "numero": 18
   }
  ]
 }
