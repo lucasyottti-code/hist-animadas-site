@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-14",
- "gerado": "2026-12-23T15:19:59",
+ "gerado": "2026-12-23T15:25:38",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v2",
    "duracao": 74.23,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "10 coisas estranhas que você não sabia sobre o Nicolas Cage",
    "legenda": "10 coisas estranhas que você não sabia sobre o Nicolas Cage 🐍 a barata do filme, o corvo que xinga o dono e o túmulo em forma de pirâmide. Qual é a compra mais maluca: o crânio de dinossauro ou a cobra de duas cabeças?",
    "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Nicolas Cage 🐍 a barata do filme, o corvo que xinga o dono e o túmulo em forma de pirâmide. Qual é a compra mais maluca: o crânio de dinossauro ou a cobra de duas cabeças?\n\n#famosos #coisasestranhas #nicolascage #cinema",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v2"
    },
-   "numero": null
+   "numero": 37
   },
   {
    "id": "V02",
@@ -60,7 +60,7 @@
    "de": null,
    "versao": "v2",
    "duracao": 73.63,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "10 coisas estranhas que você não sabia sobre o Zeca Pagodinho",
    "legenda": "10 coisas estranhas que você não sabia sobre o Zeca Pagodinho 🎶 o dente de ouro que saiu voando, os mais de quarenta gatos do sítio e o casamento em que os noivos ficaram do lado de fora. Você ia pro show ou brigava pra entrar na própria festa?",
    "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Zeca Pagodinho 🎶 o dente de ouro que saiu voando, os mais de quarenta gatos do sítio e o casamento em que os noivos ficaram do lado de fora. Você ia pro show ou brigava pra entrar na própria festa?\n\n#famosos #coisasestranhas #zecapagodinho #samba #musica",
@@ -74,7 +74,7 @@
    "v": {
     "video": "v2"
    },
-   "numero": null
+   "numero": 38
   }
  ]
 }
