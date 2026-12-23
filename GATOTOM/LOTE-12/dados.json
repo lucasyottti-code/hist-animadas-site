@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-12",
+ "gerado": "2026-12-23T01:42:55",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 111.37,
+   "revisao": "pendente",
+   "titulo": "Caminhão com roda no ar não está quebrado",
+   "legenda": "Por que tem caminhão com roda que não encosta no chão? Do rodado duplo ao eixo suspenso, conserto por conserto, montando o caminhão do zero. E a sua avó, já pediu um bunker de dois andares?",
+   "legenda_tiktok": "Por que tem caminhão com roda que não encosta no chão? Do rodado duplo ao eixo suspenso, conserto por conserto, montando o caminhão do zero. E a sua avó, já pediu um bunker de dois andares?\n\n#curiosidades #animacao #comocuidar #caminhao #comofunciona",
+   "legenda_instagram": "Por que tem caminhão com roda que não encosta no chão? Do rodado duplo ao eixo suspenso, conserto por conserto, montando o caminhão do zero. E a sua avó, já pediu um bunker de dois andares?\n\n#curiosidades #animacao #comocuidar #caminhao #comofunciona",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-12/GATOTOM-LOTE-12-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}
