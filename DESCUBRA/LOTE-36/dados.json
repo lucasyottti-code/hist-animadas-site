@@ -24,13 +24,14 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V01-v1.mp4",
-   "capa": "previa/V01-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-36/DESCUBRA-LOTE-36-V01-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": 143
+   "numero": 143,
+   "previa_saiu": "2026-12-23"
   },
   {
    "id": "V02",
