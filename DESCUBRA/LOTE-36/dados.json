@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-36",
- "gerado": "2026-12-23T07:24:14",
+ "gerado": "2026-12-23T10:32:58",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 94.8,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se você colocasse um dinossauro num lago?",
    "legenda": "E se você colocasse um dinossauro num lago? 🦖 Ele não ia nem nadar. Você descobriu no que ele vira antes da última frase? Comenta aí 👇",
    "legenda_tiktok": "E se você colocasse um dinossauro num lago? 🦖 Ele não ia nem nadar. Você descobriu no que ele vira antes da última frase? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dinossauro #animais",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 143
   },
   {
    "id": "V02",
@@ -39,7 +39,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 93.1,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se você montasse um cervo que caça gente?",
    "legenda": "E se você montasse um cervo que caça gente? 🦌 Cada conserto cria um defeito novo, e no fim ele fica de pé no meio das árvores. Você adivinhou o nome antes da última frase? Comenta aí 👇",
    "legenda_tiktok": "E se você montasse um cervo que caça gente? 🦌 Cada conserto cria um defeito novo, e no fim ele fica de pé no meio das árvores. Você adivinhou o nome antes da última frase? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
@@ -55,7 +55,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 144
   },
   {
    "id": "V03",
@@ -64,7 +64,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 91.77,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se um touro vivesse no fundo do mar?",
    "legenda": "E se um touro vivesse no fundo do mar? 🐂 Ele nem afunda. Cada conserto cria um problema novo, e no fim você montou um monstro de lenda. Adivinhou qual antes do nome? Comenta aí 👇",
    "legenda_tiktok": "E se um touro vivesse no fundo do mar? 🐂 Ele nem afunda. Cada conserto cria um problema novo, e no fim você montou um monstro de lenda. Adivinhou qual antes do nome? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #oceano #animais",
@@ -80,7 +80,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 145
   },
   {
    "id": "V04",
@@ -89,7 +89,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 91.6,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Uma lagartixa conseguiria virar um espinossauro?",
    "legenda": "Uma lagartixa conseguiria virar um espinossauro? 🦎 A gente soltou uma num rio do tempo dos dinossauros e foi consertando defeito por defeito. E na briga do fim, quem ganhava? Comenta aí 👇",
    "legenda_tiktok": "Uma lagartixa conseguiria virar um espinossauro? 🦎 A gente soltou uma num rio do tempo dos dinossauros e foi consertando defeito por defeito. E na briga do fim, quem ganhava? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #dinossauros #animais",
@@ -105,7 +105,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 146
   },
   {
    "id": "V05",
@@ -114,7 +114,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 90.4,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se você montasse uma mariposa do tamanho de uma pessoa?",
    "legenda": "E se você montasse uma mariposa do tamanho de uma pessoa? 🦋 Ela não ia nem respirar. Você adivinhou o final antes da última frase? Comenta aí 👇",
    "legenda_tiktok": "E se você montasse uma mariposa do tamanho de uma pessoa? 🦋 Ela não ia nem respirar. Você adivinhou o final antes da última frase? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #mariposa #animais",
@@ -130,7 +130,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 147
   },
   {
    "id": "V06",
@@ -139,7 +139,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 85.03,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se você montasse um pássaro com penas de metal?",
    "legenda": "E se você montasse um pássaro com penas de metal? 🦅 Ele não ia nem sair do chão. Você descobriu que bicho era antes do nome aparecer? Comenta aí 👇",
    "legenda_tiktok": "E se você montasse um pássaro com penas de metal? 🦅 Ele não ia nem sair do chão. Você descobriu que bicho era antes do nome aparecer? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #aves #mitologia",
@@ -155,7 +155,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 148
   }
  ]
 }
