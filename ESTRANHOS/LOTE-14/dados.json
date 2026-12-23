@@ -5,16 +5,16 @@
   "formato": "curtos"
  },
  "lote": "LOTE-14",
- "gerado": "2026-12-23T14:44:13",
+ "gerado": "2026-12-23T15:19:59",
  "videos": [
   {
    "id": "V01",
    "tipo": "curto",
    "corte": null,
    "de": null,
-   "versao": "v1",
-   "duracao": 74.22,
-   "revisao": "alterar",
+   "versao": "v2",
+   "duracao": 74.23,
+   "revisao": "pendente",
    "titulo": "10 coisas estranhas que você não sabia sobre o Nicolas Cage",
    "legenda": "10 coisas estranhas que você não sabia sobre o Nicolas Cage 🐍 a barata do filme, o corvo que xinga o dono e o túmulo em forma de pirâmide. Qual é a compra mais maluca: o crânio de dinossauro ou a cobra de duas cabeças?",
    "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Nicolas Cage 🐍 a barata do filme, o corvo que xinga o dono e o túmulo em forma de pirâmide. Qual é a compra mais maluca: o crânio de dinossauro ou a cobra de duas cabeças?\n\n#famosos #coisasestranhas #nicolascage #cinema",
@@ -22,11 +22,11 @@
    "plataformas": [
     "tiktok"
    ],
-   "previa": "previa/V01-v1.mp4",
-   "capa": "previa/V01-v1.jpg",
-   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-14/ESTRANHOS-LOTE-14-V01-v1.mp4",
+   "previa": "previa/V01-v2.mp4",
+   "capa": "previa/V01-v2.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-14/ESTRANHOS-LOTE-14-V01-v2.mp4",
    "v": {
-    "video": "v1"
+    "video": "v2"
    },
    "numero": null
   },
@@ -58,9 +58,9 @@
    "tipo": "curto",
    "corte": null,
    "de": null,
-   "versao": "v1",
+   "versao": "v2",
    "duracao": 73.63,
-   "revisao": "alterar",
+   "revisao": "pendente",
    "titulo": "10 coisas estranhas que você não sabia sobre o Zeca Pagodinho",
    "legenda": "10 coisas estranhas que você não sabia sobre o Zeca Pagodinho 🎶 o dente de ouro que saiu voando, os mais de quarenta gatos do sítio e o casamento em que os noivos ficaram do lado de fora. Você ia pro show ou brigava pra entrar na própria festa?",
    "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Zeca Pagodinho 🎶 o dente de ouro que saiu voando, os mais de quarenta gatos do sítio e o casamento em que os noivos ficaram do lado de fora. Você ia pro show ou brigava pra entrar na própria festa?\n\n#famosos #coisasestranhas #zecapagodinho #samba #musica",
@@ -68,11 +68,11 @@
    "plataformas": [
     "tiktok"
    ],
-   "previa": "previa/V03-v1.mp4",
-   "capa": "previa/V03-v1.jpg",
-   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-14/ESTRANHOS-LOTE-14-V03-v1.mp4",
+   "previa": "previa/V03-v2.mp4",
+   "capa": "previa/V03-v2.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-14/ESTRANHOS-LOTE-14-V03-v2.mp4",
    "v": {
-    "video": "v1"
+    "video": "v2"
    },
    "numero": null
   }
