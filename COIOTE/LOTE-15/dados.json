@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-15",
- "gerado": "2026-12-24T06:15:02",
+ "gerado": "2026-12-24T10:26:37",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 74.0,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como tirar 21 pessoas de um bondinho pendurado num cabo só?",
    "legenda": "Um cabo do bondinho arrebentou e 21 pessoas ficaram dez horas penduradas no ar, no Rio 🚡 Você entrava naquela caixa? Comenta 👇",
    "legenda_tiktok": "Um cabo do bondinho arrebentou e 21 pessoas ficaram dez horas penduradas no ar, no Rio 🚡 Você entrava naquela caixa? Comenta 👇\n\n#curiosidades #historias #vocesabia #brasil #historia",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 49
   },
   {
    "id": "V02",
@@ -37,7 +37,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 73.97,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que a polícia batia sempre na mesma casa?",
    "legenda": "A polícia bateu nessa casa por cinco anos, e o casal nunca fez nada 🚨 Já bateram na sua porta por engano? Conta aí 👇",
    "legenda_tiktok": "A polícia bateu nessa casa por cinco anos, e o casal nunca fez nada 🚨 Já bateram na sua porta por engano? Conta aí 👇\n\n#curiosidades #historias #vocesabia #internet #misterio",
@@ -51,7 +51,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 50
   },
   {
    "id": "V03",
@@ -60,7 +60,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 73.77,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que eles acendiam fogo para serem bombardeados?",
    "legenda": "O trabalho dele era acender fogo pra ser bombardeado 🔥 Você ficava no abrigo ou saía correndo? Comenta aí 👇",
    "legenda_tiktok": "O trabalho dele era acender fogo pra ser bombardeado 🔥 Você ficava no abrigo ou saía correndo? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #historia #segundaguerra",
@@ -74,7 +74,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 51
   },
   {
    "id": "V04",
@@ -83,7 +83,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 74.0,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que correr de um fio caído pode matar?",
    "legenda": "O fio caiu a dois passos de você, e você nem encostou nele ⚡ Por que não dá pra sair dali correndo? Você sabia? Comenta aí 👇",
    "legenda_tiktok": "O fio caiu a dois passos de você, e você nem encostou nele ⚡ Por que não dá pra sair dali correndo? Você sabia? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #seguranca #temporal",
@@ -97,7 +97,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 52
   }
  ]
 }
