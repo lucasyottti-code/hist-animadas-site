@@ -1,0 +1,103 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-15",
+ "gerado": "2026-12-24T06:15:02",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.0,
+   "revisao": "pendente",
+   "titulo": "Como tirar 21 pessoas de um bondinho pendurado num cabo só?",
+   "legenda": "Um cabo do bondinho arrebentou e 21 pessoas ficaram dez horas penduradas no ar, no Rio 🚡 Você entrava naquela caixa? Comenta 👇",
+   "legenda_tiktok": "Um cabo do bondinho arrebentou e 21 pessoas ficaram dez horas penduradas no ar, no Rio 🚡 Você entrava naquela caixa? Comenta 👇\n\n#curiosidades #historias #vocesabia #brasil #historia",
+   "legenda_instagram": "Um cabo do bondinho arrebentou e 21 pessoas ficaram dez horas penduradas no ar, no Rio 🚡 Você entrava naquela caixa? Comenta 👇\n\n#curiosidades #historias #vocesabia #brasil #historia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-15/COIOTE-LOTE-15-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.97,
+   "revisao": "pendente",
+   "titulo": "Por que a polícia batia sempre na mesma casa?",
+   "legenda": "A polícia bateu nessa casa por cinco anos, e o casal nunca fez nada 🚨 Já bateram na sua porta por engano? Conta aí 👇",
+   "legenda_tiktok": "A polícia bateu nessa casa por cinco anos, e o casal nunca fez nada 🚨 Já bateram na sua porta por engano? Conta aí 👇\n\n#curiosidades #historias #vocesabia #internet #misterio",
+   "legenda_instagram": "A polícia bateu nessa casa por cinco anos, e o casal nunca fez nada 🚨 Já bateram na sua porta por engano? Conta aí 👇\n\n#curiosidades #historias #vocesabia #internet #misterio",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-15/COIOTE-LOTE-15-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.77,
+   "revisao": "pendente",
+   "titulo": "Por que eles acendiam fogo para serem bombardeados?",
+   "legenda": "O trabalho dele era acender fogo pra ser bombardeado 🔥 Você ficava no abrigo ou saía correndo? Comenta aí 👇",
+   "legenda_tiktok": "O trabalho dele era acender fogo pra ser bombardeado 🔥 Você ficava no abrigo ou saía correndo? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #historia #segundaguerra",
+   "legenda_instagram": "O trabalho dele era acender fogo pra ser bombardeado 🔥 Você ficava no abrigo ou saía correndo? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #historia #segundaguerra",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-15/COIOTE-LOTE-15-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.0,
+   "revisao": "pendente",
+   "titulo": "Por que correr de um fio caído pode matar?",
+   "legenda": "O fio caiu a dois passos de você, e você nem encostou nele ⚡ Por que não dá pra sair dali correndo? Você sabia? Comenta aí 👇",
+   "legenda_tiktok": "O fio caiu a dois passos de você, e você nem encostou nele ⚡ Por que não dá pra sair dali correndo? Você sabia? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #seguranca #temporal",
+   "legenda_instagram": "O fio caiu a dois passos de você, e você nem encostou nele ⚡ Por que não dá pra sair dali correndo? Você sabia? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #seguranca #temporal",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-15/COIOTE-LOTE-15-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}
