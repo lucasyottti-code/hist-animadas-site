@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-16",
- "gerado": "2026-12-24T14:07:58",
+ "gerado": "2026-12-24T19:19:52",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 83.0,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que ele pintou ferrugem no carro zero na véspera de Natal?",
    "legenda": "Ele pintou ferrugem no carro zero inteiro, na véspera de Natal 🎄 Gênio ou golpista? Comenta aí 👇",
    "legenda_tiktok": "Ele pintou ferrugem no carro zero inteiro, na véspera de Natal 🎄 Gênio ou golpista? Comenta aí 👇\n\n#historias #animacao #natal #papainoel #vizinho",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 53
   },
   {
    "id": "V02",
@@ -37,7 +37,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 95.6,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como uma picape comum vira um caçador de tornado?",
    "legenda": "Cobrir a picape de chapa não basta pra caçar tornado 🌪️ Você entraria num desses na frente de um vento de 400 por hora? Comenta aí 👇",
    "legenda_tiktok": "Cobrir a picape de chapa não basta pra caçar tornado 🌪️ Você entraria num desses na frente de um vento de 400 por hora? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #tornado #carros",
@@ -51,7 +51,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 54
   },
   {
    "id": "V03",
@@ -60,7 +60,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 74.53,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que um ladrão roubou o mesmo caixa eletrônico 17 vezes e sempre devolveu?",
    "legenda": "Ele roubou o mesmo caixa eletrônico 17 vezes e devolveu cheio em todas 🏧 Pra quê? Dá o seu chute antes do fim 👇",
    "legenda_tiktok": "Ele roubou o mesmo caixa eletrônico 17 vezes e devolveu cheio em todas 🏧 Pra quê? Dá o seu chute antes do fim 👇\n\n#historias #animacao #golpe #dinheiro #ladrao",
@@ -74,7 +74,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 55
   },
   {
    "id": "V05",
@@ -83,7 +83,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 71.57,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que o Roberto Carlos joga rosas, e não outra flor?",
    "legenda": "Por que o Roberto Carlos joga rosas, e não outra flor? 🌹 Começou com um cravo que não aguentava o voo. Quem da sua família brigaria por uma? Comenta aí 👇",
    "legenda_tiktok": "Por que o Roberto Carlos joga rosas, e não outra flor? 🌹 Começou com um cravo que não aguentava o voo. Quem da sua família brigaria por uma? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #robertocarlos #musica",
@@ -97,7 +97,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 57
   },
   {
    "id": "V06",
@@ -106,7 +106,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 71.63,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Por que ninguém quer sentar no fundão do ônibus?",
    "legenda": "Por que ninguém quer sentar no fundão do ônibus? 🚌 Na excursão da escola você ia na frente ou atrás? Comenta aí 👇",
    "legenda_tiktok": "Por que ninguém quer sentar no fundão do ônibus? 🚌 Na excursão da escola você ia na frente ou atrás? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #onibus #escola",
@@ -120,7 +120,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 58
   }
  ]
 }
