@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-15",
- "gerado": "2026-12-25T15:27:16",
+ "gerado": "2026-12-25T16:07:11",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 73.5,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "10 coisas estranhas que você não sabia sobre o Roberto Carlos",
    "legenda": "10 coisas estranhas que você não sabia sobre o Roberto Carlos 🌹 a tentativa de consertar uma libélula com durex, o vaso sanitário que vai pro show e os quarenta e cinco minutos esperando uma porta dentro do avião. O especial de fim de ano dele, que existe desde 1974, passou agora no dia 23: aí na sua casa ele é obrigatório ou vocês trocam de canal?",
    "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Roberto Carlos 🌹 a tentativa de consertar uma libélula com durex, o vaso sanitário que vai pro show e os quarenta e cinco minutos esperando uma porta dentro do avião. O especial de fim de ano dele, que existe desde 1974, passou agora no dia 23: aí na sua casa ele é obrigatório ou vocês trocam de canal?\n\n#famosos #coisasestranhas #robertocarlos #musica #fimdeano",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 39
   },
   {
    "id": "V02",
@@ -37,7 +37,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 74.97,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "10 coisas estranhas que você não sabia sobre o Didi",
    "legenda": "10 coisas estranhas que você não sabia sobre o Didi 😂 a guerra de manga no quartel, o filme com o Pelé de goleiro no Maracanã lotado e o beijo na mão do Cristo Redentor. Você via Os Trapalhões no domingo, ou é novo demais pra isso?",
    "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Didi 😂 a guerra de manga no quartel, o filme com o Pelé de goleiro no Maracanã lotado e o beijo na mão do Cristo Redentor. Você via Os Trapalhões no domingo, ou é novo demais pra isso?\n\n#famosos #coisasestranhas #didi #renatoaragao #trapalhoes",
@@ -51,7 +51,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 40
   },
   {
    "id": "V03",
@@ -60,7 +60,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 72.33,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "10 coisas estranhas que você não sabia sobre a Shakira",
    "legenda": "10 coisas estranhas que você não sabia sobre a Shakira 🎤 o leão-marinho que pulou da água tentando morder ela, a cobra de um milhão de dólares e o show de cinco reais em Uberlândia. Você pagava cinco reais pra ver na feira ou ia de graça em Copacabana?",
    "legenda_tiktok": "10 coisas estranhas que você não sabia sobre a Shakira 🎤 o leão-marinho que pulou da água tentando morder ela, a cobra de um milhão de dólares e o show de cinco reais em Uberlândia. Você pagava cinco reais pra ver na feira ou ia de graça em Copacabana?\n\n#famosos #coisasestranhas #shakira #musica #pop",
@@ -74,7 +74,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 41
   }
  ]
 }
