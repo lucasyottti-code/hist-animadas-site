@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-13",
- "gerado": "2026-12-25T14:46:47",
+ "gerado": "2026-12-25T16:07:13",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 83.8,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como um único rifle usa três canos diferentes",
    "legenda": "Um rifle de longa distância por dentro, peça por peça: do tubo de aço com ferrolho aos três canos que servem no mesmo rifle. Três canos pra um rifle só: você já sabia ou achou que era invenção?",
    "legenda_tiktok": "Um rifle de longa distância por dentro, peça por peça: do tubo de aço com ferrolho aos três canos que servem no mesmo rifle. Três canos pra um rifle só: você já sabia ou achou que era invenção?\n\n#curiosidades #animacao #comocuidar #comofunciona #engenharia",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 19
   },
   {
    "id": "V02",
@@ -39,7 +39,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 102.07,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como uma caixa de papelão vira cadeia com torre",
    "legenda": "Como prender um ladrão que sempre foge, um conserto de cada vez: da caixa de papelão à torre com holofote. E você, por onde fugia?",
    "legenda_tiktok": "Como prender um ladrão que sempre foge, um conserto de cada vez: da caixa de papelão à torre com holofote. E você, por onde fugia?\n\n#curiosidades #animacao #comocuidar #comofunciona #cadeia",
@@ -55,7 +55,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 20
   },
   {
    "id": "V03",
@@ -64,7 +64,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 118.9,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "A roda gigante da bicicleta antiga não era enfeite",
    "legenda": "Por que a bicicleta antiga tinha uma roda gigante na frente? Da tábua com duas rodas ao freio de mão, conserto por conserto, montando a bicicleta do zero. E você, já perdeu a corrente no meio da descida?",
    "legenda_tiktok": "Por que a bicicleta antiga tinha uma roda gigante na frente? Da tábua com duas rodas ao freio de mão, conserto por conserto, montando a bicicleta do zero. E você, já perdeu a corrente no meio da descida?\n\n#curiosidades #animacao #comocuidar #bicicleta #comofunciona",
@@ -80,7 +80,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 21
   }
  ]
 }
