@@ -1,0 +1,82 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-14",
+ "gerado": "2026-12-23T15:25:38",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v2",
+   "duracao": 74.23,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Nicolas Cage",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Nicolas Cage 🐍 a barata do filme, o corvo que xinga o dono e o túmulo em forma de pirâmide. Qual é a compra mais maluca: o crânio de dinossauro ou a cobra de duas cabeças?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Nicolas Cage 🐍 a barata do filme, o corvo que xinga o dono e o túmulo em forma de pirâmide. Qual é a compra mais maluca: o crânio de dinossauro ou a cobra de duas cabeças?\n\n#famosos #coisasestranhas #nicolascage #cinema",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Nicolas Cage 🐍 a barata do filme, o corvo que xinga o dono e o túmulo em forma de pirâmide. Qual é a compra mais maluca: o crânio de dinossauro ou a cobra de duas cabeças?\n\n#famosos #coisasestranhas #nicolascage #cinema",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v2.mp4",
+   "capa": "previa/V01-v2.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-14/ESTRANHOS-LOTE-14-V01-v2.mp4",
+   "v": {
+    "video": "v2"
+   },
+   "numero": 37
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.19,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Maradona",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Maradona ⚽ o carrão anfíbio de três toneladas, a privada de assento quente e a igreja que os fãs criaram pra ele. Maradona ou Pelé: quem foi maior?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Maradona ⚽ o carrão anfíbio de três toneladas, a privada de assento quente e a igreja que os fãs criaram pra ele. Maradona ou Pelé: quem foi maior?\n\n#famosos #coisasestranhas #maradona #futebol #pele",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Maradona ⚽ o carrão anfíbio de três toneladas, a privada de assento quente e a igreja que os fãs criaram pra ele. Maradona ou Pelé: quem foi maior?\n\n#famosos #coisasestranhas #maradona #futebol #pele",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 36,
+   "removido": "2026-12-25"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v2",
+   "duracao": 73.63,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Zeca Pagodinho",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Zeca Pagodinho 🎶 o dente de ouro que saiu voando, os mais de quarenta gatos do sítio e o casamento em que os noivos ficaram do lado de fora. Você ia pro show ou brigava pra entrar na própria festa?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Zeca Pagodinho 🎶 o dente de ouro que saiu voando, os mais de quarenta gatos do sítio e o casamento em que os noivos ficaram do lado de fora. Você ia pro show ou brigava pra entrar na própria festa?\n\n#famosos #coisasestranhas #zecapagodinho #samba #musica",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Zeca Pagodinho 🎶 o dente de ouro que saiu voando, os mais de quarenta gatos do sítio e o casamento em que os noivos ficaram do lado de fora. Você ia pro show ou brigava pra entrar na própria festa?\n\n#famosos #coisasestranhas #zecapagodinho #samba #musica",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v2"
+   },
+   "numero": 38,
+   "removido": "2026-12-25"
+  }
+ ]
+}

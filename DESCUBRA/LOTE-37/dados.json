@@ -1,0 +1,111 @@
+{
+ "canal": {
+  "id": "DESCUBRA",
+  "nome": "Descubra Natureza",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-37",
+ "gerado": "2026-12-25T10:35:17",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.2,
+   "revisao": "aprovado",
+   "titulo": "Cachorro mordeu sapo: dá tempo de salvar?",
+   "legenda": "Seu cachorro mordeu um sapo: e agora? 🐸 O veneno só sai no aperto, e o relógio já está correndo. Tem sapo no seu quintal? Conta aí 👇",
+   "legenda_tiktok": "Seu cachorro mordeu um sapo: e agora? 🐸 O veneno só sai no aperto, e o relógio já está correndo. Tem sapo no seu quintal? Conta aí 👇\n\n#curiosidades #natureza #vocesabia #cachorro #animais",
+   "legenda_instagram": "Seu cachorro mordeu um sapo: e agora? 🐸 O veneno só sai no aperto, e o relógio já está correndo. Tem sapo no seu quintal? Conta aí 👇\n\n#curiosidades #natureza #vocesabia #cachorro #animais",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-37/DESCUBRA-LOTE-37-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 149
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.07,
+   "revisao": "aprovado",
+   "titulo": "Como um rato consegue sair de dentro do vaso?",
+   "legenda": "Não senta ainda 🐀 Tem como um rato subir pelo cano do vaso? Tem. É raro, e o caminho é esse. Quem deixa a tampa levantada na sua casa? Dedura aí 👇",
+   "legenda_tiktok": "Não senta ainda 🐀 Tem como um rato subir pelo cano do vaso? Tem. É raro, e o caminho é esse. Quem deixa a tampa levantada na sua casa? Dedura aí 👇\n\n#curiosidades #natureza #vocesabia #bichos #animais",
+   "legenda_instagram": "Não senta ainda 🐀 Tem como um rato subir pelo cano do vaso? Tem. É raro, e o caminho é esse. Quem deixa a tampa levantada na sua casa? Dedura aí 👇\n\n#curiosidades #natureza #vocesabia #bichos #animais",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-37/DESCUBRA-LOTE-37-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 150
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 69.27,
+   "revisao": "aprovado",
+   "titulo": "Que bicho namora no seu rosto enquanto você dorme?",
+   "legenda": "Que bicho namora no seu rosto enquanto você dorme? 🌙 E adivinha quem botou ele aí. Marca a sua mãe aqui 👇",
+   "legenda_tiktok": "Que bicho namora no seu rosto enquanto você dorme? 🌙 E adivinha quem botou ele aí. Marca a sua mãe aqui 👇\n\n#curiosidades #natureza #vocesabia #bichos #ciencia",
+   "legenda_instagram": "Que bicho namora no seu rosto enquanto você dorme? 🌙 E adivinha quem botou ele aí. Marca a sua mãe aqui 👇\n\n#curiosidades #natureza #vocesabia #bichos #ciencia",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-37/DESCUBRA-LOTE-37-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 151
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.6,
+   "revisao": "aprovado",
+   "titulo": "O que acontece quando a formiga-correição invade a sua casa?",
+   "legenda": "Do que todas as baratas da casa estão fugindo? 🐜 A formiga-correição entrou, e a avó foi passar café. E você: deixava entrar ou pegava o veneno? Comenta aí 👇",
+   "legenda_tiktok": "Do que todas as baratas da casa estão fugindo? 🐜 A formiga-correição entrou, e a avó foi passar café. E você: deixava entrar ou pegava o veneno? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #bichos #brasil",
+   "legenda_instagram": "Do que todas as baratas da casa estão fugindo? 🐜 A formiga-correição entrou, e a avó foi passar café. E você: deixava entrar ou pegava o veneno? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #bichos #brasil",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-37/DESCUBRA-LOTE-37-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 152
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-14",
+ "gerado": "2026-12-22T10:03:58",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 78.47,
+   "revisao": "aprovado",
+   "titulo": "A mulher que apagava o farol toda noite",
+   "legenda": "Toda noite, às nove, ela apagava o farol por três segundos 🌊 Você mandava ela embora? Comenta aí 👇",
+   "legenda_tiktok": "Toda noite, às nove, ela apagava o farol por três segundos 🌊 Você mandava ela embora? Comenta aí 👇\n\n#historias #animacao #farol #suspense #misterio",
+   "legenda_instagram": "Toda noite, às nove, ela apagava o farol por três segundos 🌊 Você mandava ela embora? Comenta aí 👇\n\n#historias #animacao #farol #suspense #misterio",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 45,
+   "removido": "2026-12-22"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 81.37,
+   "revisao": "aprovado",
+   "titulo": "Por que ele pintou a senha do Wi-Fi na frente da casa?",
+   "legenda": "Ele pintou a senha do Wi-Fi na frente da casa, em letras gigantes 📶 E você: dá a senha pro vizinho ou finge que esqueceu? Comenta 👇",
+   "legenda_tiktok": "Ele pintou a senha do Wi-Fi na frente da casa, em letras gigantes 📶 E você: dá a senha pro vizinho ou finge que esqueceu? Comenta 👇\n\n#historias #animacao #wifi #internet #vizinho",
+   "legenda_instagram": "Ele pintou a senha do Wi-Fi na frente da casa, em letras gigantes 📶 E você: dá a senha pro vizinho ou finge que esqueceu? Comenta 👇\n\n#historias #animacao #wifi #internet #vizinho",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 46,
+   "removido": "2026-12-23"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.87,
+   "revisao": "aprovado",
+   "titulo": "O carro morreu no trilho do trem: pra que lado correr?",
+   "legenda": "O carro morreu em cima do trilho e o trem vem vindo 🚂 Pra que lado você correria? Comenta aí 👇",
+   "legenda_tiktok": "O carro morreu em cima do trilho e o trem vem vindo 🚂 Pra que lado você correria? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #seguranca #trem",
+   "legenda_instagram": "O carro morreu em cima do trilho e o trem vem vindo 🚂 Pra que lado você correria? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #seguranca #trem",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 47,
+   "removido": "2026-12-23"
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.7,
+   "revisao": "aprovado",
+   "titulo": "A cidade que fez uma pista de pouso com faróis de carro",
+   "legenda": "Uma cidade inteira acendeu os faróis pra um avião perdido conseguir pousar ✈️ Quase uma da manhã, na chuva: você ia? Comenta 👇",
+   "legenda_tiktok": "Uma cidade inteira acendeu os faróis pra um avião perdido conseguir pousar ✈️ Quase uma da manhã, na chuva: você ia? Comenta 👇\n\n#curiosidades #historias #vocesabia #aviao #historia",
+   "legenda_instagram": "Uma cidade inteira acendeu os faróis pra um avião perdido conseguir pousar ✈️ Quase uma da manhã, na chuva: você ia? Comenta 👇\n\n#curiosidades #historias #vocesabia #aviao #historia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 48,
+   "removido": "2026-12-24"
+  }
+ ]
+}
