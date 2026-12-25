@@ -53,12 +53,13 @@
    ],
    "previa": null,
    "capa": null,
-   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-27/DESCUBRA-LOTE-27-V02-v1.mp4",
+   "download": null,
    "v": {
     "video": "v1"
    },
    "numero": 104,
-   "previa_saiu": "2026-12-16"
+   "previa_saiu": "2026-12-16",
+   "removido": "2026-12-24"
   },
   {
    "id": "V03",
