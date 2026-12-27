@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-14",
- "gerado": "2026-12-27T10:28:05",
+ "gerado": "2026-12-27T14:04:22",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 69.97,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "A língua do pica-pau dá a volta no crânio",
    "legenda": "Como se monta um pica-pau do zero? Bico de formão, pé de alicate, uma pálpebra a mais e a língua guardada em volta do crânio. Qual dessas peças você nunca ia adivinhar?",
    "legenda_tiktok": "Como se monta um pica-pau do zero? Bico de formão, pé de alicate, uma pálpebra a mais e a língua guardada em volta do crânio. Qual dessas peças você nunca ia adivinhar?\n\n#curiosidades #animacao #comocuidar #picapau #comofunciona",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 22
   }
  ]
 }
