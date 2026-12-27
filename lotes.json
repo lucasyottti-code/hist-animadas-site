@@ -1422,5 +1422,14 @@
   "videos": 1,
   "postados": 0,
   "formato": "curtos"
+ },
+ {
+  "canal": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "lote": "LOTE-16",
+  "gerado": "2026-12-27T13:00:53",
+  "videos": 5,
+  "postados": 0,
+  "formato": "curtos"
  }
 ]
