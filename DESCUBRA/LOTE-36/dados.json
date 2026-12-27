@@ -102,13 +102,14 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V04-v1.mp4",
-   "capa": "previa/V04-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-36/DESCUBRA-LOTE-36-V04-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": 146
+   "numero": 146,
+   "previa_saiu": "2026-12-27"
   },
   {
    "id": "V05",
@@ -127,13 +128,14 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V05-v1.mp4",
-   "capa": "previa/V05-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-36/DESCUBRA-LOTE-36-V05-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": 147
+   "numero": 147,
+   "previa_saiu": "2026-12-27"
   },
   {
    "id": "V06",
@@ -152,13 +154,14 @@
     "instagram",
     "shorts"
    ],
-   "previa": "previa/V06-v1.mp4",
-   "capa": "previa/V06-v1.jpg",
+   "previa": null,
+   "capa": null,
    "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/DESCUBRA-LOTE-36/DESCUBRA-LOTE-36-V06-v1.mp4",
    "v": {
     "video": "v1"
    },
-   "numero": 148
+   "numero": 148,
+   "previa_saiu": "2026-12-27"
   }
  ]
 }
