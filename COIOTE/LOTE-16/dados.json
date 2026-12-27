@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-16",
- "gerado": "2026-12-24T19:19:52",
+ "gerado": "2026-12-27T19:25:35",
  "videos": [
   {
    "id": "V01",
@@ -76,6 +76,29 @@
     "video": "v1"
    },
    "numero": 55
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.03,
+   "revisao": "pendente",
+   "titulo": "Por que no Japão os pais deixam um monstro de facão entrar em casa?",
+   "legenda": "No Japão, os pais abrem a porta pra um monstro de facão na última noite do ano: é o Namahage 👹 E na sua casa, quem vinha te buscar: o homem do saco ou a cuca? Comenta aí 👇",
+   "legenda_tiktok": "No Japão, os pais abrem a porta pra um monstro de facão na última noite do ano: é o Namahage 👹 E na sua casa, quem vinha te buscar: o homem do saco ou a cuca? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #japao #anonovo",
+   "legenda_instagram": "No Japão, os pais abrem a porta pra um monstro de facão na última noite do ano: é o Namahage 👹 E na sua casa, quem vinha te buscar: o homem do saco ou a cuca? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #japao #anonovo",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-16/COIOTE-LOTE-16-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 56
   },
   {
    "id": "V05",
