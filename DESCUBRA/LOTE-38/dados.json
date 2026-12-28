@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-38",
- "gerado": "2026-12-25T17:36:19",
+ "gerado": "2026-12-28T14:38:59",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 100.67,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "E se você montasse um cavalo com cabeça de caveira?",
    "legenda": "E se você montasse um cavalo com cabeça de caveira? 💀 Cada conserto cria um defeito novo, e no fim ele bate na sua porta. Você sabe que nome esse bicho tem no Brasil? Comenta aí 👇",
    "legenda_tiktok": "E se você montasse um cavalo com cabeça de caveira? 💀 Cada conserto cria um defeito novo, e no fim ele bate na sua porta. Você sabe que nome esse bicho tem no Brasil? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 153
   },
   {
    "id": "V02",
@@ -39,7 +39,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 79.77,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Como seria o Orcalce, o filhote de um alce com uma orca?",
    "legenda": "O que acontece se um alce e uma orca tiverem um filhote? 🐋 Nasceram três Orcalces, cada um de um jeito. Qual deles você queria encontrar? Comenta aí 👇",
    "legenda_tiktok": "O que acontece se um alce e uma orca tiverem um filhote? 🐋 Nasceram três Orcalces, cada um de um jeito. Qual deles você queria encontrar? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
@@ -55,7 +55,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 154
   },
   {
    "id": "V03",
@@ -64,7 +64,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 77.3,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O que acontece se você soltar um leão no Polo Norte?",
    "legenda": "O que acontece se você soltar um leão no Polo Norte? 🦁 Ele congela, e cada conserto no corpo dele cria um problema novo. Que nome você daria pra esse bicho? Comenta aí 👇",
    "legenda_tiktok": "O que acontece se você soltar um leão no Polo Norte? 🦁 Ele congela, e cada conserto no corpo dele cria um problema novo. Que nome você daria pra esse bicho? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #bichos",
@@ -80,7 +80,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 155
   },
   {
    "id": "V04",
@@ -89,7 +89,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 94.1,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "Que bicho faz o tubarão-branco fugir?",
    "legenda": "Que bicho faz o tubarão-branco fugir? 🦈 Você monta ele peça por peça, e nem trezentos dentes seguram esse bicho. Adivinhou o nome antes da última frase? Comenta aí 👇",
    "legenda_tiktok": "Que bicho faz o tubarão-branco fugir? 🦈 Você monta ele peça por peça, e nem trezentos dentes seguram esse bicho. Adivinhou o nome antes da última frase? Comenta aí 👇\n\n#curiosidades #natureza #vocesabia #animais #oceano",
@@ -105,7 +105,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 156
   }
  ]
 }
