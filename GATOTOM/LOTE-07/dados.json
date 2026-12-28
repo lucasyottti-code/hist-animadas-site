@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-07",
+ "gerado": "2026-12-16T10:45:29",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 96.9,
+   "revisao": "aprovado",
+   "titulo": "Achou filhote de gato na rua? Castre a mãe",
+   "legenda": "Achou filhote de gato sozinho na rua? Levar pra casa é a pior coisa: do círculo de farinha até castrar a mãe, um cuidado de cada vez. E você, já achou uma ninhada na rua e fez o quê?",
+   "legenda_tiktok": "Achou filhote de gato sozinho na rua? Levar pra casa é a pior coisa: do círculo de farinha até castrar a mãe, um cuidado de cada vez. E você, já achou uma ninhada na rua e fez o quê?\n\n#curiosidades #animacao #comocuidar #gatos #filhotes",
+   "legenda_instagram": "Achou filhote de gato sozinho na rua? Levar pra casa é a pior coisa: do círculo de farinha até castrar a mãe, um cuidado de cada vez. E você, já achou uma ninhada na rua e fez o quê?\n\n#curiosidades #animacao #comocuidar #gatos #filhotes",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-07/GATOTOM-LOTE-07-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 7
+  }
+ ]
+}

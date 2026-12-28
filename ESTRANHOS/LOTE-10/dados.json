@@ -1,0 +1,35 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-10",
+ "gerado": "2026-12-15T17:23:19",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.36,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Cristiano Ronaldo",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Cristiano Ronaldo 🧊 a câmara de gelo dentro de casa, a grama mastigada no treino e o celular que dorme fora do quarto. Afastar a Coca-Cola da mesa: ele tá certo ou foi exagero?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Cristiano Ronaldo 🧊 a câmara de gelo dentro de casa, a grama mastigada no treino e o celular que dorme fora do quarto. Afastar a Coca-Cola da mesa: ele tá certo ou foi exagero?\n\n#famosos #coisasestranhas #cristianoronaldo #cr7 #futebol",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Cristiano Ronaldo 🧊 a câmara de gelo dentro de casa, a grama mastigada no treino e o celular que dorme fora do quarto. Afastar a Coca-Cola da mesa: ele tá certo ou foi exagero?\n\n#famosos #coisasestranhas #cristianoronaldo #cr7 #futebol",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 25,
+   "removido": "2026-12-16"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-14",
+ "gerado": "2026-12-27T14:04:22",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 69.97,
+   "revisao": "aprovado",
+   "titulo": "A língua do pica-pau dá a volta no crânio",
+   "legenda": "Como se monta um pica-pau do zero? Bico de formão, pé de alicate, uma pálpebra a mais e a língua guardada em volta do crânio. Qual dessas peças você nunca ia adivinhar?",
+   "legenda_tiktok": "Como se monta um pica-pau do zero? Bico de formão, pé de alicate, uma pálpebra a mais e a língua guardada em volta do crânio. Qual dessas peças você nunca ia adivinhar?\n\n#curiosidades #animacao #comocuidar #picapau #comofunciona",
+   "legenda_instagram": "Como se monta um pica-pau do zero? Bico de formão, pé de alicate, uma pálpebra a mais e a língua guardada em volta do crânio. Qual dessas peças você nunca ia adivinhar?\n\n#curiosidades #animacao #comocuidar #picapau #comofunciona",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-14/GATOTOM-LOTE-14-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 22
+  }
+ ]
+}

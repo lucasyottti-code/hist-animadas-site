@@ -1,0 +1,83 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-02",
+ "gerado": "2026-12-02T17:40:28",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 62.63,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Mike Tyson",
+   "legenda": "10 coisas estranhas sobre o Mike Tyson 🥊 e a última explica a primeira briga da vida dele. Você ficava com o tigre ou com o pombo?",
+   "legenda_tiktok": "10 coisas estranhas sobre o Mike Tyson 🥊 e a última explica a primeira briga da vida dele. Você ficava com o tigre ou com o pombo?\n\n#famosos #coisasestranhas #miketyson #boxe",
+   "legenda_instagram": "10 coisas estranhas sobre o Mike Tyson 🥊 e a última explica a primeira briga da vida dele. Você ficava com o tigre ou com o pombo?\n\n#famosos #coisasestranhas #miketyson #boxe",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 2,
+   "removido": "2026-12-05"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 68.8,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Silvio Santos",
+   "legenda": "10 coisas estranhas sobre o Silvio Santos 🎤 e a última começa com um fiscal pegando ele na rua. Qual dessas você não sabia?",
+   "legenda_tiktok": "10 coisas estranhas sobre o Silvio Santos 🎤 e a última começa com um fiscal pegando ele na rua. Qual dessas você não sabia?\n\n#famosos #coisasestranhas #silviosantos #tv",
+   "legenda_instagram": "10 coisas estranhas sobre o Silvio Santos 🎤 e a última começa com um fiscal pegando ele na rua. Qual dessas você não sabia?\n\n#famosos #coisasestranhas #silviosantos #tv",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 3,
+   "removido": "2026-12-03"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.76,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Messi",
+   "legenda": "10 coisas estranhas sobre o Messi 🐐 e a última cabe no bolso e vale uma fortuna. Messi ou Cristiano: quem é mais estranho?",
+   "legenda_tiktok": "10 coisas estranhas sobre o Messi 🐐 e a última cabe no bolso e vale uma fortuna. Messi ou Cristiano: quem é mais estranho?\n\n#famosos #coisasestranhas #messi #futebol",
+   "legenda_instagram": "10 coisas estranhas sobre o Messi 🐐 e a última cabe no bolso e vale uma fortuna. Messi ou Cristiano: quem é mais estranho?\n\n#famosos #coisasestranhas #messi #futebol",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 4,
+   "removido": "2026-12-03"
+  }
+ ]
+}
