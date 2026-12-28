@@ -1436,21 +1436,21 @@
   "formato": "curtos"
  },
  {
-  "canal": "COIOTE",
-  "nome": "Coiote Clip",
-  "lote": "LOTE-16",
-  "gerado": "2026-12-27T19:25:35",
-  "videos": 6,
-  "postados": 2,
-  "formato": "curtos"
- },
- {
   "canal": "GATOTOM",
   "nome": "Balasso Clip",
   "lote": "LOTE-16",
   "gerado": "2026-12-28T12:32:35",
   "videos": 3,
   "postados": 0,
+  "formato": "curtos"
+ },
+ {
+  "canal": "COIOTE",
+  "nome": "Coiote Clip",
+  "lote": "LOTE-16",
+  "gerado": "2026-12-28T14:37:05",
+  "videos": 6,
+  "postados": 2,
   "formato": "curtos"
  }
 ]
