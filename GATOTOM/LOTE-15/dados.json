@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-15",
- "gerado": "2026-12-27T16:24:52",
+ "gerado": "2026-12-28T17:00:35",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 68.96,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O cachalote dorme em pé, feito uma torre",
    "legenda": "Um bicho pra viver a mil metros de fundura, no escuro e quase uma hora sem ar: o cachalote, peça por peça. E você, ia lembrar de fazer ele dormir?",
    "legenda_tiktok": "Um bicho pra viver a mil metros de fundura, no escuro e quase uma hora sem ar: o cachalote, peça por peça. E você, ia lembrar de fazer ele dormir?\n\n#curiosidades #animacao #comocuidar #cachalote #fundodomar",
@@ -30,7 +30,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 26
   }
  ]
 }

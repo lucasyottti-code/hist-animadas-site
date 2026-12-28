@@ -1420,15 +1420,6 @@
  {
   "canal": "GATOTOM",
   "nome": "Balasso Clip",
-  "lote": "LOTE-15",
-  "gerado": "2026-12-27T16:24:52",
-  "videos": 1,
-  "postados": 0,
-  "formato": "curtos"
- },
- {
-  "canal": "GATOTOM",
-  "nome": "Balasso Clip",
   "lote": "LOTE-16",
   "gerado": "2026-12-28T12:32:35",
   "videos": 3,
@@ -1450,6 +1441,15 @@
   "lote": "LOTE-38",
   "gerado": "2026-12-28T14:38:59",
   "videos": 4,
+  "postados": 0,
+  "formato": "curtos"
+ },
+ {
+  "canal": "GATOTOM",
+  "nome": "Balasso Clip",
+  "lote": "LOTE-15",
+  "gerado": "2026-12-28T17:00:35",
+  "videos": 1,
   "postados": 0,
   "formato": "curtos"
  }
