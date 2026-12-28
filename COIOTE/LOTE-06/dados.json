@@ -1,0 +1,107 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-06",
+ "gerado": "2026-12-01T11:58:00",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 87.33,
+   "revisao": "aprovado",
+   "titulo": "Como defender um castelo de um exército inteiro?",
+   "legenda": "Mil homens atacam o seu castelo, e você só tem quarenta 🏰 No lugar do general, você atacava por onde? Comenta 👇",
+   "legenda_tiktok": "Mil homens atacam o seu castelo, e você só tem quarenta 🏰 No lugar do general, você atacava por onde? Comenta 👇\n\n#curiosidades #historias #vocesabia #historia #castelo",
+   "legenda_instagram": "Mil homens atacam o seu castelo, e você só tem quarenta 🏰 No lugar do general, você atacava por onde? Comenta 👇\n\n#curiosidades #historias #vocesabia #historia #castelo",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 11,
+   "removido": "2026-12-01"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 69.4,
+   "revisao": "aprovado",
+   "titulo": "Cenoura faz enxergar no escuro? A mentira que escondeu uma arma secreta",
+   "legenda": "Em 1940, a Inglaterra jurou que os pilotos dela enxergavam no escuro por causa da cenoura 🥕 Era pra esconder uma arma secreta. Na sua casa também contavam essa? Comenta 👇",
+   "legenda_tiktok": "Em 1940, a Inglaterra jurou que os pilotos dela enxergavam no escuro por causa da cenoura 🥕 Era pra esconder uma arma secreta. Na sua casa também contavam essa? Comenta 👇\n\n#curiosidades #historias #vocesabia #historia #ciencia",
+   "legenda_instagram": "Em 1940, a Inglaterra jurou que os pilotos dela enxergavam no escuro por causa da cenoura 🥕 Era pra esconder uma arma secreta. Na sua casa também contavam essa? Comenta 👇\n\n#curiosidades #historias #vocesabia #historia #ciencia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 12,
+   "removido": "2026-12-02"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.13,
+   "revisao": "aprovado",
+   "titulo": "O ator que inventou o paraquedas de mochila",
+   "legenda": "Ele jogava boneco do telhado pra salvar piloto 🪂 Inventou o paraquedas de mochila, e o exército disse não. O exército tinha razão? Comenta 👇",
+   "legenda_tiktok": "Ele jogava boneco do telhado pra salvar piloto 🪂 Inventou o paraquedas de mochila, e o exército disse não. O exército tinha razão? Comenta 👇\n\n#curiosidades #historias #vocesabia #historia #invencoes",
+   "legenda_instagram": "Ele jogava boneco do telhado pra salvar piloto 🪂 Inventou o paraquedas de mochila, e o exército disse não. O exército tinha razão? Comenta 👇\n\n#curiosidades #historias #vocesabia #historia #invencoes",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 13,
+   "removido": "2026-12-02"
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 78.2,
+   "revisao": "aprovado",
+   "titulo": "Por que todo trem carrega areia?",
+   "legenda": "Por que todo trem carrega areia? 🚂 O melhor maquinista da linha riu disso, até o terceiro morro. Você sabia dessa? Comenta 👇",
+   "legenda_tiktok": "Por que todo trem carrega areia? 🚂 O melhor maquinista da linha riu disso, até o terceiro morro. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #trem #ciencia",
+   "legenda_instagram": "Por que todo trem carrega areia? 🚂 O melhor maquinista da linha riu disso, até o terceiro morro. Você sabia dessa? Comenta 👇\n\n#curiosidades #historias #vocesabia #trem #ciencia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 14,
+   "removido": "2026-12-02"
+  }
+ ]
+}

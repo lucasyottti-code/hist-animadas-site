@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-06",
+ "gerado": "2026-12-15T15:01:03",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 87.0,
+   "revisao": "aprovado",
+   "titulo": "A mola que faz a pistola se rearmar sozinha",
+   "legenda": "O cartucho e a pistola por dentro, peça por peça: da bala que é só a ponta até a mola que rearma tudo. Quem aí também chamava o cartucho inteiro de bala?",
+   "legenda_tiktok": "O cartucho e a pistola por dentro, peça por peça: da bala que é só a ponta até a mola que rearma tudo. Quem aí também chamava o cartucho inteiro de bala?\n\n#curiosidades #animacao #comofunciona #engenharia #mecanica",
+   "legenda_instagram": "O cartucho e a pistola por dentro, peça por peça: da bala que é só a ponta até a mola que rearma tudo. Quem aí também chamava o cartucho inteiro de bala?\n\n#curiosidades #animacao #comofunciona #engenharia #mecanica",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-06/GATOTOM-LOTE-06-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 6
+  }
+ ]
+}
