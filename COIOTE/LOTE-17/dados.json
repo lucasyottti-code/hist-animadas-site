@@ -1,0 +1,57 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-17",
+ "gerado": "2026-12-30T10:16:46",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.1,
+   "revisao": "aprovado",
+   "titulo": "O bairro que fica no cofrinho do Valdir",
+   "legenda": "O imóvel é pequeno, mas o corretor garante que cresce 😂 Manda pro tio que anda com o bairro de fora.",
+   "legenda_tiktok": "O imóvel é pequeno, mas o corretor garante que cresce 😂 Manda pro tio que anda com o bairro de fora.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "legenda_instagram": "O imóvel é pequeno, mas o corretor garante que cresce 😂 Manda pro tio que anda com o bairro de fora.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-17/COIOTE-LOTE-17-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 59
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.93,
+   "revisao": "aprovado",
+   "titulo": "A cueca da sorte que não sai da gaveta há 3 anos",
+   "legenda": "Ela só queria uma chance 😂 Marca o amigo que está nessa mesma seca.",
+   "legenda_tiktok": "Ela só queria uma chance 😂 Marca o amigo que está nessa mesma seca.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "legenda_instagram": "Ela só queria uma chance 😂 Marca o amigo que está nessa mesma seca.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-17/COIOTE-LOTE-17-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 60
+  }
+ ]
+}
