@@ -1,0 +1,126 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-18",
+ "gerado": "2026-12-31T16:48:30",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.3,
+   "revisao": "pendente",
+   "titulo": "10 coisas estranhas que você não sabia sobre a Lady Gaga",
+   "legenda": "10 coisas estranhas que você não sabia sobre a Lady Gaga 🥚 o ovo em que ela jura ter passado três dias, a unha postiça leiloada por doze mil dólares e o vestido de carne que um empalhador brasileiro salvou. Você passaria três dias dentro de um ovo só pra não conversar com ninguém?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre a Lady Gaga 🥚 o ovo em que ela jura ter passado três dias, a unha postiça leiloada por doze mil dólares e o vestido de carne que um empalhador brasileiro salvou. Você passaria três dias dentro de um ovo só pra não conversar com ninguém?\n\n#famosos #coisasestranhas #ladygaga #musica",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre a Lady Gaga 🥚 o ovo em que ela jura ter passado três dias, a unha postiça leiloada por doze mil dólares e o vestido de carne que um empalhador brasileiro salvou. Você passaria três dias dentro de um ovo só pra não conversar com ninguém?\n\n#famosos #coisasestranhas #ladygaga #musica",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-18/ESTRANHOS-LOTE-18-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.23,
+   "revisao": "pendente",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Ratinho",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Ratinho 🐭 o medo de barata que ele confessa, o bar que ele lembra ter comprado depois de ouvir um não no fiado e a fazenda que ele comprou depois de, segundo ele, ser barrado lá por não ter chuteira. Por um milhão, você raspava o bigode?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Ratinho 🐭 o medo de barata que ele confessa, o bar que ele lembra ter comprado depois de ouvir um não no fiado e a fazenda que ele comprou depois de, segundo ele, ser barrado lá por não ter chuteira. Por um milhão, você raspava o bigode?\n\n#famosos #coisasestranhas #ratinho #tv #auditorio",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Ratinho 🐭 o medo de barata que ele confessa, o bar que ele lembra ter comprado depois de ouvir um não no fiado e a fazenda que ele comprou depois de, segundo ele, ser barrado lá por não ter chuteira. Por um milhão, você raspava o bigode?\n\n#famosos #coisasestranhas #ratinho #tv #auditorio",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-18/ESTRANHOS-LOTE-18-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.23,
+   "revisao": "pendente",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Kiko",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Kiko ⚓ o choro que, segundo o ator, nasceu quando ele foi chamar um papagaio de burro, o crachá de fotógrafo de jornal que ele usava pra entrar nos estúdios de TV e a festa em que o Messi apareceu fantasiado de Kiko. Na sua rua, quem era o Kiko da turma?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Kiko ⚓ o choro que, segundo o ator, nasceu quando ele foi chamar um papagaio de burro, o crachá de fotógrafo de jornal que ele usava pra entrar nos estúdios de TV e a festa em que o Messi apareceu fantasiado de Kiko. Na sua rua, quem era o Kiko da turma?\n\n#famosos #coisasestranhas #kiko #chaves #nostalgia",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Kiko ⚓ o choro que, segundo o ator, nasceu quando ele foi chamar um papagaio de burro, o crachá de fotógrafo de jornal que ele usava pra entrar nos estúdios de TV e a festa em que o Messi apareceu fantasiado de Kiko. Na sua rua, quem era o Kiko da turma?\n\n#famosos #coisasestranhas #kiko #chaves #nostalgia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-18/ESTRANHOS-LOTE-18-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.9,
+   "revisao": "pendente",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Romário",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Romário ⚽ o medo de cachorro que piora quanto menor é o bicho, o treino de corrida da base que ele conta que fazia de ônibus e a folga que, pela versão dele, o técnico do Barcelona trocou por gol. No seu time, quem é que ia de ônibus no treino de corrida?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Romário ⚽ o medo de cachorro que piora quanto menor é o bicho, o treino de corrida da base que ele conta que fazia de ônibus e a folga que, pela versão dele, o técnico do Barcelona trocou por gol. No seu time, quem é que ia de ônibus no treino de corrida?\n\n#famosos #coisasestranhas #romario #futebol #baixinho",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Romário ⚽ o medo de cachorro que piora quanto menor é o bicho, o treino de corrida da base que ele conta que fazia de ônibus e a folga que, pela versão dele, o técnico do Barcelona trocou por gol. No seu time, quem é que ia de ônibus no treino de corrida?\n\n#famosos #coisasestranhas #romario #futebol #baixinho",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-18/ESTRANHOS-LOTE-18-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.33,
+   "revisao": "pendente",
+   "titulo": "10 coisas estranhas que você não sabia sobre a Austrália",
+   "legenda": "10 coisas estranhas que você não sabia sobre a Austrália 🦘 a corrida de barco em rio seco que um ano foi cancelada porque o rio tinha água, o lago chamado Rosa que hoje é cinza e o exército que foi atrás de vinte mil emus e, em seis dias, foi embora. Você moraria debaixo da terra pra fugir do calor?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre a Austrália 🦘 a corrida de barco em rio seco que um ano foi cancelada porque o rio tinha água, o lago chamado Rosa que hoje é cinza e o exército que foi atrás de vinte mil emus e, em seis dias, foi embora. Você moraria debaixo da terra pra fugir do calor?\n\n#coisasestranhas #australia #paises #viagem",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre a Austrália 🦘 a corrida de barco em rio seco que um ano foi cancelada porque o rio tinha água, o lago chamado Rosa que hoje é cinza e o exército que foi atrás de vinte mil emus e, em seis dias, foi embora. Você moraria debaixo da terra pra fugir do calor?\n\n#coisasestranhas #australia #paises #viagem",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V05-v1.mp4",
+   "capa": "previa/V05-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-18/ESTRANHOS-LOTE-18-V05-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-16",
+ "gerado": "2026-12-27T13:38:17",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.83,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Lula",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Lula 🐟 o chiclete lavado na torneira, os pirarucus que cresceram no lago e a carta em que o irmão botou uma ordem por conta própria. No documento ele nasceu em 6 de outubro, a mãe dizia que foi no dia 27, e ele comemora no 27: se você tivesse duas datas de aniversário, fazia duas festas ou escolhia pelo signo?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Lula 🐟 o chiclete lavado na torneira, os pirarucus que cresceram no lago e a carta em que o irmão botou uma ordem por conta própria. No documento ele nasceu em 6 de outubro, a mãe dizia que foi no dia 27, e ele comemora no 27: se você tivesse duas datas de aniversário, fazia duas festas ou escolhia pelo signo?\n\n#famosos #coisasestranhas #lula #historiadevida #brasil",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Lula 🐟 o chiclete lavado na torneira, os pirarucus que cresceram no lago e a carta em que o irmão botou uma ordem por conta própria. No documento ele nasceu em 6 de outubro, a mãe dizia que foi no dia 27, e ele comemora no 27: se você tivesse duas datas de aniversário, fazia duas festas ou escolhia pelo signo?\n\n#famosos #coisasestranhas #lula #historiadevida #brasil",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 42,
+   "removido": "2026-12-30"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.63,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Usain Bolt",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Usain Bolt ⚡ uns mil nuggets numa Olimpíada, o recorde do mundo de cadarço desamarrado e o dia em que ele quase saiu correndo de um guepardo manso. Ele parou de correr em 2017, e o recorde dos cem metros, de 2009, ainda é dele. Pra perder nos cem metros, qual desculpa você daria: o cadarço ou os nuggets?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Usain Bolt ⚡ uns mil nuggets numa Olimpíada, o recorde do mundo de cadarço desamarrado e o dia em que ele quase saiu correndo de um guepardo manso. Ele parou de correr em 2017, e o recorde dos cem metros, de 2009, ainda é dele. Pra perder nos cem metros, qual desculpa você daria: o cadarço ou os nuggets?\n\n#famosos #coisasestranhas #usainbolt #atletismo #olimpiadas",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Usain Bolt ⚡ uns mil nuggets numa Olimpíada, o recorde do mundo de cadarço desamarrado e o dia em que ele quase saiu correndo de um guepardo manso. Ele parou de correr em 2017, e o recorde dos cem metros, de 2009, ainda é dele. Pra perder nos cem metros, qual desculpa você daria: o cadarço ou os nuggets?\n\n#famosos #coisasestranhas #usainbolt #atletismo #olimpiadas",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 43,
+   "removido": "2026-12-27"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.39,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Jim Carrey",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Jim Carrey 🤪 o personagem que ele diz ter copiado de um periquito, o Danny DeVito preso no trailer e o homem que ensinava espião a aguentar interrogatório, chamado por causa da maquiagem do Grinch. O melhor filme dele é O Máskara ou Debi & Lóide?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Jim Carrey 🤪 o personagem que ele diz ter copiado de um periquito, o Danny DeVito preso no trailer e o homem que ensinava espião a aguentar interrogatório, chamado por causa da maquiagem do Grinch. O melhor filme dele é O Máskara ou Debi & Lóide?\n\n#famosos #coisasestranhas #jimcarrey #cinema #comedia",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Jim Carrey 🤪 o personagem que ele diz ter copiado de um periquito, o Danny DeVito preso no trailer e o homem que ensinava espião a aguentar interrogatório, chamado por causa da maquiagem do Grinch. O melhor filme dele é O Máskara ou Debi & Lóide?\n\n#famosos #coisasestranhas #jimcarrey #cinema #comedia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/ESTRANHOS-LOTE-16/ESTRANHOS-LOTE-16-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 44
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.93,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre a Ana Maria Braga",
+   "legenda": "10 coisas estranhas que você não sabia sobre a Ana Maria Braga ☕ a cobra de verdade no pescoço, a fogueira em cima da bancada que não manchava e o tempo em que, pelo que ela conta, trabalhava com criação de rã. Na sua casa, quem é que assiste a Ana Maria: a mãe, a avó ou você?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre a Ana Maria Braga ☕ a cobra de verdade no pescoço, a fogueira em cima da bancada que não manchava e o tempo em que, pelo que ela conta, trabalhava com criação de rã. Na sua casa, quem é que assiste a Ana Maria: a mãe, a avó ou você?\n\n#famosos #coisasestranhas #anamariabraga #tv #cafedamanha",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre a Ana Maria Braga ☕ a cobra de verdade no pescoço, a fogueira em cima da bancada que não manchava e o tempo em que, pelo que ela conta, trabalhava com criação de rã. Na sua casa, quem é que assiste a Ana Maria: a mãe, a avó ou você?\n\n#famosos #coisasestranhas #anamariabraga #tv #cafedamanha",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 45,
+   "removido": "2026-12-29"
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.29,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre os Estados Unidos",
+   "legenda": "10 coisas estranhas que você não sabia sobre os Estados Unidos 🦎 a iguana que despenca da árvore quando esfria, a sereia contratada por um parque do governo e a menina mandada pelo correio em 1914. Você moraria sozinho numa cidade inteira ou com quase a cidade inteira no mesmo prédio?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre os Estados Unidos 🦎 a iguana que despenca da árvore quando esfria, a sereia contratada por um parque do governo e a menina mandada pelo correio em 1914. Você moraria sozinho numa cidade inteira ou com quase a cidade inteira no mesmo prédio?\n\n#coisasestranhas #estadosunidos #eua #paises",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre os Estados Unidos 🦎 a iguana que despenca da árvore quando esfria, a sereia contratada por um parque do governo e a menina mandada pelo correio em 1914. Você moraria sozinho numa cidade inteira ou com quase a cidade inteira no mesmo prédio?\n\n#coisasestranhas #estadosunidos #eua #paises",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 46,
+   "removido": "2026-12-28"
+  }
+ ]
+}

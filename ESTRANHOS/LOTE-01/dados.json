@@ -1,0 +1,35 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-01",
+ "gerado": "2026-12-02T13:25:43",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v2",
+   "duracao": 73.25,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Ronaldinho Gaúcho",
+   "legenda": "10 coisas estranhas sobre o Ronaldinho Gaúcho 🤯 Qual dessas você não sabia?",
+   "legenda_tiktok": "10 coisas estranhas sobre o Ronaldinho Gaúcho 🤯 Qual dessas você não sabia?\n\n#famosos #coisasestranhas #ronaldinho #futebol",
+   "legenda_instagram": "10 coisas estranhas sobre o Ronaldinho Gaúcho 🤯 Qual dessas você não sabia?\n\n#famosos #coisasestranhas #ronaldinho #futebol",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v2"
+   },
+   "numero": 1,
+   "removido": "2026-12-02"
+  }
+ ]
+}

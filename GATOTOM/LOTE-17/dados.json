@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-17",
+ "gerado": "2026-12-29T15:35:50",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 79.4,
+   "revisao": "aprovado",
+   "titulo": "O cano que o castor não consegue escutar",
+   "legenda": "Um castor alagou a sua estrada e ganha de todo conserto: da manilha, da grade, até do espantalho. O que resolve é um cano que ele não escuta. E você, parava em qual tentativa?",
+   "legenda_tiktok": "Um castor alagou a sua estrada e ganha de todo conserto: da manilha, da grade, até do espantalho. O que resolve é um cano que ele não escuta. E você, parava em qual tentativa?\n\n#curiosidades #animacao #comocuidar #castor #comofunciona",
+   "legenda_instagram": "Um castor alagou a sua estrada e ganha de todo conserto: da manilha, da grade, até do espantalho. O que resolve é um cano que ele não escuta. E você, parava em qual tentativa?\n\n#curiosidades #animacao #comocuidar #castor #comofunciona",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-17/GATOTOM-LOTE-17-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 27
+  }
+ ]
+}

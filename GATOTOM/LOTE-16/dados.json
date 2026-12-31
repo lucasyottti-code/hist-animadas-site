@@ -1,0 +1,86 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-16",
+ "gerado": "2026-12-28T12:32:35",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 106.4,
+   "revisao": "aprovado",
+   "titulo": "O ônibus de dois andares tem um periscópio",
+   "legenda": "Como funciona o ônibus de dois andares? De um ônibus empilhado em cima do outro ao periscópio do motorista, conserto por conserto. E se fossem três andares, você subia?",
+   "legenda_tiktok": "Como funciona o ônibus de dois andares? De um ônibus empilhado em cima do outro ao periscópio do motorista, conserto por conserto. E se fossem três andares, você subia?\n\n#curiosidades #animacao #comocuidar #onibus #comofunciona",
+   "legenda_instagram": "Como funciona o ônibus de dois andares? De um ônibus empilhado em cima do outro ao periscópio do motorista, conserto por conserto. E se fossem três andares, você subia?\n\n#curiosidades #animacao #comocuidar #onibus #comofunciona",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-16/GATOTOM-LOTE-16-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 23
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 100.97,
+   "revisao": "aprovado",
+   "titulo": "Se o seu humano tiver filhote, separe outro aquário",
+   "legenda": "Como cuidar do filhote do seu humano de estimação, do berço aos dezoito anos, um conserto por aniversário. E o seu humano pequeno, com quantos anos enjoou de você?",
+   "legenda_tiktok": "Como cuidar do filhote do seu humano de estimação, do berço aos dezoito anos, um conserto por aniversário. E o seu humano pequeno, com quantos anos enjoou de você?\n\n#curiosidades #animacao #comocuidar #humanodeestimacao #bebe",
+   "legenda_instagram": "Como cuidar do filhote do seu humano de estimação, do berço aos dezoito anos, um conserto por aniversário. E o seu humano pequeno, com quantos anos enjoou de você?\n\n#curiosidades #animacao #comocuidar #humanodeestimacao #bebe",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-16/GATOTOM-LOTE-16-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 24
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 110.87,
+   "revisao": "aprovado",
+   "titulo": "A porta do banheiro do avião abre por fora",
+   "legenda": "A porta do banheiro do avião abre por fora: em muitos aviões, a trava de socorro fica escondida atrás da plaquinha. O banheiro de avião por dentro, peça por peça: líquido azul, descarga a vácuo, tanque fechado, tranca, detector, cinzeiro e a trava da tripulação. E você, já levou susto com aquela descarga?\nFontes: porta que destrava por fora sem ferramenta especial: regulamento americano de aviação (14 CFR 25.820), adotado no Brasil pela ANAC (RBAC 25). Trava atrás da plaquinha: View from the Wing e Explore.\nDescarga a vácuo, tanque e caminhão: Aerocorner, Popular Science e Simple Flying. Gelo azul: Wikipedia e Time. Detector, extintor e cinzeiro: 14 CFR 25.853 e 25.854.",
+   "legenda_tiktok": "A porta do banheiro do avião abre por fora: em muitos aviões, a trava de socorro fica escondida atrás da plaquinha. O banheiro de avião por dentro, peça por peça: líquido azul, descarga a vácuo, tanque fechado, tranca, detector, cinzeiro e a trava da tripulação. E você, já levou susto com aquela descarga?\nFontes: porta que destrava por fora sem ferramenta especial: regulamento americano de aviação (14 CFR 25.820), adotado no Brasil pela ANAC (RBAC 25). Trava atrás da plaquinha: View from the Wing e Explore.\nDescarga a vácuo, tanque e caminhão: Aerocorner, Popular Science e Simple Flying. Gelo azul: Wikipedia e Time. Detector, extintor e cinzeiro: 14 CFR 25.853 e 25.854.\n\n#curiosidades #animacao #comocuidar #comofunciona #aviao",
+   "legenda_instagram": "A porta do banheiro do avião abre por fora: em muitos aviões, a trava de socorro fica escondida atrás da plaquinha. O banheiro de avião por dentro, peça por peça: líquido azul, descarga a vácuo, tanque fechado, tranca, detector, cinzeiro e a trava da tripulação. E você, já levou susto com aquela descarga?\nFontes: porta que destrava por fora sem ferramenta especial: regulamento americano de aviação (14 CFR 25.820), adotado no Brasil pela ANAC (RBAC 25). Trava atrás da plaquinha: View from the Wing e Explore.\nDescarga a vácuo, tanque e caminhão: Aerocorner, Popular Science e Simple Flying. Gelo azul: Wikipedia e Time. Detector, extintor e cinzeiro: 14 CFR 25.853 e 25.854.\n\n#curiosidades #animacao #comocuidar #comofunciona #aviao",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-16/GATOTOM-LOTE-16-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 25
+  }
+ ]
+}
