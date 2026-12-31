@@ -1,0 +1,36 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-15",
+ "gerado": "2026-12-28T17:00:35",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 68.96,
+   "revisao": "aprovado",
+   "titulo": "O cachalote dorme em pé, feito uma torre",
+   "legenda": "Um bicho pra viver a mil metros de fundura, no escuro e quase uma hora sem ar: o cachalote, peça por peça. E você, ia lembrar de fazer ele dormir?",
+   "legenda_tiktok": "Um bicho pra viver a mil metros de fundura, no escuro e quase uma hora sem ar: o cachalote, peça por peça. E você, ia lembrar de fazer ele dormir?\n\n#curiosidades #animacao #comocuidar #cachalote #fundodomar",
+   "legenda_instagram": "Um bicho pra viver a mil metros de fundura, no escuro e quase uma hora sem ar: o cachalote, peça por peça. E você, ia lembrar de fazer ele dormir?\n\n#curiosidades #animacao #comocuidar #cachalote #fundodomar",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-15/GATOTOM-LOTE-15-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 26
+  }
+ ]
+}

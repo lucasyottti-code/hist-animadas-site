@@ -1,0 +1,153 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-16",
+ "gerado": "2026-12-28T14:37:05",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 83.0,
+   "revisao": "aprovado",
+   "titulo": "Por que ele pintou ferrugem no carro zero na véspera de Natal?",
+   "legenda": "Ele pintou ferrugem no carro zero inteiro, na véspera de Natal 🎄 Gênio ou golpista? Comenta aí 👇",
+   "legenda_tiktok": "Ele pintou ferrugem no carro zero inteiro, na véspera de Natal 🎄 Gênio ou golpista? Comenta aí 👇\n\n#historias #animacao #natal #papainoel #vizinho",
+   "legenda_instagram": "Ele pintou ferrugem no carro zero inteiro, na véspera de Natal 🎄 Gênio ou golpista? Comenta aí 👇\n\n#historias #animacao #natal #papainoel #vizinho",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 53,
+   "removido": "2026-12-26"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 95.6,
+   "revisao": "aprovado",
+   "titulo": "Como uma picape comum vira um caçador de tornado?",
+   "legenda": "Cobrir a picape de chapa não basta pra caçar tornado 🌪️ Você entraria num desses na frente de um vento de 400 por hora? Comenta aí 👇",
+   "legenda_tiktok": "Cobrir a picape de chapa não basta pra caçar tornado 🌪️ Você entraria num desses na frente de um vento de 400 por hora? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #tornado #carros",
+   "legenda_instagram": "Cobrir a picape de chapa não basta pra caçar tornado 🌪️ Você entraria num desses na frente de um vento de 400 por hora? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #tornado #carros",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 54,
+   "removido": "2026-12-28"
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.53,
+   "revisao": "aprovado",
+   "titulo": "Por que um ladrão roubou o mesmo caixa eletrônico 17 vezes e sempre devolveu?",
+   "legenda": "Ele roubou o mesmo caixa eletrônico 17 vezes e devolveu cheio em todas 🏧 Pra quê? Dá o seu chute antes do fim 👇",
+   "legenda_tiktok": "Ele roubou o mesmo caixa eletrônico 17 vezes e devolveu cheio em todas 🏧 Pra quê? Dá o seu chute antes do fim 👇\n\n#historias #animacao #golpe #dinheiro #ladrao",
+   "legenda_instagram": "Ele roubou o mesmo caixa eletrônico 17 vezes e devolveu cheio em todas 🏧 Pra quê? Dá o seu chute antes do fim 👇\n\n#historias #animacao #golpe #dinheiro #ladrao",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-16/COIOTE-LOTE-16-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 55
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.03,
+   "revisao": "aprovado",
+   "titulo": "Por que no Japão os pais deixam um monstro de facão entrar em casa?",
+   "legenda": "No Japão, os pais abrem a porta pra um monstro de facão na última noite do ano: é o Namahage 👹 E na sua casa, quem vinha te buscar: o homem do saco ou a cuca? Comenta aí 👇",
+   "legenda_tiktok": "No Japão, os pais abrem a porta pra um monstro de facão na última noite do ano: é o Namahage 👹 E na sua casa, quem vinha te buscar: o homem do saco ou a cuca? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #japao #anonovo",
+   "legenda_instagram": "No Japão, os pais abrem a porta pra um monstro de facão na última noite do ano: é o Namahage 👹 E na sua casa, quem vinha te buscar: o homem do saco ou a cuca? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #japao #anonovo",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 56,
+   "removido": "2026-12-29"
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.57,
+   "revisao": "aprovado",
+   "titulo": "Por que o Roberto Carlos joga rosas, e não outra flor?",
+   "legenda": "Por que o Roberto Carlos joga rosas, e não outra flor? 🌹 Começou com um cravo que não aguentava o voo. Quem da sua família brigaria por uma? Comenta aí 👇",
+   "legenda_tiktok": "Por que o Roberto Carlos joga rosas, e não outra flor? 🌹 Começou com um cravo que não aguentava o voo. Quem da sua família brigaria por uma? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #robertocarlos #musica",
+   "legenda_instagram": "Por que o Roberto Carlos joga rosas, e não outra flor? 🌹 Começou com um cravo que não aguentava o voo. Quem da sua família brigaria por uma? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #robertocarlos #musica",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 57,
+   "removido": "2026-12-30"
+  },
+  {
+   "id": "V06",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 71.63,
+   "revisao": "aprovado",
+   "titulo": "Por que ninguém quer sentar no fundão do ônibus?",
+   "legenda": "Por que ninguém quer sentar no fundão do ônibus? 🚌 Na excursão da escola você ia na frente ou atrás? Comenta aí 👇",
+   "legenda_tiktok": "Por que ninguém quer sentar no fundão do ônibus? 🚌 Na excursão da escola você ia na frente ou atrás? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #onibus #escola",
+   "legenda_instagram": "Por que ninguém quer sentar no fundão do ônibus? 🚌 Na excursão da escola você ia na frente ou atrás? Comenta aí 👇\n\n#curiosidades #historias #vocesabia #onibus #escola",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V06-v1.mp4",
+   "capa": "previa/V06-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-16/COIOTE-LOTE-16-V06-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 58
+  }
+ ]
+}

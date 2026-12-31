@@ -1,0 +1,86 @@
+{
+ "canal": {
+  "id": "XABLAU",
+  "nome": "Professor Xablau",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-29",
+ "gerado": "2026-12-29T18:53:00",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.52,
+   "revisao": "aprovado",
+   "titulo": "O Death Note consegue matar o Goku? 📓",
+   "legenda": "O Death Note consegue matar o Goku? 📓 Saiyajin conta como humano pro caderno? Comenta 👇 História inventada por fã, com as regras de verdade do caderno. Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "O Death Note consegue matar o Goku? 📓 Saiyajin conta como humano pro caderno? Comenta 👇 História inventada por fã, com as regras de verdade do caderno. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #deathnote #goku",
+   "legenda_instagram": "O Death Note consegue matar o Goku? 📓 Saiyajin conta como humano pro caderno? Comenta 👇 História inventada por fã, com as regras de verdade do caderno. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #deathnote #goku",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-29/XABLAU-LOTE-29-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 110
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.57,
+   "revisao": "aprovado",
+   "titulo": "Quem é o juiz que condenou o Sukuna à morte? ⚖️",
+   "legenda": "Quem é o juiz que condenou o Sukuna à morte? ⚖️ O Sukuna foi esperto ou o tribunal foi roubado? Comenta 👇 Vídeo de fã, com spoiler do mangá de Jujutsu Kaisen. Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "Quem é o juiz que condenou o Sukuna à morte? ⚖️ O Sukuna foi esperto ou o tribunal foi roubado? Comenta 👇 Vídeo de fã, com spoiler do mangá de Jujutsu Kaisen. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #jujutsukaisen #sukuna",
+   "legenda_instagram": "Quem é o juiz que condenou o Sukuna à morte? ⚖️ O Sukuna foi esperto ou o tribunal foi roubado? Comenta 👇 Vídeo de fã, com spoiler do mangá de Jujutsu Kaisen. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #jujutsukaisen #sukuna",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-29/XABLAU-LOTE-29-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 111
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 70.57,
+   "revisao": "aprovado",
+   "titulo": "O Sukuna consegue vencer o Doutor Destino? 🔩",
+   "legenda": "O Sukuna consegue vencer o Doutor Destino, o dos quadrinhos? 🔩 A armadura abre ou não abre? Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!",
+   "legenda_tiktok": "O Sukuna consegue vencer o Doutor Destino, o dos quadrinhos? 🔩 A armadura abre ou não abre? Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #jujutsukaisen #marvel",
+   "legenda_instagram": "O Sukuna consegue vencer o Doutor Destino, o dos quadrinhos? 🔩 A armadura abre ou não abre? Comenta de que lado você tá 👇 Paródia feita por fã, luta inventada. Professor Xablau ensinou, agora vai pesquisar!\n\n#curiosidades #anime #professorxablau #jujutsukaisen #marvel",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/XABLAU-LOTE-29/XABLAU-LOTE-29-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 112
+  }
+ ]
+}

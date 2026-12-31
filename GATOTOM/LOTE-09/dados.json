@@ -1,0 +1,161 @@
+{
+ "canal": {
+  "id": "GATOTOM",
+  "nome": "Balasso Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-09",
+ "gerado": "2026-12-18T11:20:56",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 66.96,
+   "revisao": "aprovado",
+   "titulo": "Nunca more num contêiner sem trocar o piso",
+   "legenda": "Morar num contêiner, conserto por conserto: do forno de aço ao piso que vem encharcado de inseticida. Você moraria numa casa de contêiner?",
+   "legenda_tiktok": "Morar num contêiner, conserto por conserto: do forno de aço ao piso que vem encharcado de inseticida. Você moraria numa casa de contêiner?\n\n#curiosidades #animacao #comocuidar #comofunciona #conteiner",
+   "legenda_instagram": "Morar num contêiner, conserto por conserto: do forno de aço ao piso que vem encharcado de inseticida. Você moraria numa casa de contêiner?\n\n#curiosidades #animacao #comocuidar #comofunciona #conteiner",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-09/GATOTOM-LOTE-09-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 10
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 76.33,
+   "revisao": "aprovado",
+   "titulo": "Se um carro te seguir de noite, não acelere",
+   "legenda": "Carro te seguindo de noite: o que fazer, passo a passo, sem correr e sem ir pra casa. E você, já conhecia o truque da batidinha?",
+   "legenda_tiktok": "Carro te seguindo de noite: o que fazer, passo a passo, sem correr e sem ir pra casa. E você, já conhecia o truque da batidinha?\n\n#curiosidades #animacao #comocuidar #transito #seguranca",
+   "legenda_instagram": "Carro te seguindo de noite: o que fazer, passo a passo, sem correr e sem ir pra casa. E você, já conhecia o truque da batidinha?\n\n#curiosidades #animacao #comocuidar #transito #seguranca",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-09/GATOTOM-LOTE-09-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 11
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 117.0,
+   "revisao": "aprovado",
+   "titulo": "As escovas da escada rolante não engraxam sapato",
+   "legenda": "Escada rolante, peça por peça: por que ela tem pente, faixa amarela, freio e escovas na lateral. Você também achava que a escova era pra limpar o sapato?",
+   "legenda_tiktok": "Escada rolante, peça por peça: por que ela tem pente, faixa amarela, freio e escovas na lateral. Você também achava que a escova era pra limpar o sapato?\n\n#curiosidades #animacao #comocuidar #escadarolante #comofunciona",
+   "legenda_instagram": "Escada rolante, peça por peça: por que ela tem pente, faixa amarela, freio e escovas na lateral. Você também achava que a escova era pra limpar o sapato?\n\n#curiosidades #animacao #comocuidar #escadarolante #comofunciona",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-09/GATOTOM-LOTE-09-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 12
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 110.99,
+   "revisao": "aprovado",
+   "titulo": "Por que o bebê nasce com a moleira aberta",
+   "legenda": "Por que o bebê nasce com moleira: da barriga até o primeiro ano, um conserto de cada vez. E você, já foi procurar onde ficava a sua?",
+   "legenda_tiktok": "Por que o bebê nasce com moleira: da barriga até o primeiro ano, um conserto de cada vez. E você, já foi procurar onde ficava a sua?\n\n#curiosidades #animacao #comocuidar #bebe #moleira",
+   "legenda_instagram": "Por que o bebê nasce com moleira: da barriga até o primeiro ano, um conserto de cada vez. E você, já foi procurar onde ficava a sua?\n\n#curiosidades #animacao #comocuidar #bebe #moleira",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-09/GATOTOM-LOTE-09-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 13
+  },
+  {
+   "id": "V05",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 98.7,
+   "revisao": "aprovado",
+   "titulo": "Nunca solte a sua tigre-d'água no lago",
+   "legenda": "Tartaruga tigre-d'água do potinho: do pote com palmeira ao aquário com praia, sol de lâmpada e filtro, um conserto de cada vez. E a sua, morou no potinho até quando?\n\nFontes: VCA Animal Hospitals, Royal Veterinary College, PetMD (veterinária), Manual Veterinário Merck e AVS de Singapura (cuidados de tartaruga aquática).\nInstituto Água e Terra do Paraná e Agência Brasil (exótica invasora, soltura proibida, crime ambiental).\nPeerJ (2019) e Canadian Journal of Zoology (2003) (a disputa com as tartarugas nativas).",
+   "legenda_tiktok": "Tartaruga tigre-d'água do potinho: do pote com palmeira ao aquário com praia, sol de lâmpada e filtro, um conserto de cada vez. E a sua, morou no potinho até quando?\n\nFontes: VCA Animal Hospitals, Royal Veterinary College, PetMD (veterinária), Manual Veterinário Merck e AVS de Singapura (cuidados de tartaruga aquática).\nInstituto Água e Terra do Paraná e Agência Brasil (exótica invasora, soltura proibida, crime ambiental).\nPeerJ (2019) e Canadian Journal of Zoology (2003) (a disputa com as tartarugas nativas).\n\n#curiosidades #animacao #comocuidar #tartaruga #tigredagua",
+   "legenda_instagram": "Tartaruga tigre-d'água do potinho: do pote com palmeira ao aquário com praia, sol de lâmpada e filtro, um conserto de cada vez. E a sua, morou no potinho até quando?\n\nFontes: VCA Animal Hospitals, Royal Veterinary College, PetMD (veterinária), Manual Veterinário Merck e AVS de Singapura (cuidados de tartaruga aquática).\nInstituto Água e Terra do Paraná e Agência Brasil (exótica invasora, soltura proibida, crime ambiental).\nPeerJ (2019) e Canadian Journal of Zoology (2003) (a disputa com as tartarugas nativas).\n\n#curiosidades #animacao #comocuidar #tartaruga #tigredagua",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V05-v1.mp4",
+   "capa": "previa/V05-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-09/GATOTOM-LOTE-09-V05-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 14
+  },
+  {
+   "id": "V06",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 107.93,
+   "revisao": "aprovado",
+   "titulo": "Se sua galinha não bota, não compre um galo",
+   "legenda": "Como cuidar de galinha de quintal, um conserto de cada vez: do pintinho na caixa de papelão ao ovo sem galo. E você, jurava que galinha precisava de galo pra botar?\nFontes: parentesco do tiranossauro com as aves: Organ, Asara e colegas, revista Science, 2008 (Harvard Gazette e Scientific American).\nCriação: Embrapa, Circular Técnica 85 (ovos de galinha caipira); Embrapa Meio-Norte, folder Aviários para Galinhas Caipiras (2018) e Sistema de Produção 4 (2018); Extensão da Universidade Estadual da Carolina do Norte, Keeping Garden Chickens in North Carolina (AG-729, revisto em 2024); Extensão da Universidade Estadual de Utah, Housing Backyard Chickens (2008).",
+   "legenda_tiktok": "Como cuidar de galinha de quintal, um conserto de cada vez: do pintinho na caixa de papelão ao ovo sem galo. E você, jurava que galinha precisava de galo pra botar?\nFontes: parentesco do tiranossauro com as aves: Organ, Asara e colegas, revista Science, 2008 (Harvard Gazette e Scientific American).\nCriação: Embrapa, Circular Técnica 85 (ovos de galinha caipira); Embrapa Meio-Norte, folder Aviários para Galinhas Caipiras (2018) e Sistema de Produção 4 (2018); Extensão da Universidade Estadual da Carolina do Norte, Keeping Garden Chickens in North Carolina (AG-729, revisto em 2024); Extensão da Universidade Estadual de Utah, Housing Backyard Chickens (2008).\n\n#curiosidades #animacao #comocuidar #galinha #dinossauro",
+   "legenda_instagram": "Como cuidar de galinha de quintal, um conserto de cada vez: do pintinho na caixa de papelão ao ovo sem galo. E você, jurava que galinha precisava de galo pra botar?\nFontes: parentesco do tiranossauro com as aves: Organ, Asara e colegas, revista Science, 2008 (Harvard Gazette e Scientific American).\nCriação: Embrapa, Circular Técnica 85 (ovos de galinha caipira); Embrapa Meio-Norte, folder Aviários para Galinhas Caipiras (2018) e Sistema de Produção 4 (2018); Extensão da Universidade Estadual da Carolina do Norte, Keeping Garden Chickens in North Carolina (AG-729, revisto em 2024); Extensão da Universidade Estadual de Utah, Housing Backyard Chickens (2008).\n\n#curiosidades #animacao #comocuidar #galinha #dinossauro",
+   "plataformas": [
+    "tiktok",
+    "instagram",
+    "shorts"
+   ],
+   "previa": "previa/V06-v1.mp4",
+   "capa": "previa/V06-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/GATOTOM-LOTE-09/GATOTOM-LOTE-09-V06-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": 15
+  }
+ ]
+}
