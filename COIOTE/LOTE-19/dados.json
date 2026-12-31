@@ -5,7 +5,7 @@
   "formato": "curtos"
  },
  "lote": "LOTE-19",
- "gerado": "2026-12-31T17:28:32",
+ "gerado": "2026-12-31T17:37:55",
  "videos": [
   {
    "id": "V01",
@@ -14,7 +14,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 72.65,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O avião murcho na borracharia do Valmir",
    "legenda": "O piloto jurou que nunca tinha acontecido com ele. Manda pro amigo que vive de pneu murcho.",
    "legenda_tiktok": "O piloto jurou que nunca tinha acontecido com ele. Manda pro amigo que vive de pneu murcho.\n\n#humor #animacao #3d #comedia #historiaanimada",
@@ -28,7 +28,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 67
   },
   {
    "id": "V02",
@@ -37,7 +37,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 73.03,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O polvo barbeiro que pega oito de uma vez",
    "legenda": "Barba, cabelo e bigode, e nenhum sai reclamando. Manda pro amigo que vai no barbeiro escondido.",
    "legenda_tiktok": "Barba, cabelo e bigode, e nenhum sai reclamando. Manda pro amigo que vai no barbeiro escondido.\n\n#humor #animacao #3d #comedia #historiaanimada",
@@ -51,7 +51,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 68
   },
   {
    "id": "V03",
@@ -60,7 +60,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 73.27,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O viaduto que foi pra terapia",
    "legenda": "Ele aguentou calado por 58 anos. Agora é só pagando 😂 Manda pro amigo que também aguenta tudo calado.",
    "legenda_tiktok": "Ele aguentou calado por 58 anos. Agora é só pagando 😂 Manda pro amigo que também aguenta tudo calado.\n\n#humor #animacao #3d #comedia #historiaanimada",
@@ -74,7 +74,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 69
   },
   {
    "id": "V04",
@@ -83,7 +83,7 @@
    "de": null,
    "versao": "v1",
    "duracao": 74.0,
-   "revisao": "pendente",
+   "revisao": "aprovado",
    "titulo": "O bolo que saiu pela janela",
    "legenda": "Três colheres de fermento, que na idade dele precisa. Manda pro amigo que jura que o dele também cresce assim.",
    "legenda_tiktok": "Três colheres de fermento, que na idade dele precisa. Manda pro amigo que jura que o dele também cresce assim.\n\n#humor #animacao #3d #comedia #historiaanimada",
@@ -97,7 +97,7 @@
    "v": {
     "video": "v1"
    },
-   "numero": null
+   "numero": 70
   }
  ]
 }
