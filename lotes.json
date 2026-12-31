@@ -1255,8 +1255,9 @@
   "lote": "LOTE-13",
   "gerado": "2026-12-18T12:05:31",
   "videos": 6,
-  "postados": 5,
-  "formato": "curtos"
+  "postados": 6,
+  "formato": "curtos",
+  "fechado": "2026-12-31"
  },
  {
   "canal": "ESTRANHOS",
@@ -1432,8 +1433,9 @@
   "lote": "LOTE-16",
   "gerado": "2026-12-28T14:37:05",
   "videos": 6,
-  "postados": 4,
-  "formato": "curtos"
+  "postados": 6,
+  "formato": "curtos",
+  "fechado": "2026-12-31"
  },
  {
   "canal": "DESCUBRA",
@@ -1495,8 +1497,9 @@
   "lote": "LOTE-17",
   "gerado": "2026-12-30T10:16:46",
   "videos": 2,
-  "postados": 1,
-  "formato": "curtos"
+  "postados": 2,
+  "formato": "curtos",
+  "fechado": "2026-12-31"
  },
  {
   "canal": "COIOTE",
