@@ -1,0 +1,59 @@
+{
+ "canal": {
+  "id": "ESTRANHOS",
+  "nome": "Por Quê, Mané?",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-11",
+ "gerado": "2026-12-17T16:40:36",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.62,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Leonardo da Vinci",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Leonardo da Vinci 🦎 o lagarto de asas guardado numa caixa, a lista de tarefas com a língua do pica-pau e a Mona Lisa que o cliente nunca recebeu. Ficar mais de dez anos retocando o mesmo quadro: capricho ou enrolação?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Leonardo da Vinci 🦎 o lagarto de asas guardado numa caixa, a lista de tarefas com a língua do pica-pau e a Mona Lisa que o cliente nunca recebeu. Ficar mais de dez anos retocando o mesmo quadro: capricho ou enrolação?\n\n#famosos #coisasestranhas #leonardodavinci #davinci #historia",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Leonardo da Vinci 🦎 o lagarto de asas guardado numa caixa, a lista de tarefas com a língua do pica-pau e a Mona Lisa que o cliente nunca recebeu. Ficar mais de dez anos retocando o mesmo quadro: capricho ou enrolação?\n\n#famosos #coisasestranhas #leonardodavinci #davinci #historia",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 26,
+   "removido": "2026-12-17"
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.05,
+   "revisao": "aprovado",
+   "titulo": "10 coisas estranhas que você não sabia sobre o Capitão América",
+   "legenda": "10 coisas estranhas que você não sabia sobre o Capitão América 🛡️ o dia em que ele virou lobisomem, o escudo de borracha do cinema e o fã que fez plástica pra ficar igual a ele. O Capitão dos quadrinhos é mais estranho que o dos filmes?",
+   "legenda_tiktok": "10 coisas estranhas que você não sabia sobre o Capitão América 🛡️ o dia em que ele virou lobisomem, o escudo de borracha do cinema e o fã que fez plástica pra ficar igual a ele. O Capitão dos quadrinhos é mais estranho que o dos filmes?\n\n#famosos #coisasestranhas #capitaoamerica #marvel #vingadores",
+   "legenda_instagram": "10 coisas estranhas que você não sabia sobre o Capitão América 🛡️ o dia em que ele virou lobisomem, o escudo de borracha do cinema e o fã que fez plástica pra ficar igual a ele. O Capitão dos quadrinhos é mais estranho que o dos filmes?\n\n#famosos #coisasestranhas #capitaoamerica #marvel #vingadores",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": null,
+   "capa": null,
+   "download": null,
+   "v": {
+    "video": "v1"
+   },
+   "numero": 27,
+   "removido": "2026-12-21"
+  }
+ ]
+}

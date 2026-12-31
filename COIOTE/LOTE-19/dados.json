@@ -1,0 +1,103 @@
+{
+ "canal": {
+  "id": "COIOTE",
+  "nome": "Coiote Clip",
+  "formato": "curtos"
+ },
+ "lote": "LOTE-19",
+ "gerado": "2026-12-31T17:28:32",
+ "videos": [
+  {
+   "id": "V01",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 72.65,
+   "revisao": "pendente",
+   "titulo": "O avião murcho na borracharia do Valmir",
+   "legenda": "O piloto jurou que nunca tinha acontecido com ele. Manda pro amigo que vive de pneu murcho.",
+   "legenda_tiktok": "O piloto jurou que nunca tinha acontecido com ele. Manda pro amigo que vive de pneu murcho.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "legenda_instagram": "O piloto jurou que nunca tinha acontecido com ele. Manda pro amigo que vive de pneu murcho.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V01-v1.mp4",
+   "capa": "previa/V01-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-19/COIOTE-LOTE-19-V01-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V02",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.03,
+   "revisao": "pendente",
+   "titulo": "O polvo barbeiro que pega oito de uma vez",
+   "legenda": "Barba, cabelo e bigode, e nenhum sai reclamando. Manda pro amigo que vai no barbeiro escondido.",
+   "legenda_tiktok": "Barba, cabelo e bigode, e nenhum sai reclamando. Manda pro amigo que vai no barbeiro escondido.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "legenda_instagram": "Barba, cabelo e bigode, e nenhum sai reclamando. Manda pro amigo que vai no barbeiro escondido.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V02-v1.mp4",
+   "capa": "previa/V02-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-19/COIOTE-LOTE-19-V02-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V03",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 73.27,
+   "revisao": "pendente",
+   "titulo": "O viaduto que foi pra terapia",
+   "legenda": "Ele aguentou calado por 58 anos. Agora é só pagando 😂 Manda pro amigo que também aguenta tudo calado.",
+   "legenda_tiktok": "Ele aguentou calado por 58 anos. Agora é só pagando 😂 Manda pro amigo que também aguenta tudo calado.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "legenda_instagram": "Ele aguentou calado por 58 anos. Agora é só pagando 😂 Manda pro amigo que também aguenta tudo calado.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V03-v1.mp4",
+   "capa": "previa/V03-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-19/COIOTE-LOTE-19-V03-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  },
+  {
+   "id": "V04",
+   "tipo": "curto",
+   "corte": null,
+   "de": null,
+   "versao": "v1",
+   "duracao": 74.0,
+   "revisao": "pendente",
+   "titulo": "O bolo que saiu pela janela",
+   "legenda": "Três colheres de fermento, que na idade dele precisa. Manda pro amigo que jura que o dele também cresce assim.",
+   "legenda_tiktok": "Três colheres de fermento, que na idade dele precisa. Manda pro amigo que jura que o dele também cresce assim.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "legenda_instagram": "Três colheres de fermento, que na idade dele precisa. Manda pro amigo que jura que o dele também cresce assim.\n\n#humor #animacao #3d #comedia #historiaanimada",
+   "plataformas": [
+    "tiktok"
+   ],
+   "previa": "previa/V04-v1.mp4",
+   "capa": "previa/V04-v1.jpg",
+   "download": "https://github.com/lucasyottti-code/hist-animadas-site/releases/download/COIOTE-LOTE-19/COIOTE-LOTE-19-V04-v1.mp4",
+   "v": {
+    "video": "v1"
+   },
+   "numero": null
+  }
+ ]
+}
